@@ -360,8 +360,10 @@ strong {
     border-radius: 5px;
     background: #211307;
     color: var(--dorado);
+    font-family: 'Montserrat', Arial, sans-serif;
     font-size: 14px;
-    font-weight: 900;
+    font-weight: 600;
+    letter-spacing: 0.035em;
 }
 
 .grid-opciones-almuerzo {
