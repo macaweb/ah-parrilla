@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="58 20 120 120" role="img" aria-label="DiDi Food">
+  <defs>
+    <filter id="isolate-symbol" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="
+        0.2126 0.7152 0.0722 0 0
+        0.2126 0.7152 0.0722 0 0
+        0.2126 0.7152 0.0722 0 0
+        0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="discrete" tableValues="0 0 1"/>
+        <feFuncG type="discrete" tableValues="0 0 1"/>
+        <feFuncB type="discrete" tableValues="0 0 1"/>
+      </feComponentTransfer>
+    </filter>
+    <mask id="symbol-mask" maskUnits="userSpaceOnUse" x="58" y="20" width="120" height="120" style="mask-type:luminance">
+      <image href="didi-food.png" x="0" y="0" width="220" height="221" filter="url(#isolate-symbol)"/>
+    </mask>
+  </defs>
+  <rect x="58" y="20" width="120" height="120" fill="#F15A24" mask="url(#symbol-mask)"/>
+</svg>
