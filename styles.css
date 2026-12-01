@@ -7620,28 +7620,30 @@ a:focus-visible {
 /* Símbolo original de DiDi: se muestra solo la marca, sin el nombre */
 .footer-didi-symbol {
     display: block;
-    flex: 0 0 19px;
-    width: 19px;
-    height: 19px;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
     overflow: hidden;
     position: relative;
 }
 .footer-didi-symbol img {
     display: block;
-    width: 64px;
-    height: 19px;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 80px;
+    height: auto;
     max-width: none;
-    object-fit: contain;
-    object-position: left center;
 }
 @media (max-width: 760px) {
     .footer-didi-symbol {
-        flex-basis: 19px;
-        width: 19px;
-        height: 19px;
+        flex-basis: 24px;
+        width: 24px;
+        height: 24px;
     }
     .footer-didi-symbol img {
-        width: 64px;
-        height: 19px;
+        width: 80px;
+        height: auto;
     }
 }
