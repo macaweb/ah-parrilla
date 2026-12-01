@@ -7617,24 +7617,20 @@ a:focus-visible {
 }
 
 
-/* Símbolo original de DiDi: escala exacta de 19 px de alto, como WhatsApp */
+/* Símbolo independiente de DiDi, sin recortes y al tamaño de WhatsApp */
 .footer-didi-symbol {
     display: block;
     flex: 0 0 19px;
     width: 19px;
     height: 19px;
-    overflow: hidden;
-    position: relative;
 }
 .footer-didi-symbol img {
     display: block;
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 64px;
-    height: auto;
+    width: 19px;
+    height: 19px;
     max-width: none;
+    object-fit: contain;
+    object-position: center;
 }
 @media (max-width: 760px) {
     .footer-didi-symbol {
@@ -7643,7 +7639,7 @@ a:focus-visible {
         height: 19px;
     }
     .footer-didi-symbol img {
-        width: 64px;
-        height: auto;
+        width: 19px;
+        height: 19px;
     }
 }
