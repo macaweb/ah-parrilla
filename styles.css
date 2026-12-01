@@ -7485,3 +7485,27 @@ a:focus-visible {
         height: 36px !important;
     }
 }
+
+
+/* AH Parrilla — contener el texto del logo DiDiFood dentro de su recuadro */
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-icon {
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+    min-width: 0 !important;
+}
+.footer-contenido-final .footer-domicilios a.footer-didi .didi-wordmark {
+    display: block !important;
+    max-width: 100% !important;
+    font-size: 9px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.7px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: clip !important;
+}
+@media (max-width: 600px) {
+    .footer-contenido-final .footer-domicilios a.footer-didi .didi-wordmark {
+        font-size: 7.5px !important;
+        letter-spacing: -0.6px !important;
+    }
+}
