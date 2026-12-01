@@ -7441,3 +7441,10 @@ a:focus-visible {
 #almuerzos .selector-almuerzos[hidden] {
     display: none !important;
 }
+
+
+/* AH Parrilla — dorado suave para los títulos de sabores y preparación */
+.sabores-jugos h4,
+.titulo-preparacion-jugo {
+    color: #C49A45 !important;
+}
