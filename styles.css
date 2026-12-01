@@ -7617,29 +7617,35 @@ a:focus-visible {
 }
 
 
-/* Símbolo independiente de DiDi, sin recortes y al tamaño de WhatsApp */
+/* DiDi: mantener el espacio alineado y reducir el símbolo visual */
 .footer-didi-symbol {
-    display: block;
-    flex: 0 0 19px;
-    width: 19px;
-    height: 19px;
+    display: inline-flex !important;
+    flex: 0 0 19px !important;
+    width: 19px !important;
+    height: 19px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: visible !important;
 }
 .footer-didi-symbol img {
-    display: block;
-    width: 19px;
-    height: 19px;
-    max-width: none;
-    object-fit: contain;
-    object-position: center;
+    display: block !important;
+    flex: 0 0 14px !important;
+    width: 14px !important;
+    height: 14px !important;
+    max-width: 14px !important;
+    object-fit: contain !important;
+    object-position: center !important;
 }
 @media (max-width: 760px) {
     .footer-didi-symbol {
-        flex-basis: 19px;
-        width: 19px;
-        height: 19px;
+        flex-basis: 19px !important;
+        width: 19px !important;
+        height: 19px !important;
     }
     .footer-didi-symbol img {
-        width: 19px;
-        height: 19px;
+        flex-basis: 14px !important;
+        width: 14px !important;
+        height: 14px !important;
+        max-width: 14px !important;
     }
 }
