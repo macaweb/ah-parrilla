@@ -7649,3 +7649,115 @@ a:focus-visible {
         max-width: 16px !important;
     }
 }
+
+
+/* AH Parrilla — acompañamientos más claros y ordenados para consultar o pedir */
+.selector-almuerzos,
+.selector-especial {
+    gap: 12px;
+    border: 1px solid rgba(196, 154, 69, .34);
+    border-radius: 16px;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(196, 154, 69, .10), transparent 65%),
+        linear-gradient(145deg, rgba(38, 26, 15, .96), rgba(18, 13, 9, .98));
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .16), inset 0 1px 0 rgba(255,255,255,.035);
+}
+.selector-almuerzos > h3,
+.selector-especial > h3 {
+    margin: 0;
+    color: #e8c98f;
+    font-size: 16px;
+    font-weight: 850;
+    letter-spacing: .1px;
+    text-align: center;
+}
+.selector-almuerzos > p,
+.selector-especial > p {
+    max-width: 440px;
+    margin: 0 auto;
+    color: #d9c9ae;
+    font-size: 12px;
+    line-height: 1.45;
+    text-align: center;
+}
+.selector-almuerzos .grupo-opciones-contenedor,
+.selector-especial .grupo-opciones-contenedor {
+    min-width: 0;
+    margin: 4px 0 2px;
+    padding: 12px;
+    border: 1px solid rgba(216, 189, 141, .16);
+    border-radius: 12px;
+    background: rgba(255,255,255,.025);
+}
+.selector-almuerzos .grupo-opciones-pedido h4,
+.selector-especial .grupo-opciones-pedido h4 {
+    margin: 0 auto 10px !important;
+    color: #e6c68f !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    letter-spacing: .1px !important;
+    text-align: center !important;
+}
+.selector-almuerzos .opciones-botones-pedido,
+.selector-especial .opciones-botones-pedido {
+    gap: 8px;
+}
+.selector-almuerzos .opcion-pedido-boton,
+.selector-especial .opcion-pedido-boton {
+    min-height: 42px;
+    padding: 9px 10px;
+    border-color: rgba(216, 189, 141, .3);
+    border-radius: 9px;
+    background: rgba(255,255,255,.045);
+    font-size: 12px;
+    line-height: 1.25;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada,
+.selector-especial .opcion-pedido-boton.seleccionada {
+    border-color: #d9b56e;
+    background: linear-gradient(135deg, #ead9b8, #d4bd91);
+    color: #2c2114;
+    box-shadow: 0 0 0 2px rgba(217,181,110,.12);
+}
+.selector-almuerzos .opciones-botones-pedido .opcion-frijoles,
+.selector-especial .opciones-botones-pedido .opcion-frijoles {
+    width: min(58%, 220px);
+    min-width: 120px;
+}
+.selector-almuerzos .boton-agregar-almuerzo,
+.selector-especial .boton-agregar-almuerzo {
+    margin-top: 3px;
+    border-radius: 10px;
+}
+@media (min-width: 560px) {
+    .selector-almuerzos,
+    .selector-especial {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+    .selector-almuerzos > h3,
+    .selector-especial > h3,
+    .selector-almuerzos > p,
+    .selector-especial > p,
+    .selector-almuerzos > .aviso-plato-almuerzo,
+    .selector-almuerzos > .boton-agregar-almuerzo,
+    .selector-especial > .boton-agregar-almuerzo {
+        grid-column: 1 / -1;
+    }
+    .selector-almuerzos .grupo-opciones-contenedor,
+    .selector-especial .grupo-opciones-contenedor {
+        align-self: stretch;
+        margin: 4px 0;
+    }
+}
+@media (max-width: 559px) {
+    .selector-almuerzos,
+    .selector-especial {
+        padding: 14px;
+        gap: 9px;
+    }
+    .selector-almuerzos .grupo-opciones-contenedor,
+    .selector-especial .grupo-opciones-contenedor {
+        padding: 10px;
+    }
+}
