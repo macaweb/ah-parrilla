@@ -7617,7 +7617,7 @@ a:focus-visible {
 }
 
 
-/* DiDi: mantener el espacio alineado y reducir el símbolo visual */
+/* DiDi: símbolo mucho más pequeño, conservando la alineación del texto */
 .footer-didi-symbol {
     display: inline-flex !important;
     flex: 0 0 19px !important;
@@ -7625,14 +7625,14 @@ a:focus-visible {
     height: 19px !important;
     align-items: center !important;
     justify-content: center !important;
-    overflow: visible !important;
+    overflow: hidden !important;
 }
 .footer-didi-symbol img {
     display: block !important;
-    flex: 0 0 14px !important;
-    width: 14px !important;
-    height: 14px !important;
-    max-width: 14px !important;
+    flex: 0 0 8px !important;
+    width: 8px !important;
+    height: 8px !important;
+    max-width: 8px !important;
     object-fit: contain !important;
     object-position: center !important;
 }
@@ -7643,9 +7643,9 @@ a:focus-visible {
         height: 19px !important;
     }
     .footer-didi-symbol img {
-        flex-basis: 14px !important;
-        width: 14px !important;
-        height: 14px !important;
-        max-width: 14px !important;
+        flex-basis: 8px !important;
+        width: 8px !important;
+        height: 8px !important;
+        max-width: 8px !important;
     }
 }
