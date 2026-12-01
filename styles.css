@@ -2403,29 +2403,6 @@ a:focus-visible {
     box-shadow: 0 5px 18px rgba(229, 150, 35, .28), inset 0 1px rgba(255,255,255,.4);
 }
 
-/* Pequeño distintivo de oferta, sin cambiar el diseño del precio */
-.card-especial .precio-nombre-especial {
-    position: relative;
-    margin-top: 17px;
-}
-.card-especial .precio-nombre-especial::before {
-    content: "✦ OFERTA DEL DÍA ✦";
-    position: absolute;
-    top: -15px;
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 3px 9px;
-    border-radius: 999px;
-    color: #fff4d8;
-    background: #8b3d18;
-    font-family: 'Montserrat', Arial, sans-serif;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: .12em;
-    white-space: nowrap;
-}
-
-
 /* Evitar que el botón de menú se cruce con el nombre de AH Parrilla en móvil */
 @media (max-width: 799px) {
     .boton-menu-lateral {
