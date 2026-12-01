@@ -337,20 +337,20 @@ document.addEventListener('DOMContentLoaded', () => {
         const selectorAlmuerzos = document.createElement('div');
         selectorAlmuerzos.className = 'selector-almuerzos';
         const tituloSelector = document.createElement('h3');
-        tituloSelector.textContent = 'Completa tu almuerzo';
+        tituloSelector.textContent = 'Elige tus acompañamientos';
         const avisoPlato = document.createElement('p');
         avisoPlato.className = 'aviso-plato-almuerzo';
         avisoPlato.textContent = 'Debes seleccionar un plato de almuerzo antes de agregarlo al pedido.';
         avisoPlato.setAttribute('role', 'alert');
         avisoPlato.hidden = true;
         const textoSelector = document.createElement('p');
-        textoSelector.textContent = 'Después de elegir tu plato de la lista, selecciona los acompañantes:';
+        textoSelector.textContent = 'Selecciona una opción de cada grupo para completar tu almuerzo.';
         const grupoSopas = document.createElement('div');
         grupoSopas.className = 'grupo-opciones-contenedor grupo-sopas-acompanamiento';
         const grupoBebidas = document.createElement('div');
         grupoBebidas.className = 'grupo-opciones-contenedor grupo-bebidas-acompanamiento';
-        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema (obligatoria)', opcionesSopasCompartidas);
-        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida (obligatorio)', opcionesBebidasCompartidas);
+        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasCompartidas);
+        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasCompartidas);
 
         const botonAgregarAlmuerzo = document.createElement('button');
         botonAgregarAlmuerzo.type = 'button';
@@ -645,8 +645,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (bloqueEspecial) {
         const contenedorSopas = document.getElementById('opciones-sopa-especial');
         const contenedorBebidas = document.getElementById('opciones-bebida-especial');
-        const selectorSopas = crearGrupoOpciones(contenedorSopas, 'Sopa o crema (obligatoria)', opcionesSopasCompartidas);
-        const selectorBebidas = crearGrupoOpciones(contenedorBebidas, 'Jugo o bebida (obligatorio)', opcionesBebidasCompartidas);
+        const selectorSopas = crearGrupoOpciones(contenedorSopas, 'Sopa o crema', opcionesSopasCompartidas);
+        const selectorBebidas = crearGrupoOpciones(contenedorBebidas, 'Jugo o bebida', opcionesBebidasCompartidas);
         const botonAgregarEspecial = document.getElementById('agregar-menu-especial');
         botonAgregarEspecial.textContent = 'Agregar +';
         botonAgregarEspecial.addEventListener('click', () => {
