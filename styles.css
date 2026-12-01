@@ -7509,3 +7509,59 @@ a:focus-visible {
         letter-spacing: -0.6px !important;
     }
 }
+
+
+/* AH Parrilla — logo DiDiFood en dos líneas y mejor distribución en escritorio */
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-icon {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+.footer-contenido-final .footer-domicilios a.footer-didi .didi-wordmark {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 1px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 10px !important;
+    line-height: .95 !important;
+    letter-spacing: -.45px !important;
+    white-space: normal !important;
+    text-align: center !important;
+}
+.footer-contenido-final .footer-domicilios a.footer-didi .didi-wordmark span {
+    display: block !important;
+}
+@media (min-width: 601px) {
+    .footer-contenido-final {
+        column-gap: clamp(70px, 12vw, 160px) !important;
+    }
+    .footer-contenido-final .footer-domicilios,
+    .footer-contenido-final .footer-redes {
+        width: 100%;
+        min-width: 0;
+    }
+    .footer-contenido-final .footer-domicilios {
+        align-items: center !important;
+        justify-self: stretch !important;
+    }
+    .footer-contenido-final .footer-redes {
+        align-items: flex-start !important;
+        justify-self: stretch !important;
+        padding-left: clamp(12px, 2vw, 28px);
+    }
+}
+@media (max-width: 600px) {
+    .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-icon {
+        flex: 0 0 36px !important;
+        width: 36px !important;
+        height: 36px !important;
+    }
+    .footer-contenido-final .footer-domicilios a.footer-didi .didi-wordmark {
+        font-size: 8px !important;
+    }
+}
