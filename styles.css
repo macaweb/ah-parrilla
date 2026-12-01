@@ -7569,3 +7569,9 @@ a:focus-visible {
         max-width: 20px !important;
     }
 }
+
+
+/* AH Parrilla — recortar el margen blanco exterior del logo oficial DiDi Food */
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
+    clip-path: inset(9% 9% 9% 9%) !important;
+}
