@@ -7575,3 +7575,25 @@ a:focus-visible {
 .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
     clip-path: inset(9% 9% 9% 9%) !important;
 }
+
+
+/* AH Parrilla — logo general de DiDi (símbolo + nombre), sin recortes */
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
+    display: block !important;
+    flex: 0 0 54px !important;
+    width: 54px !important;
+    height: 17px !important;
+    max-width: 54px !important;
+    object-fit: contain !important;
+    clip-path: none !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+}
+@media (max-width: 600px) {
+    .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
+        flex-basis: 48px !important;
+        width: 48px !important;
+        height: 15px !important;
+        max-width: 48px !important;
+    }
+}
