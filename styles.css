@@ -7888,7 +7888,7 @@ a:focus-visible {
     border: 1px solid #c99b58;
     border-radius: 14px;
     color: #fff4df;
-    background: linear-gradient(145deg, #60452d 0%, #382719 58%, #2b1d13 100%);
+    background: linear-gradient(145deg, #9a7048 0%, #805a39 58%, #68472f 100%);
     box-shadow: 0 6px 17px rgba(30, 18, 9, .28), inset 0 1px 0 rgba(255, 239, 210, .15);
     text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
 }
