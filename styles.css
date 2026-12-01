@@ -7597,3 +7597,21 @@ a:focus-visible {
         max-width: 48px !important;
     }
 }
+
+
+/* AH Parrilla — logo DiDi solo, más visible y proporcionado a los iconos */
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
+    flex: 0 0 64px !important;
+    width: 64px !important;
+    height: 24px !important;
+    max-width: 64px !important;
+    object-fit: contain !important;
+}
+@media (max-width: 600px) {
+    .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
+        flex-basis: 58px !important;
+        width: 58px !important;
+        height: 22px !important;
+        max-width: 58px !important;
+    }
+}
