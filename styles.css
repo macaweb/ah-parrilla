@@ -7761,3 +7761,118 @@ a:focus-visible {
         padding: 10px;
     }
 }
+
+
+/* Rediseño real de acompañamientos: opciones en mosaicos, no pastillas */
+.selector-almuerzos .opciones-botones-pedido,
+.selector-especial .opciones-botones-pedido {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+}
+.selector-almuerzos .opcion-pedido-boton,
+.selector-especial .opcion-pedido-boton {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 58px !important;
+    padding: 12px 34px 12px 13px !important;
+    border: 1px solid rgba(226, 202, 160, .22) !important;
+    border-radius: 12px !important;
+    background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)) !important;
+    color: #f4ead9 !important;
+    font-size: 12px !important;
+    font-weight: 650 !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.035) !important;
+    transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease !important;
+}
+.selector-almuerzos .opcion-pedido-boton::before,
+.selector-especial .opcion-pedido-boton::before {
+    content: "";
+    flex: 0 0 7px;
+    width: 7px;
+    height: 7px;
+    margin-right: 9px;
+    border-radius: 50%;
+    background: #b98c4d;
+    box-shadow: 0 0 0 3px rgba(185,140,77,.13);
+}
+.selector-almuerzos .opcion-pedido-boton::after,
+.selector-especial .opcion-pedido-boton::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid rgba(231,211,177,.48);
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada,
+.selector-especial .opcion-pedido-boton.seleccionada {
+    border-color: #e3bd78 !important;
+    background: linear-gradient(135deg, #f0dfbd, #d8bd8b) !important;
+    color: #2b2013 !important;
+    box-shadow: 0 5px 16px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.55) !important;
+    transform: translateY(-2px);
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
+.selector-especial .opcion-pedido-boton.seleccionada::before {
+    background: #49341d;
+    box-shadow: 0 0 0 3px rgba(73,52,29,.12);
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
+.selector-especial .opcion-pedido-boton.seleccionada::after {
+    content: "✓";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    border: 0;
+    border-radius: 50%;
+    background: #49341d;
+    color: #fff7e9;
+    font-size: 11px;
+    font-weight: 900;
+}
+.selector-almuerzos .grupo-opciones-contenedor,
+.selector-especial .grupo-opciones-contenedor {
+    padding: 14px !important;
+    border: 1px solid rgba(216,189,141,.19) !important;
+    border-radius: 15px !important;
+    background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012)) !important;
+}
+.selector-almuerzos .grupo-opciones-pedido h4,
+.selector-especial .grupo-opciones-pedido h4 {
+    margin-bottom: 12px !important;
+    text-align: left !important;
+    letter-spacing: .35px !important;
+    text-transform: uppercase;
+    font-size: 11px !important;
+}
+@media (hover: hover) {
+    .selector-almuerzos .opcion-pedido-boton:hover,
+    .selector-especial .opcion-pedido-boton:hover {
+        border-color: rgba(227,189,120,.72) !important;
+        transform: translateY(-2px);
+    }
+}
+@media (max-width: 380px) {
+    .selector-almuerzos .opciones-botones-pedido,
+    .selector-especial .opciones-botones-pedido {
+        gap: 7px !important;
+    }
+    .selector-almuerzos .opcion-pedido-boton,
+    .selector-especial .opcion-pedido-boton {
+        min-height: 54px !important;
+        padding: 10px 28px 10px 9px !important;
+        font-size: 11px !important;
+    }
+}
