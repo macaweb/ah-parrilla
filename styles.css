@@ -7448,3 +7448,40 @@ a:focus-visible {
 .titulo-preparacion-jugo {
     color: #C49A45 !important;
 }
+
+
+/* AH Parrilla — corregir alineación del logo DiDiFood en el pie */
+.footer-contenido-final .footer-domicilios a.footer-didi {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    white-space: nowrap;
+}
+.footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-icon {
+    position: relative !important;
+    inset: auto !important;
+    display: inline-flex !important;
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    transform: none !important;
+}
+.footer-contenido-final .footer-domicilios a.footer-didi > span:last-child {
+    position: relative !important;
+    display: inline-block !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    line-height: 1.3 !important;
+}
+@media (max-width: 600px) {
+    .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-icon {
+        flex-basis: 36px !important;
+        width: 36px !important;
+        height: 36px !important;
+    }
+}
