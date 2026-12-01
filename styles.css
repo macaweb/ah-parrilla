@@ -7544,13 +7544,13 @@ a:focus-visible {
 }
 
 
-/* AH Parrilla — logo oficial DiDi Food en escritorio y celular */
+/* AH Parrilla — logo oficial DiDi Food discreto y proporcionado */
 .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
     display: block !important;
-    flex: 0 0 46px !important;
-    width: 46px !important;
-    height: 46px !important;
-    max-width: 46px !important;
+    flex: 0 0 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+    max-width: 34px !important;
     object-fit: contain !important;
     border-radius: 0 !important;
     margin: 0 !important;
@@ -7559,13 +7559,13 @@ a:focus-visible {
     display: inline-flex !important;
     flex-direction: row !important;
     align-items: center !important;
-    gap: 10px !important;
+    gap: 8px !important;
 }
 @media (max-width: 600px) {
     .footer-contenido-final .footer-domicilios a.footer-didi .footer-didi-logo {
-        flex-basis: 36px !important;
-        width: 36px !important;
-        height: 36px !important;
-        max-width: 36px !important;
+        flex-basis: 30px !important;
+        width: 30px !important;
+        height: 30px !important;
+        max-width: 30px !important;
     }
 }
