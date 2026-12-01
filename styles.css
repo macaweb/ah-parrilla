@@ -7940,3 +7940,14 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     .video-fuego-portada { animation: none; }
 }
+
+
+/* AH Parrilla — dar un poco más de presencia al logo de la portada */
+.portada-visual .imagen-portada {
+    max-height: 270px;
+}
+@media (max-width: 799px) {
+    .portada-visual .imagen-portada {
+        max-height: 315px;
+    }
+}
