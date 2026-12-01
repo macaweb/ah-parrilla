@@ -1,16 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="DiDi Food">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 6 177 208" role="img" aria-label="DiDi Food">
   <defs>
-    <clipPath id="rounded-square">
-      <rect x="0" y="0" width="100" height="100" rx="19" ry="19"/>
+    <clipPath id="logo-shape">
+      <rect x="30" y="6" width="177" height="208" rx="25" ry="25"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#rounded-square)">
-    <rect width="100" height="100" fill="#F4511E"/>
-    <path d="M0 66 H100 V100 H0 Z" fill="#F9B900"/>
-    <path d="M24 17 H76 V41 C76 59 63 72 45 72 C27 72 16 60 16 43 V29"
-          fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="square" stroke-linejoin="round"/>
-    <path d="M24 29 H65" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="square"/>
-    <text x="50" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
-          font-size="17" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">FOOD</text>
-  </g>
+  <image href="didi-food.png" x="0" y="0" width="220" height="221" preserveAspectRatio="none" clip-path="url(#logo-shape)"/>
 </svg>
