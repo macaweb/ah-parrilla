@@ -7615,3 +7615,33 @@ a:focus-visible {
         max-width: 58px !important;
     }
 }
+
+
+/* Símbolo original de DiDi: se muestra solo la marca, sin el nombre */
+.footer-didi-symbol {
+    display: block;
+    flex: 0 0 19px;
+    width: 19px;
+    height: 19px;
+    overflow: hidden;
+    position: relative;
+}
+.footer-didi-symbol img {
+    display: block;
+    width: 64px;
+    height: 19px;
+    max-width: none;
+    object-fit: contain;
+    object-position: left center;
+}
+@media (max-width: 760px) {
+    .footer-didi-symbol {
+        flex-basis: 19px;
+        width: 19px;
+        height: 19px;
+    }
+    .footer-didi-symbol img {
+        width: 64px;
+        height: 19px;
+    }
+}
