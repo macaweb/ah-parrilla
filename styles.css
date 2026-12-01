@@ -7629,10 +7629,10 @@ a:focus-visible {
 }
 .footer-didi-symbol img {
     display: block !important;
-    flex: 0 0 8px !important;
-    width: 8px !important;
-    height: 8px !important;
-    max-width: 8px !important;
+    flex: 0 0 10px !important;
+    width: 10px !important;
+    height: 10px !important;
+    max-width: 10px !important;
     object-fit: contain !important;
     object-position: center !important;
 }
@@ -7643,9 +7643,9 @@ a:focus-visible {
         height: 19px !important;
     }
     .footer-didi-symbol img {
-        flex-basis: 8px !important;
-        width: 8px !important;
-        height: 8px !important;
-        max-width: 8px !important;
+        flex-basis: 10px !important;
+        width: 10px !important;
+        height: 10px !important;
+        max-width: 10px !important;
     }
 }
