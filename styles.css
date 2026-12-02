@@ -8223,3 +8223,33 @@ a:focus-visible {
         line-height: 1.4;
     }
 }
+
+
+/* AH Parrilla — armonizar los tonos tipográficos de los selectores con la nota de acompañamientos */
+.selector-almuerzos > h3,
+.selector-especial > h3 {
+    color: #e8b94f !important;
+}
+.selector-almuerzos > p,
+.selector-especial > p {
+    color: #f2e8d9 !important;
+}
+.selector-almuerzos .grupo-opciones-pedido h4,
+.selector-especial .grupo-opciones-pedido h4 {
+    color: #e8b94f !important;
+}
+.selector-almuerzos .opcion-pedido-boton,
+.selector-especial .opcion-pedido-boton {
+    color: #f5e7d0 !important;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada,
+.selector-especial .opcion-pedido-boton.seleccionada {
+    color: #2b2013 !important;
+    border-color: #e8b94f !important;
+    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
+.selector-especial .opcion-pedido-boton.seleccionada::after {
+    background: #49341d !important;
+    color: #fff8ee !important;
+}
