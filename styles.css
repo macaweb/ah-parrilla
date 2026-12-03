@@ -8556,8 +8556,8 @@ a:focus-visible {
     transform: translateY(-50%);
 }
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada {
-    border-color: #e3bd78 !important;
-    background: linear-gradient(135deg, #f0dfbd, #d8bd8b) !important;
+    border-color: #e8b94f !important;
+    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
     color: #2b2013 !important;
     box-shadow: 0 5px 16px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.55) !important;
 }
