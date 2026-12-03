@@ -437,7 +437,7 @@ document.addEventListener('DOMContentLoaded', () => {
         [['6000','En agua · $6.000'],['9000','En leche · $9.000']].forEach(([value, texto]) => {
             const opcion = document.createElement('button');
             opcion.type = 'button';
-            opcion.className = 'opcion-preparacion-jugo';
+            opcion.className = 'opcion-preparacion-jugo opcion-pedido-boton';
             opcion.textContent = texto;
             opcion.setAttribute('aria-pressed', 'false');
             opcion.addEventListener('click', () => {
@@ -456,7 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const sabor = etiqueta.textContent.trim();
             const botonSabor = document.createElement('button');
             botonSabor.type = 'button';
-            botonSabor.className = 'boton-sabor-jugo';
+            botonSabor.className = 'boton-sabor-jugo opcion-pedido-boton';
             botonSabor.textContent = sabor;
             botonSabor.setAttribute('aria-pressed', 'false');
             botonSabor.addEventListener('click', () => {
@@ -464,6 +464,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 listaSabores.querySelectorAll('button').forEach(b => {
                     const activo = b === botonSabor;
                     b.classList.toggle('seleccionado', activo);
+                    b.classList.toggle('seleccionada', activo);
                     b.setAttribute('aria-pressed', String(activo));
                 });
                 listaSabores.classList.remove('falta-seleccion');
