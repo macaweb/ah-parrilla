@@ -726,6 +726,8 @@ document.addEventListener('DOMContentLoaded', () => {
             quitar.setAttribute('aria-label', 'Eliminar ' + p.nombre + ' del pedido');
             quitar.addEventListener('click', evento => {
                 evento.preventDefault();
+                const confirmarEliminacion = window.confirm('¿Estás seguro(a) de que deseas eliminar este elemento de tu selección?');
+                if (!confirmarEliminacion) return;
                 const contenido = document.querySelector('.contenido-carrito');
                 const posicionPanel = contenido ? contenido.scrollTop : 0;
                 const posicionPagina = window.scrollY;
