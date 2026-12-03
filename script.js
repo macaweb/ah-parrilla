@@ -227,6 +227,43 @@ document.addEventListener('DOMContentLoaded', () => {
     const formulario = document.getElementById('formulario-pedido');
 
     const formatoPrecio = valor => '$' + valor.toLocaleString('es-CO');
+    function confirmarEliminarElemento() {
+        return new Promise(resolve => {
+            const anterior = document.activeElement;
+            const overflowAnterior = document.body.style.overflow;
+            const fondoConfirmacion = document.createElement('div');
+            fondoConfirmacion.className = 'confirmacion-eliminar-fondo';
+            fondoConfirmacion.innerHTML = '<section class="confirmacion-eliminar" role="dialog" aria-modal="true" aria-labelledby="titulo-confirmacion-eliminar" aria-describedby="texto-confirmacion-eliminar">' +
+                '<span class="confirmacion-eliminar-icono" aria-hidden="true">!</span>' +
+                '<p class="confirmacion-eliminar-sobrelinea">CONFIRMA TU ELECCIÓN</p>' +
+                '<h2 id="titulo-confirmacion-eliminar">¿Eliminar de tu selección?</h2>' +
+                '<p id="texto-confirmacion-eliminar">¿Estás seguro(a) de que deseas eliminar este elemento de tu selección?</p>' +
+                '<div class="confirmacion-eliminar-acciones">' +
+                '<button type="button" class="confirmacion-eliminar-cancelar">Cancelar</button>' +
+                '<button type="button" class="confirmacion-eliminar-aceptar">Sí, eliminar</button>' +
+                '</div></section>';
+            document.body.appendChild(fondoConfirmacion);
+            document.body.style.overflow = 'hidden';
+            const cerrar = confirmado => {
+                document.removeEventListener('keydown', alPresionarTecla);
+                fondoConfirmacion.remove();
+                document.body.style.overflow = overflowAnterior;
+                if (anterior && anterior.isConnected && typeof anterior.focus === 'function') anterior.focus();
+                resolve(confirmado);
+            };
+            const alPresionarTecla = evento => {
+                if (evento.key === 'Escape') cerrar(false);
+            };
+            fondoConfirmacion.querySelector('.confirmacion-eliminar-cancelar').addEventListener('click', () => cerrar(false));
+            fondoConfirmacion.querySelector('.confirmacion-eliminar-aceptar').addEventListener('click', () => cerrar(true));
+            fondoConfirmacion.addEventListener('click', evento => {
+                if (evento.target === fondoConfirmacion) cerrar(false);
+            });
+            document.addEventListener('keydown', alPresionarTecla);
+            fondoConfirmacion.querySelector('.confirmacion-eliminar-cancelar').focus();
+        });
+    }
+
 
     // Los almuerzos se eligen primero; el pedido se agrega con sus acompañamientos.
     let almuerzoElegido = null;
