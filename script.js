@@ -365,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Opciones del especial: ahora viven directamente en el JavaScript;
     // ya no dependen de listas duplicadas en el HTML.
-    const opcionesSopasCompartidas = ['Fríjoles', 'Caldo', 'Sopa de lentejas', 'Crema de calabacín'];
+    const opcionesSopasCompartidas = ['Fríjoles', 'Sopa de lentejas', 'Crema de calabacín'];
     const opcionesBebidasCompartidas = ['Jugo claro', 'Guarapo', 'Jugo de tomate de árbol', 'Jugo de mango'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
