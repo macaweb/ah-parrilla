@@ -8368,3 +8368,24 @@ a:focus-visible {
     .confirmacion-eliminar-fondo, .confirmacion-eliminar { animation: none; }
     .confirmacion-eliminar-acciones button { transition: none; }
 }
+
+/* AH Parrilla — selección de jugos con el degradado naranja y dorado de la carta */
+#jugos .lista-sabores .boton-sabor-jugo.seleccionado,
+#jugos .lista-sabores .boton-sabor-jugo[aria-pressed="true"],
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionado,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo[aria-pressed="true"] {
+    border-color: #f0b44f;
+    background: linear-gradient(135deg, #f0a12b 0%, #e87912 52%, #c65b0b 100%);
+    color: #fffaf2;
+    box-shadow: inset 0 1px 0 rgba(255, 239, 204, .28), 0 0 0 2px rgba(229, 169, 59, .2), 0 5px 14px rgba(0, 0, 0, .24);
+    text-shadow: 0 1px 2px rgba(74, 35, 5, .35);
+    transform: translateY(-1px);
+}
+#jugos .lista-sabores .boton-sabor-jugo:not(.seleccionado):hover,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo:not(.seleccionada):hover {
+    border-color: rgba(229, 169, 59, .78);
+    background: linear-gradient(145deg, rgba(229, 169, 59, .18), rgba(54, 32, 16, .96));
+    transform: translateY(-1px);
+}
+
