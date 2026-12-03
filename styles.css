@@ -8530,9 +8530,18 @@ a:focus-visible {
     justify-content: flex-start !important;
     width: 100% !important;
     min-height: 58px !important;
-    padding: 12px 58px 12px 13px !important;
+    padding: 12px 48px 12px 13px !important;
     text-align: left !important;
     white-space: normal !important;
+}
+#jugos .opciones-preparacion-jugo .texto-opcion-preparacion-jugo {
+    display: block;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    white-space: normal;
+    line-height: 1.3;
 }
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo::before {
     content: "";
