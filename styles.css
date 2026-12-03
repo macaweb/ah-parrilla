@@ -8479,3 +8479,44 @@ a:focus-visible {
     font-weight: 850 !important;
     transform: none !important;
 }
+
+
+/* Jugos: misma apariencia exacta que los botones de "Elige tus acompañamientos" */
+#jugos .lista-sabores .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo .opcion-pedido-boton {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    padding: 10px 12px !important;
+    border: 1px solid rgba(216, 189, 141, .42) !important;
+    border-radius: 10px !important;
+    color: #f2e7d5 !important;
+    background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)) !important;
+    font: inherit !important;
+    font-size: 13px !important;
+    font-weight: 650 !important;
+    line-height: 1.25;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transform: none !important;
+    transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
+    -webkit-tap-highlight-color: transparent;
+}
+#jugos .lista-sabores .opcion-pedido-boton:hover,
+#jugos .opciones-preparacion-jugo .opcion-pedido-boton:hover {
+    border-color: rgba(216, 189, 141, .8) !important;
+    transform: translateY(-1px) !important;
+}
+#jugos .lista-sabores .opcion-pedido-boton.seleccionada,
+#jugos .lista-sabores .opcion-pedido-boton.seleccionado,
+#jugos .opciones-preparacion-jugo .opcion-pedido-boton.seleccionada {
+    border-color: #dfc18d !important;
+    color: #332719 !important;
+    background: linear-gradient(135deg, #ead9b8, #d4bd91) !important;
+    box-shadow: 0 0 0 2px rgba(223, 193, 141, .14), 0 4px 12px rgba(0,0,0,.2) !important;
+    font-weight: 850 !important;
+    transform: none !important;
+}
