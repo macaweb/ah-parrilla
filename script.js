@@ -438,10 +438,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const opcion = document.createElement('button');
             opcion.type = 'button';
             opcion.className = 'opcion-preparacion-jugo opcion-pedido-boton';
-            const textoOpcion = document.createElement('span');
-            textoOpcion.className = 'texto-opcion-preparacion-jugo';
-            textoOpcion.textContent = texto;
-            opcion.appendChild(textoOpcion);
+            opcion.textContent = texto;
             opcion.setAttribute('aria-pressed', 'false');
             opcion.addEventListener('click', () => {
                 preparacionElegida = value;
