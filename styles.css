@@ -8530,18 +8530,9 @@ a:focus-visible {
     justify-content: flex-start !important;
     width: 100% !important;
     min-height: 58px !important;
-    padding: 12px 48px 12px 13px !important;
+    padding: 12px 58px 12px 13px !important;
     text-align: left !important;
     white-space: normal !important;
-}
-#jugos .opciones-preparacion-jugo .texto-opcion-preparacion-jugo {
-    display: block;
-    flex: 1 1 auto;
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-    white-space: normal;
-    line-height: 1.3;
 }
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo::before {
     content: "";
@@ -8565,8 +8556,8 @@ a:focus-visible {
     transform: translateY(-50%);
 }
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada {
-    border-color: #e8b94f !important;
-    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
+    border-color: #e3bd78 !important;
+    background: linear-gradient(135deg, #f0dfbd, #d8bd8b) !important;
     color: #2b2013 !important;
     box-shadow: 0 5px 16px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.55) !important;
 }
