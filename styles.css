@@ -9073,3 +9073,19 @@ input[type="reset"]:active {
         transition: none !important;
     }
 }
+
+
+/* Marca del encabezado de pedidos: misma firma tipográfica y paleta del pie */
+#carrito-fondo .sobrelinea-carrito {
+    display: block;
+    color: #fff4e5;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.15px;
+    line-height: 1.2;
+}
+#carrito-fondo .sobrelinea-carrito b {
+    color: #d99b42;
+    font: inherit;
+}
