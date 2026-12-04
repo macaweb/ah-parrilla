@@ -823,10 +823,33 @@ document.addEventListener('DOMContentLoaded', () => {
             : 'Indica la hora de recogida y cualquier comentario';
     }));
 
+    // Validación propia: todos los datos requeridos deben estar completos;
+    // las observaciones son opcionales y nunca bloquean el envío.
+    formulario.noValidate = true;
+    const avisoDatosIncompletos = document.createElement('p');
+    avisoDatosIncompletos.className = 'aviso-datos-incompletos';
+    avisoDatosIncompletos.setAttribute('role', 'alert');
+    avisoDatosIncompletos.hidden = true;
+    avisoDatosIncompletos.textContent = 'Por favor, completa todos los datos para continuar con tu pedido.';
+    formulario.querySelector('button[type="submit"]').before(avisoDatosIncompletos);
+
+    const ocultarAvisoDatos = () => {
+        if (formulario.checkValidity()) avisoDatosIncompletos.hidden = true;
+    };
+    formulario.addEventListener('input', ocultarAvisoDatos);
+    formulario.addEventListener('change', ocultarAvisoDatos);
+
     formulario.addEventListener('submit', e => {
         e.preventDefault();
         if (!carrito.size) return;
-        if (!formulario.reportValidity()) return;
+        if (!formulario.checkValidity()) {
+            avisoDatosIncompletos.hidden = false;
+            const primerDatoPendiente = formulario.querySelector(':invalid');
+            primerDatoPendiente?.focus();
+            avisoDatosIncompletos.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            return;
+        }
+        avisoDatosIncompletos.hidden = true;
         const datos = new FormData(formulario);
         const productos = [...carrito.values()];
         const subtotal = productos.reduce((s, p) => s + p.precio * p.cantidad, 0);
