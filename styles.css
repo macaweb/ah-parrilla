@@ -9539,3 +9539,25 @@ input[type="reset"]:active {
         font-size: clamp(11px, 2.9vw, 14px) !important;
     }
 }
+
+
+/* Evitar acercamientos accidentales al tocar la carta en móviles.
+   Se conserva el desplazamiento vertical y el carrusel horizontal de categorías. */
+html,
+body {
+    touch-action: pan-y !important;
+    -webkit-text-size-adjust: 100%;
+}
+button,
+a,
+img,
+.plato-listado,
+.selector-almuerzos,
+.grupo-opciones-pedido,
+.carrito-fondo,
+.panel-carrito {
+    touch-action: manipulation;
+}
+.categorias {
+    touch-action: pan-x pan-y;
+}
