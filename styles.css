@@ -9275,3 +9275,26 @@ input[type="reset"]:active {
 .galeria-acompanantes .acompanante-item:nth-child(3) img {
     transform: scale(1.65) !important;
 }
+
+
+/* Confirmación de eliminación: botón Cancelar con relieve y respuesta táctil */
+.confirmacion-eliminar-cancelar {
+    border: 1px solid #c39a62 !important;
+    background: linear-gradient(145deg, #76583a 0%, #57402c 52%, #3b2a1d 100%) !important;
+    color: #fff4e5 !important;
+    box-shadow: 0 5px 13px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,239,208,.24), inset 0 -2px 0 rgba(0,0,0,.2) !important;
+    transition: transform .18s cubic-bezier(.2,.8,.2,1), filter .18s ease, box-shadow .18s ease !important;
+    -webkit-tap-highlight-color: transparent;
+}
+.confirmacion-eliminar-cancelar:active {
+    transform: scale(1.09) !important;
+    filter: brightness(1.15);
+    box-shadow: 0 2px 8px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,239,208,.2) !important;
+}
+@media (hover: hover) {
+    .confirmacion-eliminar-cancelar:hover {
+        border-color: #e5bd82 !important;
+        background: linear-gradient(145deg, #896846 0%, #684d34 52%, #493522 100%) !important;
+        filter: brightness(1.08);
+    }
+}
