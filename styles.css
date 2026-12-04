@@ -9238,3 +9238,23 @@ input[type="reset"]:active {
     .panel-menu-lateral > a,
     .panel-menu-lateral > a::before { transition: none !important; }
 }
+
+
+/* Aviso claro cuando faltan datos obligatorios del pedido */
+#carrito-fondo .aviso-datos-incompletos {
+    margin: 2px 0 0;
+    padding: 12px 14px;
+    border: 1px solid rgba(232, 145, 91, .72);
+    border-left: 4px solid #e58a4c;
+    border-radius: 9px;
+    background: linear-gradient(135deg, rgba(130, 55, 25, .42), rgba(76, 35, 19, .55));
+    color: #ffe0c2;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.45;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, .18);
+}
+#carrito-fondo .aviso-datos-incompletos[hidden] { display: none !important; }
+#carrito-fondo .formulario-pedido :invalid:not(fieldset) {
+    border-color: #df8b55;
+}
