@@ -8889,7 +8889,7 @@ a:focus-visible {
 button,
 .categorias a,
 a[role="button"],
-input[type="button],
+input[type="button"],
 input[type="submit"],
 input[type="reset"] {
     border-radius: 11px;
