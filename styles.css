@@ -8962,10 +8962,10 @@ input[type="reset"]:active {
 }
 
 
-/* Especial del día: precio ajustado a 20 px en todas las pantallas */
+/* Especial del día: destacar el precio con 28 px en todas las pantallas */
 .especial-dia .datos-especial .precio-nombre-especial {
     min-width: 140px !important;
     margin: 7px auto 11px !important;
     padding: 8px 17px 10px !important;
-    font-size: 20px !important;
+    font-size: 28px !important;
 }
