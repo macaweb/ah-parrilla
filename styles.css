@@ -8930,3 +8930,15 @@ input[type="reset"]:active {
         transition: none !important;
     }
 }
+
+
+/* Almuerzos: acercamiento de las tres fotos para destacar solo los acompañantes */
+.galeria-acompanantes .acompanante-item img {
+    transform: scale(1.9);
+    transform-origin: center center;
+    object-fit: cover;
+    object-position: center center;
+}
+.galeria-acompanantes .acompanante-item:nth-child(1) img { transform: scale(1.95); }
+.galeria-acompanantes .acompanante-item:nth-child(2) img { transform: scale(2.05); }
+.galeria-acompanantes .acompanante-item:nth-child(3) img { transform: scale(1.95); }
