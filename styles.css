@@ -8846,3 +8846,40 @@ a:focus-visible {
     .categorias a { min-height: 41px; padding: 9px 15px 10px; font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .categorias a { transition: none; } }
+
+
+/* Jugos naturales: mismo relieve 3D y estado seleccionado que los acompañamientos del especial */
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    border: 1px solid rgba(216, 189, 141, .48) !important;
+    border-radius: 9px !important;
+    background: linear-gradient(155deg, #302216 0%, #1b120b 58%, #130d08 100%) !important;
+    color: #f2e7d5 !important;
+    box-shadow: inset 0 2px 0 rgba(255, 239, 210, .13), inset 0 -2px 0 rgba(0, 0, 0, .34), 0 4px 0 #090604, 0 7px 13px rgba(0, 0, 0, .42) !important;
+    transition: color .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo:hover {
+    border-color: rgba(235, 199, 137, .78) !important;
+    background: linear-gradient(155deg, #3a2919 0%, #21160d 100%) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 245, 225, .18), 0 4px 0 #090604, 0 10px 17px rgba(0, 0, 0, .48) !important;
+    transform: translateY(-2px) !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo:active {
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, .3), 0 1px 1px rgba(0, 0, 0, .2) !important;
+    transform: translateY(2px) !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada {
+    border-color: #dfc18d !important;
+    background: linear-gradient(145deg, #f0dfbf 0%, #d4bd91 100%) !important;
+    color: #332719 !important;
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, .58), inset 0 -2px 0 rgba(92, 65, 31, .13), 0 3px 0 #8c754f, 0 7px 13px rgba(0, 0, 0, .34) !important;
+    font-weight: 800 !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo:focus-visible {
+    outline: 2px solid #ead9b8 !important;
+    outline-offset: 2px !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        transition: none !important;
+    }
+}
