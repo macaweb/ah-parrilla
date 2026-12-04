@@ -9298,3 +9298,83 @@ input[type="reset"]:active {
         filter: brightness(1.08);
     }
 }
+
+
+/* Menú lateral: opciones con relieve y estado seleccionado más visible */
+.panel-menu-lateral { padding: 0 22px 28px !important; }
+.titulo-navegacion-lateral { margin: 25px 3px 15px !important; }
+.panel-menu-lateral > a {
+    position: relative !important;
+    min-height: 52px !important;
+    margin: 7px 0 !important;
+    padding: 0 15px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(218, 174, 111, .24) !important;
+    border-radius: 11px !important;
+    background: linear-gradient(145deg, rgba(255, 239, 216, .075), rgba(110, 72, 42, .12)) !important;
+    color: #f2e5d4 !important;
+    font-size: 14px !important;
+    font-weight: 650 !important;
+    letter-spacing: .2px !important;
+    box-shadow: inset 0 1px 0 rgba(255, 238, 213, .09), inset 0 -2px 0 rgba(0, 0, 0, .18) !important;
+    transition: background .22s ease, border-color .22s ease, color .22s ease, transform .22s cubic-bezier(.2,.8,.2,1), padding .22s ease !important;
+}
+.panel-menu-lateral > a::before {
+    flex: 0 0 3px !important;
+    width: 3px !important;
+    height: 17px !important;
+    margin: 0 12px 0 0 !important;
+    border-radius: 4px !important;
+    background: rgba(218, 174, 111, .42) !important;
+    box-shadow: none !important;
+    transition: height .22s ease, background .22s ease !important;
+}
+.panel-menu-lateral > a:hover {
+    padding-left: 18px !important;
+    border-color: rgba(231, 190, 132, .62) !important;
+    background: linear-gradient(110deg, rgba(204, 151, 82, .2), rgba(116, 76, 42, .17)) !important;
+    color: #ffe0ad !important;
+    transform: translateX(3px) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 238, 213, .13), inset 0 -2px 0 rgba(0, 0, 0, .16) !important;
+}
+.panel-menu-lateral > a.seleccionada,
+.panel-menu-lateral > a[aria-current="location"] {
+    padding-left: 17px !important;
+    border: 1px solid #d8a65f !important;
+    background: linear-gradient(110deg, #f0d19b 0%, #d8a65f 54%, #bd8544 100%) !important;
+    color: #2a190d !important;
+    font-weight: 800 !important;
+    letter-spacing: .25px !important;
+    transform: translateX(3px) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 248, 225, .55), inset 0 -3px 0 rgba(112, 68, 28, .2), 0 0 0 1px rgba(216, 166, 95, .12) !important;
+}
+.panel-menu-lateral > a.seleccionada::before,
+.panel-menu-lateral > a[aria-current="location"]::before {
+    width: 3px !important;
+    height: 25px !important;
+    background: #6e421f !important;
+    box-shadow: none !important;
+}
+.panel-menu-lateral > a.enlace-contacto-lateral {
+    min-height: 49px !important;
+    margin-top: 17px !important;
+    border: 1px solid rgba(218, 174, 111, .48) !important;
+    background: linear-gradient(145deg, rgba(218, 174, 111, .13), rgba(110, 72, 42, .13)) !important;
+    color: #e8c99c !important;
+}
+.panel-menu-lateral > a.enlace-contacto-lateral:hover {
+    border-color: #d8a65f !important;
+    background: linear-gradient(110deg, rgba(204, 151, 82, .24), rgba(116, 76, 42, .2)) !important;
+    color: #ffe0ad !important;
+}
+.panel-menu-lateral > a.enlace-contacto-lateral[aria-current="location"],
+.panel-menu-lateral > a.enlace-contacto-lateral.seleccionada {
+    background: linear-gradient(110deg, #f0d19b 0%, #d8a65f 54%, #bd8544 100%) !important;
+    color: #2a190d !important;
+}
+@media (max-width: 600px) {
+    .panel-menu-lateral > a { min-height: 50px !important; margin: 6px 0 !important; font-size: 13.5px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .panel-menu-lateral > a, .panel-menu-lateral > a::before { transition: none !important; }
+}
