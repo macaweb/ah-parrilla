@@ -9419,3 +9419,40 @@ input[type="reset"]:active {
         font-size: 10px !important;
     }
 }
+
+
+/* Acompañantes: rótulo integrado en la fotografía, sin cápsula */
+.galeria-acompanantes .acompanante-item span {
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 19px 8px 12px !important;
+    border: 0 !important;
+    border-top: 1px solid rgba(235,190,104,.8) !important;
+    border-radius: 0 !important;
+    background: linear-gradient(180deg, rgba(12,8,5,0) 0%, rgba(12,8,5,.82) 30%, rgba(12,8,5,.97) 100%) !important;
+    color: #fff2d9 !important;
+    font-size: clamp(14px, 1.6vw, 19px) !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+    letter-spacing: .25px !important;
+    text-align: center !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,.85) !important;
+    box-shadow: none !important;
+}
+@media (max-width: 600px) {
+    .galeria-acompanantes .acompanante-item span {
+        padding: 17px 4px 9px !important;
+        font-size: clamp(11px, 3vw, 14px) !important;
+        letter-spacing: 0 !important;
+    }
+}
+@media (max-width: 360px) {
+    .galeria-acompanantes .acompanante-item span {
+        padding: 15px 2px 8px !important;
+        font-size: 10px !important;
+    }
+}
