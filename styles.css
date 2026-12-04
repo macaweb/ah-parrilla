@@ -9119,3 +9119,122 @@ input[type="reset"]:active {
     transform: translateY(2px) scale(1.045) !important;
     box-shadow: inset 0 2px 5px rgba(91,43,16,.25), 0 0 0 4px rgba(225,123,53,.24), 0 2px 0 #713015 !important;
 }
+
+
+/* Rediseño de barra lateral AH PARRILLA: tipografía limpia, sin iconos ni emojis */
+.panel-menu-lateral {
+    padding: 0 24px 30px !important;
+    background: linear-gradient(160deg, #24170f 0%, #17100a 62%, #100b07 100%) !important;
+}
+.cabecera-menu-lateral {
+    min-height: 104px !important;
+    border-bottom: 1px solid rgba(220, 177, 112, .25) !important;
+}
+.marca-menu-lateral > span {
+    font-size: 20px !important;
+    letter-spacing: 2.1px !important;
+}
+.marca-menu-lateral small {
+    color: #bda486 !important;
+    font-size: 9px !important;
+    letter-spacing: 2.4px !important;
+}
+.titulo-navegacion-lateral {
+    margin: 27px 2px 13px !important;
+    color: #c6a16d !important;
+    font-size: 9px !important;
+    font-weight: 800 !important;
+    letter-spacing: 2.4px !important;
+}
+.panel-menu-lateral > a {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0 !important;
+    min-height: 54px !important;
+    margin: 0 !important;
+    padding: 0 13px !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(224, 194, 153, .13) !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #eee1cf !important;
+    font-family: inherit !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    letter-spacing: .15px !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: color .2s ease, background .2s ease, padding .2s ease !important;
+}
+.panel-menu-lateral > a::before {
+    content: "" !important;
+    display: block !important;
+    flex: 0 0 2px !important;
+    width: 2px !important;
+    height: 0 !important;
+    margin: 0 12px 0 0 !important;
+    border-radius: 2px !important;
+    background: #e4b66f !important;
+    box-shadow: none !important;
+    transition: height .2s ease !important;
+}
+.panel-menu-lateral > a::after {
+    display: none !important;
+    content: none !important;
+    animation: none !important;
+}
+.panel-menu-lateral > a:hover {
+    padding-left: 17px !important;
+    background: rgba(221, 177, 112, .055) !important;
+    color: #f5d6a2 !important;
+    border-color: rgba(224, 194, 153, .18) !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+.panel-menu-lateral > a.seleccionada,
+.panel-menu-lateral > a[aria-current="location"] {
+    padding-left: 17px !important;
+    border-color: rgba(224, 194, 153, .18) !important;
+    background: linear-gradient(90deg, rgba(210, 158, 83, .14), rgba(210, 158, 83, .025)) !important;
+    color: #f3ce91 !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+.panel-menu-lateral > a.seleccionada::before,
+.panel-menu-lateral > a[aria-current="location"]::before {
+    height: 23px !important;
+    width: 2px !important;
+    background: #e4b66f !important;
+    box-shadow: none !important;
+}
+.panel-menu-lateral > a.enlace-contacto-lateral {
+    min-height: 49px !important;
+    margin-top: 15px !important;
+    border: 1px solid rgba(220, 177, 112, .25) !important;
+    color: #d9bd91 !important;
+}
+.separador-menu-lateral {
+    margin: 18px 2px 4px !important;
+    height: 1px !important;
+    background: linear-gradient(90deg, transparent, rgba(220, 177, 112, .35), transparent) !important;
+}
+.separador-menu-lateral::before,
+.separador-menu-lateral::after {
+    display: none !important;
+}
+.pie-menu-lateral {
+    margin-top: auto !important;
+    padding-top: 30px !important;
+    color: #9d876e !important;
+    font-size: 11px !important;
+    font-style: normal !important;
+    letter-spacing: 1.2px !important;
+}
+@media (max-width: 600px) {
+    .panel-menu-lateral { padding: 0 22px 25px !important; }
+    .panel-menu-lateral > a { min-height: 52px !important; font-size: 14px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .panel-menu-lateral > a,
+    .panel-menu-lateral > a::before { transition: none !important; }
+}
