@@ -8811,3 +8811,38 @@ a:focus-visible {
         margin: 10px auto 17px !important;
     }
 }
+
+
+/* Navegación de categorías: botones con relieve 3D más llamativo */
+.categorias { gap: 10px; padding-top: 13px; padding-bottom: 15px; perspective: 700px; }
+.categorias a {
+    position: relative; min-height: 42px; padding: 9px 17px 11px;
+    border: 1px solid #bd8843; border-radius: 13px;
+    background: linear-gradient(155deg, #68431f 0%, #3b2615 54%, #24170e 100%);
+    color: #fff2dc; font-size: 12px; font-weight: 850; letter-spacing: .2px;
+    text-shadow: 0 1px 2px rgba(0,0,0,.55);
+    box-shadow: inset 0 2px 0 rgba(255,239,207,.28), inset 0 -3px 0 rgba(0,0,0,.28), 0 4px 0 #130c07, 0 7px 13px rgba(0,0,0,.48);
+    transform: translateY(-1px);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.categorias a:focus-visible { outline: 2px solid #ffe0a0; outline-offset: 3px; }
+@media (hover: hover) {
+    .categorias a:hover {
+        border-color: #ffe0a0; background: linear-gradient(155deg, #9a6429 0%, #70451d 55%, #442811 100%);
+        color: #fff9ec;
+        box-shadow: inset 0 2px 0 rgba(255,248,225,.42), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 0 #130c07, 0 10px 17px rgba(0,0,0,.55), 0 0 13px rgba(230,166,73,.18);
+        transform: translateY(-3px);
+    }
+}
+.categorias a:active {
+    border-color: #f5c878; background: linear-gradient(145deg, #d99b43, #a96320);
+    color: #241407; text-shadow: none;
+    box-shadow: inset 0 2px 5px rgba(75,39,8,.35), 0 1px 0 #130c07;
+    transform: translateY(3px) scale(.98);
+}
+@media (max-width: 600px) {
+    .categorias { gap: 9px; padding: 12px 14px 14px; }
+    .categorias a { min-height: 41px; padding: 9px 15px 10px; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .categorias a { transition: none; } }
