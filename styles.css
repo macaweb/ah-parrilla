@@ -9456,3 +9456,42 @@ input[type="reset"]:active {
         font-size: 10px !important;
     }
 }
+
+
+/* Acompañantes: conservar el rótulo inferior y recuperar el recuadro */
+.galeria-acompanantes .acompanante-item span {
+    right: auto !important;
+    bottom: 9px !important;
+    left: 50% !important;
+    width: max-content !important;
+    max-width: calc(100% - 14px) !important;
+    margin: 0 !important;
+    padding: 8px 14px !important;
+    border: 1.5px solid #e8b94f !important;
+    border-radius: 12px !important;
+    background: rgba(18,12,8,.94) !important;
+    color: #fff8eb !important;
+    font-size: clamp(13px, 1.4vw, 17px) !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+    letter-spacing: .1px !important;
+    text-align: center !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.7) !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,239,205,.12) !important;
+    transform: translateX(-50%) !important;
+}
+@media (max-width: 600px) {
+    .galeria-acompanantes .acompanante-item span {
+        bottom: 6px !important;
+        max-width: calc(100% - 8px) !important;
+        padding: 6px 8px !important;
+        border-radius: 9px !important;
+        font-size: clamp(11px, 2.9vw, 14px) !important;
+    }
+}
+@media (max-width: 360px) {
+    .galeria-acompanantes .acompanante-item span {
+        padding: 5px 5px !important;
+        font-size: 10px !important;
+    }
+}
