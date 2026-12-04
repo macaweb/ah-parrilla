@@ -8972,17 +8972,17 @@ input[type="reset"]:active {
 
 
 /* Mis pedidos: más calidez, contraste y profundidad sin recargar de líneas doradas */
-#fondo-carrito .contenido-carrito {
+#carrito-fondo .contenido-carrito {
     background:
         radial-gradient(ellipse at 92% 4%, rgba(211, 84, 0, .10), transparent 38%),
         linear-gradient(180deg, #130d09 0%, #100b08 48%, #160e09 100%);
 }
-#fondo-carrito .item-carrito {
+#carrito-fondo .item-carrito {
     border: 1px solid rgba(177, 111, 57, .42);
     background: linear-gradient(145deg, #2a1a10 0%, #1b120c 62%, #17100b 100%);
     box-shadow: inset 0 1px 0 rgba(255, 224, 184, .055);
 }
-#fondo-carrito .total-carrito {
+#carrito-fondo .total-carrito {
     margin: 18px 0 22px;
     padding: 14px 15px;
     border: 1px solid rgba(190, 112, 49, .38);
@@ -8990,7 +8990,7 @@ input[type="reset"]:active {
     background: linear-gradient(120deg, rgba(120, 62, 28, .34), rgba(48, 29, 17, .72));
     box-shadow: inset 0 1px 0 rgba(255, 226, 191, .06);
 }
-#fondo-carrito .formulario-pedido {
+#carrito-fondo .formulario-pedido {
     gap: 14px;
     margin-top: 4px;
     padding: 17px 15px 16px;
@@ -9001,33 +9001,33 @@ input[type="reset"]:active {
         linear-gradient(145deg, #25170f 0%, #1a110b 58%, #21140c 100%);
     box-shadow: inset 0 1px 0 rgba(255, 231, 202, .07), 0 10px 25px rgba(0, 0, 0, .2);
 }
-#fondo-carrito .formulario-pedido h3 {
+#carrito-fondo .formulario-pedido h3 {
     margin: 0 0 3px;
     color: #f1b56a;
     font-size: 18px;
     letter-spacing: .15px;
 }
-#fondo-carrito .formulario-pedido label {
+#carrito-fondo .formulario-pedido label {
     color: #f8e8d5;
     font-size: 12px;
 }
-#fondo-carrito .formulario-pedido input,
-#fondo-carrito .formulario-pedido textarea,
-#fondo-carrito .formulario-pedido select {
+#carrito-fondo .formulario-pedido input,
+#carrito-fondo .formulario-pedido textarea,
+#carrito-fondo .formulario-pedido select {
     border: 1px solid rgba(174, 119, 78, .52);
     border-radius: 9px;
     background: linear-gradient(180deg, #160f0b, #21150e);
     color: #fff8ed;
     transition: border-color .18s ease, background .18s ease, box-shadow .18s ease;
 }
-#fondo-carrito .formulario-pedido input:focus,
-#fondo-carrito .formulario-pedido textarea:focus,
-#fondo-carrito .formulario-pedido select:focus {
+#carrito-fondo .formulario-pedido input:focus,
+#carrito-fondo .formulario-pedido textarea:focus,
+#carrito-fondo .formulario-pedido select:focus {
     border-color: #d98b4e;
     background: #25170f;
     box-shadow: 0 0 0 3px rgba(211, 100, 47, .16);
 }
-#fondo-carrito .enviar-pedido {
+#carrito-fondo .enviar-pedido {
     min-height: 54px;
     margin-top: 8px;
     border: 1px solid #e8ad68;
@@ -9044,7 +9044,7 @@ input[type="reset"]:active {
     touch-action: manipulation;
 }
 @media (hover: hover) and (pointer: fine) {
-    #fondo-carrito .enviar-pedido:hover {
+    #carrito-fondo .enviar-pedido:hover {
         border-color: #ffd29a !important;
         background: linear-gradient(135deg, #f08b42 0%, #d76527 55%, #b94a1c 100%) !important;
         filter: brightness(1.06);
@@ -9052,7 +9052,7 @@ input[type="reset"]:active {
         box-shadow: inset 0 1px 0 rgba(255, 239, 219, .42), 0 5px 0 #713015, 0 11px 19px rgba(0, 0, 0, .4) !important;
     }
 }
-#fondo-carrito .enviar-pedido:active {
+#carrito-fondo .enviar-pedido:active {
     border-color: #ffe0b5 !important;
     background: linear-gradient(135deg, #ffc078 0%, #ed8b42 52%, #d9652a 100%) !important;
     color: #32190d !important;
@@ -9061,15 +9061,15 @@ input[type="reset"]:active {
     transform: scale(1.055) translateY(1px) !important;
     box-shadow: inset 0 2px 5px rgba(91, 43, 16, .24), 0 0 0 4px rgba(225, 123, 53, .22), 0 2px 0 #713015 !important;
 }
-#fondo-carrito .enviar-pedido:focus-visible {
+#carrito-fondo .enviar-pedido:focus-visible {
     outline: 2px solid #ffd29a !important;
     outline-offset: 4px;
 }
 @media (prefers-reduced-motion: reduce) {
-    #fondo-carrito .enviar-pedido,
-    #fondo-carrito .formulario-pedido input,
-    #fondo-carrito .formulario-pedido textarea,
-    #fondo-carrito .formulario-pedido select {
+    #carrito-fondo .enviar-pedido,
+    #carrito-fondo .formulario-pedido input,
+    #carrito-fondo .formulario-pedido textarea,
+    #carrito-fondo .formulario-pedido select {
         transition: none !important;
     }
 }
@@ -9088,4 +9088,34 @@ input[type="reset"]:active {
 #carrito-fondo .sobrelinea-carrito b {
     color: #d99b42;
     font: inherit;
+}
+
+/* Refuerzo final: botón de envío siempre visible con acabado terracota 3D */
+#carrito-fondo #formulario-pedido button[type="submit"],
+#carrito-fondo #formulario-pedido .enviar-pedido,
+#carrito-fondo button.enviar-pedido {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 56px !important;
+    padding: 14px 18px !important;
+    border: 1px solid #f2c184 !important;
+    border-radius: 13px !important;
+    background: linear-gradient(145deg, #f09a50 0%, #d9652c 48%, #a94017 100%) !important;
+    color: #fff8ed !important;
+    font-weight: 900 !important;
+    text-shadow: 0 1px 2px rgba(65, 25, 7, .5) !important;
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.3), inset 0 -2px 0 rgba(91,35,11,.22), 0 4px 0 #713015, 0 9px 17px rgba(0,0,0,.38) !important;
+    transition: transform .18s ease, filter .18s ease, box-shadow .18s ease !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+}
+#carrito-fondo #formulario-pedido button[type="submit"]:active,
+#carrito-fondo #formulario-pedido .enviar-pedido:active,
+#carrito-fondo button.enviar-pedido:active {
+    background: linear-gradient(145deg, #ffc078 0%, #ed8b42 52%, #d9652a 100%) !important;
+    color: #32190d !important;
+    transform: translateY(2px) scale(1.045) !important;
+    box-shadow: inset 0 2px 5px rgba(91,43,16,.25), 0 0 0 4px rgba(225,123,53,.24), 0 2px 0 #713015 !important;
 }
