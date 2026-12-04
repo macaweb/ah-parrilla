@@ -8883,3 +8883,50 @@ a:focus-visible {
         transition: none !important;
     }
 }
+
+
+/* Acabado general de botones: limpio, fino, 3D sin sombras y zoom al presionar */
+button,
+.categorias a,
+a[role="button"],
+input[type="button],
+input[type="submit"],
+input[type="reset"] {
+    border-radius: 11px;
+    box-shadow: none !important;
+    transition: transform .18s cubic-bezier(.2,.8,.2,1), filter .18s ease, background .18s ease, border-color .18s ease !important;
+    transform-style: preserve-3d;
+    -webkit-tap-highlight-color: transparent;
+}
+@media (hover: hover) {
+    button:hover,
+    .categorias a:hover,
+    a[role="button"]:hover,
+    input[type="button"]:hover,
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+        box-shadow: none !important;
+        filter: brightness(1.07);
+        transform: translateY(-1px) scale(1.015) !important;
+    }
+}
+button:active,
+.categorias a:active,
+a[role="button"]:active,
+input[type="button"]:active,
+input[type="submit"]:active,
+input[type="reset"]:active {
+    box-shadow: none !important;
+    filter: brightness(1.12);
+    transform: scale(1.065) translateY(-1px) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    button,
+    .categorias a,
+    a[role="button"],
+    input[type="button"],
+    input[type="submit"],
+    input[type="reset"] {
+        transition: none !important;
+    }
+}
