@@ -9378,3 +9378,44 @@ input[type="reset"]:active {
 @media (prefers-reduced-motion: reduce) {
     .panel-menu-lateral > a, .panel-menu-lateral > a::before { transition: none !important; }
 }
+
+
+/* Acompañantes del almuerzo: nombres más visibles sobre las fotografías */
+.galeria-acompanantes .acompanante-item span {
+    box-sizing: border-box !important;
+    right: 8px !important;
+    bottom: 9px !important;
+    left: 8px !important;
+    width: max-content !important;
+    max-width: calc(100% - 16px) !important;
+    padding: 8px 13px !important;
+    border: 1.5px solid #f0c56b !important;
+    border-radius: 999px !important;
+    background: linear-gradient(180deg, rgba(28,19,12,.97), rgba(12,8,5,.97)) !important;
+    color: #fffaf1 !important;
+    font-size: clamp(13px, 1.35vw, 17px) !important;
+    font-weight: 900 !important;
+    line-height: 1.18 !important;
+    letter-spacing: .12px !important;
+    text-align: center !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.7) !important;
+    box-shadow: 0 2px 0 rgba(0,0,0,.45), inset 0 1px 0 rgba(255,239,205,.16) !important;
+}
+@media (max-width: 600px) {
+    .galeria-acompanantes .acompanante-item span {
+        right: 4px !important;
+        bottom: 6px !important;
+        left: 4px !important;
+        max-width: calc(100% - 8px) !important;
+        padding: 6px 5px !important;
+        border-radius: 10px !important;
+        font-size: clamp(10px, 2.8vw, 13px) !important;
+        line-height: 1.15 !important;
+    }
+}
+@media (max-width: 360px) {
+    .galeria-acompanantes .acompanante-item span {
+        padding: 5px 3px !important;
+        font-size: 10px !important;
+    }
+}
