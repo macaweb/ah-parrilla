@@ -8734,3 +8734,30 @@ a:focus-visible {
         transition: none !important;
     }
 }
+
+
+/* Relieve más visible en los selectores de acompañamientos */
+.selector-especial .opcion-pedido-boton,
+.selector-almuerzos .opcion-pedido-boton {
+    border-color: rgba(216, 189, 141, .48) !important;
+    background: linear-gradient(155deg, #302216 0%, #1b120b 58%, #130d08 100%) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 239, 210, .13), inset 0 -2px 0 rgba(0, 0, 0, .34), 0 4px 0 #090604, 0 7px 13px rgba(0, 0, 0, .42) !important;
+}
+.selector-especial .opcion-pedido-boton:hover,
+.selector-almuerzos .opcion-pedido-boton:hover {
+    border-color: rgba(235, 199, 137, .78) !important;
+    background: linear-gradient(155deg, #3a2919 0%, #21160d 100%) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 245, 225, .18), 0 4px 0 #090604, 0 10px 17px rgba(0, 0, 0, .48) !important;
+    transform: translateY(-2px) !important;
+}
+.selector-especial .opcion-pedido-boton:active,
+.selector-almuerzos .opcion-pedido-boton:active {
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, .3), 0 1px 1px rgba(0, 0, 0, .2) !important;
+    transform: translateY(2px) !important;
+}
+.selector-especial .opcion-pedido-boton.seleccionada,
+.selector-almuerzos .opcion-pedido-boton.seleccionada {
+    border-color: #dfc18d !important;
+    background: linear-gradient(145deg, #f0dfbf 0%, #d4bd91 100%) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, .58), inset 0 -2px 0 rgba(92, 65, 31, .13), 0 3px 0 #8c754f, 0 7px 13px rgba(0, 0, 0, .34) !important;
+}
