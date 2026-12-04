@@ -8791,11 +8791,11 @@ a:focus-visible {
     min-width: 190px;
     margin: 12px auto 16px !important;
     padding: 14px 30px 16px !important;
-    border: 2px solid #fff0a6 !important;
+    border: 2px solid #f4df9b !important;
     border-radius: 16px !important;
     color: #382000 !important;
-    background: linear-gradient(145deg, #fff59b 0%, #ffdc35 42%, #ffb300 100%) !important;
-    font-size: clamp(34px, 7vw, 44px) !important;
+    background: linear-gradient(145deg, #f8e8a8 0%, #f0ca62 48%, #dfa13a 100%) !important;
+    font-size: clamp(32px, 6.5vw, 40px) !important;
     font-weight: 1000 !important;
     line-height: 1 !important;
     letter-spacing: -.04em !important;
@@ -8807,7 +8807,7 @@ a:focus-visible {
     .especial-dia .datos-especial .precio-nombre-especial {
         min-width: 175px;
         padding: 13px 26px 15px !important;
-        font-size: 36px !important;
+        font-size: 33px !important;
         margin: 10px auto 17px !important;
     }
 }
