@@ -363,9 +363,9 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     };
 
-    // Opciones del especial: ahora viven directamente en el JavaScript;
-    // ya no dependen de listas duplicadas en el HTML.
-    const opcionesSopasCompartidas = ['Fríjoles', 'Sopa de guineo', 'Crema de cebolla'];
+    // Opciones de sopas para cada selector.
+    const opcionesSopasAlmuerzos = ['Fríjoles', 'Sancocho'];
+    const opcionesSopasEspecial = ['Fríjoles', 'Sopa de guineo', 'Crema de cebolla'];
     const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de mora', 'Chicha de piña'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
@@ -387,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
         grupoSopas.className = 'grupo-opciones-contenedor grupo-sopas-acompanamiento';
         const grupoBebidas = document.createElement('div');
         grupoBebidas.className = 'grupo-opciones-contenedor grupo-bebidas-acompanamiento';
-        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasCompartidas);
+        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasAlmuerzos);
         const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasCompartidas);
 
         const botonAgregarAlmuerzo = document.createElement('button');
@@ -688,7 +688,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (bloqueEspecial) {
         const contenedorSopas = document.getElementById('opciones-sopa-especial');
         const contenedorBebidas = document.getElementById('opciones-bebida-especial');
-        const selectorSopas = crearGrupoOpciones(contenedorSopas, 'Sopa o crema', opcionesSopasCompartidas);
+        const selectorSopas = crearGrupoOpciones(contenedorSopas, 'Sopa o crema', opcionesSopasEspecial);
         const selectorBebidas = crearGrupoOpciones(contenedorBebidas, 'Jugo o bebida', opcionesBebidasCompartidas);
         const botonAgregarEspecial = document.getElementById('agregar-menu-especial');
         botonAgregarEspecial.textContent = 'Agregar +';
