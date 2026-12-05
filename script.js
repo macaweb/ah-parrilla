@@ -679,9 +679,13 @@ document.addEventListener('DOMContentLoaded', () => {
         actualizarTexto();
     }
 
-    // El especial requiere una sopa o crema y una bebida, sin cobros adicionales.
+    // El especial del día no se muestra ni se habilita los sábados.
     const bloqueEspecial = document.querySelector('.especial-dia');
-    if (bloqueEspecial) {
+    const esSabado = new Date().getDay() === 6;
+    if (bloqueEspecial && esSabado) {
+        bloqueEspecial.hidden = true;
+        bloqueEspecial.style.display = 'none';
+    } else if (bloqueEspecial) {
         const contenedorSopas = document.getElementById('opciones-sopa-especial');
         const contenedorBebidas = document.getElementById('opciones-bebida-especial');
         const selectorSopas = crearGrupoOpciones(contenedorSopas, 'Sopa o crema', opcionesSopasCompartidas);
