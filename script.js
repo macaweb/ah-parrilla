@@ -366,6 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Opciones de sopas para cada selector.
     const opcionesSopasAlmuerzos = ['Fríjoles', 'Sancocho'];
     const opcionesSopasEspecial = ['Fríjoles', 'Sopa de guineo', 'Crema de cebolla'];
+    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de piña'];
     const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de mora', 'Chicha de piña'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
@@ -388,7 +389,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const grupoBebidas = document.createElement('div');
         grupoBebidas.className = 'grupo-opciones-contenedor grupo-bebidas-acompanamiento';
         const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasAlmuerzos);
-        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasCompartidas);
+        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasAlmuerzos);
 
         const botonAgregarAlmuerzo = document.createElement('button');
         botonAgregarAlmuerzo.type = 'button';
