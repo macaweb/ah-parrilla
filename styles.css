@@ -9633,3 +9633,61 @@ img,
 @media (prefers-reduced-motion: reduce) {
     .categorias a { transition: none !important; }
 }
+
+
+/* Navegación superior: acabado de botón 3D y selección persistente */
+.categorias a {
+    position: relative !important;
+    isolation: isolate !important;
+    border: 1px solid #a8753e !important;
+    border-bottom: 3px solid #70451f !important;
+    border-radius: 11px !important;
+    background: linear-gradient(180deg, #49301f 0%, #302014 52%, #24170f 100%) !important;
+    color: #f6e8d2 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 240, 215, .22),
+                inset 0 -2px 0 rgba(0, 0, 0, .25) !important;
+    transform: translateY(0) !important;
+    transition: background .2s ease, border-color .2s ease, color .2s ease,
+                transform .16s ease, filter .2s ease !important;
+}
+.categorias a::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 3px !important;
+    z-index: -1 !important;
+    border: 1px solid rgba(255, 226, 185, .08) !important;
+    border-radius: 7px !important;
+    pointer-events: none !important;
+}
+.categorias a.seleccionada,
+.categorias a[aria-current="location"] {
+    border-color: #f0c77f !important;
+    border-bottom-color: #93602b !important;
+    background: linear-gradient(180deg, #f2d59e 0%, #dfb36e 48%, #c58b49 100%) !important;
+    color: #28180c !important;
+    font-weight: 900 !important;
+    filter: saturate(1.06) !important;
+    box-shadow: inset 0 2px 0 rgba(255, 252, 232, .68),
+                inset 0 -2px 0 rgba(113, 68, 27, .22) !important;
+}
+.categorias a:active {
+    transform: translateY(2px) scale(.975) !important;
+    border-bottom-width: 1px !important;
+    background: linear-gradient(180deg, #e9c17e, #c58a48) !important;
+    color: #241509 !important;
+}
+.categorias a:focus-visible {
+    outline: 2px solid #f0c77f !important;
+    outline-offset: 3px !important;
+}
+@media (hover: hover) and (pointer: fine) {
+    .categorias a:hover:not(.seleccionada):not([aria-current="location"]) {
+        border-color: #d6a766 !important;
+        background: linear-gradient(180deg, #604126 0%, #3e2919 100%) !important;
+        color: #ffe7c1 !important;
+        transform: translateY(-2px) !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .categorias a { transition: none !important; }
+}
