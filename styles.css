@@ -10559,3 +10559,42 @@ img,
     max-height: 370px !important;
   }
 }
+
+
+/* Corrección final de fotografías en escritorio: prioridad y caché nueva. */
+@media (min-width: 800px) {
+  .menu .categoria-menu img.imagen-categoria {
+    display: block !important;
+    width: 100% !important;
+    height: clamp(320px, 30vw, 440px) !important;
+    min-height: 320px !important;
+    max-height: 440px !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    flex: 0 0 auto !important;
+    margin: 14px 0 22px !important;
+    border-radius: 14px !important;
+    background: transparent !important;
+    transform: none !important;
+  }
+
+  #almuerzos img.imagen-categoria {
+    height: clamp(340px, 32vw, 460px) !important;
+    min-height: 340px !important;
+    max-height: 460px !important;
+  }
+}
+
+@media (min-width: 1400px) {
+  .menu .categoria-menu img.imagen-categoria {
+    height: 420px !important;
+    min-height: 420px !important;
+    max-height: 420px !important;
+  }
+
+  #almuerzos img.imagen-categoria {
+    height: 460px !important;
+    min-height: 460px !important;
+    max-height: 460px !important;
+  }
+}
