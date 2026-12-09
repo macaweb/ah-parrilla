@@ -10733,3 +10733,11 @@ img,
     object-position: center 75% !important;
   }
 }
+
+
+/* Almuerzos: bajar el encuadre de la fotografía otro 10% en escritorio. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    object-position: 90% 80% !important;
+  }
+}
