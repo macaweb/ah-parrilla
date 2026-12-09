@@ -10679,3 +10679,14 @@ img,
     object-position: center 65% !important;
   }
 }
+
+
+/* Desayunos: alejar la fotografía un 15% para probar el encuadre. */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria {
+    width: 85% !important;
+    max-width: 85% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
