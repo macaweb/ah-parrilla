@@ -11583,3 +11583,27 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* Escritorio amplio: separar Domicilios de la marca y llevar Domicilios/Redes hacia la derecha. */
+@media (min-width: 1100px) {
+  .pie-pagina .footer-contenido-final {
+    grid-template-columns: minmax(260px, 1.35fr) minmax(190px, .95fr) minmax(250px, 1.15fr) minmax(220px, 1fr) !important;
+    column-gap: clamp(42px, 4.5vw, 76px) !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-domicilios,
+  .pie-pagina .footer-contenido-final .footer-redes {
+    align-items: flex-end !important;
+    text-align: right !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-domicilios h3,
+  .pie-pagina .footer-contenido-final .footer-redes h3 {
+    text-align: right !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-contenido-final .footer-redes a.footer-red-link {
+    justify-content: flex-end !important;
+    align-self: flex-end !important;
+    text-align: right !important;
+  }
+}
