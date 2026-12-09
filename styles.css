@@ -10616,3 +10616,14 @@ img,
     object-position: center center !important;
   }
 }
+
+
+/* Almuerzos: ampliar la fotografía un 10% adicional, solo en escritorio. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
