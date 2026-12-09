@@ -11705,3 +11705,31 @@ img,
     text-align: left !important;
   }
 }
+
+
+/* Derechos reservados: ocupar toda la fila del footer y centrar el texto realmente. */
+.pie-pagina > .footer-pie {
+  display: block !important;
+  box-sizing: border-box !important;
+  grid-column: 1 / -1 !important;
+  justify-self: stretch !important;
+  align-self: stretch !important;
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  position: static !important;
+  left: auto !important;
+  right: auto !important;
+  transform: none !important;
+  text-align: center !important;
+}
+.pie-pagina > .footer-pie > span {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
