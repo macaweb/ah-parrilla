@@ -10272,3 +10272,239 @@ img,
     box-sizing: border-box;
   }
 }
+
+
+/* ==========================================================
+   AH PARRILLA — COMPOSICIÓN DEFINITIVA PARA ESCRITORIO
+   Diseño equilibrado, sin alturas forzadas ni recortes agresivos.
+   La vista móvil permanece sin cambios.
+   ========================================================== */
+@media (min-width: 800px) {
+    .menu {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-auto-flow: row !important;
+        grid-auto-rows: auto !important;
+        align-items: start !important;
+        column-gap: clamp(22px, 2.2vw, 34px) !important;
+        row-gap: clamp(22px, 2.2vw, 32px) !important;
+        width: min(calc(100% - 64px), 1440px) !important;
+        max-width: 1440px !important;
+        margin: 0 auto !important;
+        padding: 38px 0 64px !important;
+    }
+
+    .bienvenida-carta,
+    .categorias,
+    .especial-dia,
+    #desayunos,
+    #almuerzos {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        max-width: none !important;
+        justify-self: stretch !important;
+    }
+
+    .bienvenida-carta,
+    .categorias {
+        box-sizing: border-box !important;
+    }
+
+    .especial-dia {
+        box-sizing: border-box !important;
+        padding: clamp(18px, 2vw, 30px) !important;
+        margin: 0 !important;
+    }
+
+    .card-especial {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        max-width: 1320px !important;
+        margin: 0 auto !important;
+        padding: clamp(22px, 2.4vw, 36px) !important;
+    }
+
+    .banner-destacado {
+        margin-bottom: 22px !important;
+        text-align: center !important;
+    }
+
+    .especial-dia .detalle-especial {
+        display: grid !important;
+        grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) !important;
+        align-items: center !important;
+        gap: clamp(24px, 3vw, 44px) !important;
+    }
+
+    .especial-dia .presentacion-especial {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        min-width: 0 !important;
+        text-align: center !important;
+    }
+
+    .especial-dia .foto-especial {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100% !important;
+        max-height: 390px !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        align-self: center !important;
+        border-radius: 14px !important;
+    }
+
+    .especial-dia .datos-especial {
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .especial-dia .selector-almuerzos.selector-especial {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: clamp(20px, 2vw, 30px) !important;
+    }
+
+    /* Tarjetas: altura natural, sin estirar listas ni crear huecos internos. */
+    .categoria-menu {
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-self: start !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        margin: 0 !important;
+        padding: clamp(20px, 1.9vw, 28px) !important;
+        border: 1px solid rgba(190, 145, 91, .3) !important;
+        border-radius: 18px !important;
+        background: linear-gradient(155deg, rgba(45, 31, 20, .96), rgba(24, 17, 12, .96)) !important;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(255, 235, 205, .045) !important;
+        overflow: hidden;
+    }
+
+    .categoria-menu > h2 {
+        margin: 0 0 8px !important;
+        font-size: clamp(22px, 1.7vw, 28px) !important;
+        line-height: 1.2 !important;
+    }
+
+    .categoria-menu .descripcion-categoria {
+        min-height: 0 !important;
+        margin: 0 0 14px !important;
+    }
+
+    .categoria-menu .imagen-categoria {
+        display: block !important;
+        flex: 0 1 auto !important;
+        width: 100% !important;
+        height: clamp(180px, 17vw, 260px) !important;
+        min-height: 0 !important;
+        max-height: 260px !important;
+        aspect-ratio: auto !important;
+        margin: 8px 0 18px !important;
+        padding: 0 !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        background: rgba(10, 7, 5, .18) !important;
+        border-radius: 12px !important;
+    }
+
+    .categoria-menu .lista-platos {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 9px !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .categoria-menu .plato-listado {
+        box-sizing: border-box !important;
+        min-height: 54px !important;
+        padding: 12px 14px !important;
+    }
+
+    .categoria-menu .sabores-jugos {
+        width: 100% !important;
+        margin: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Almuerzos tiene más contenido, por eso conserva una fila panorámica. */
+    #almuerzos {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    #almuerzos .imagen-categoria {
+        height: clamp(210px, 20vw, 300px) !important;
+        max-height: 300px !important;
+        object-fit: contain !important;
+    }
+
+    #almuerzos .galeria-acompanantes {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        max-width: 980px !important;
+        margin: 18px auto !important;
+    }
+
+    #almuerzos .lista-platos {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px 14px !important;
+        margin: 18px 0 0 !important;
+    }
+
+    #almuerzos .plato-listado {
+        min-height: 54px !important;
+    }
+
+    #bebidas {
+        width: 100% !important;
+        justify-self: stretch !important;
+    }
+
+    #bebidas .lista-platos {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    #jugos .sabores-jugos {
+        margin-top: 0 !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .menu {
+        width: min(calc(100% - 96px), 1520px) !important;
+        max-width: 1520px !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        column-gap: 36px !important;
+        row-gap: 30px !important;
+    }
+
+    .bienvenida-carta,
+    .categorias,
+    .especial-dia,
+    #desayunos,
+    #almuerzos {
+        grid-column: 1 / -1 !important;
+    }
+
+    .categoria-menu {
+        padding: 28px !important;
+    }
+
+    #almuerzos .lista-platos {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
