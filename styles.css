@@ -10810,3 +10810,11 @@ img,
     object-position: center 73% !important;
   }
 }
+
+
+/* Jugos naturales: desplazar el encuadre 10% hacia la izquierda (solo PC). */
+@media (min-width: 800px) {
+  .menu #jugos img.imagen-categoria {
+    object-position: 60% 60% !important;
+  }
+}
