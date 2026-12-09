@@ -11117,3 +11117,101 @@ img,
     grid-column: 1 / -1 !important;
   }
 }
+
+
+/* VISIBILIDAD FORZADA DE LA MARCA AH PARRILLA EN TODAS LAS PANTALLAS */
+.pie-pagina,
+.pie-pagina > .footer-contenido-final,
+.pie-pagina > .footer-contenido-final > .footer-marca {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  position: relative !important;
+  transform: none !important;
+}
+
+.pie-pagina > .footer-contenido-final {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.pie-pagina > .footer-contenido-final > .footer-marca {
+  grid-column: 1 / -1 !important;
+  grid-row: 1 !important;
+  align-self: start !important;
+  justify-self: start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 24px !important;
+  padding: 0 !important;
+  text-align: left !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.pie-pagina .footer-marca .footer-sobrelinea,
+.pie-pagina .footer-marca h2,
+.pie-pagina .footer-marca h2 span,
+.pie-pagina .footer-marca > p:last-child {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  transform: none !important;
+  text-indent: 0 !important;
+  white-space: normal !important;
+}
+
+.pie-pagina .footer-marca .footer-sobrelinea {
+  margin: 0 0 9px !important;
+  color: #e5a93b !important;
+  font-size: 10px !important;
+  line-height: 1.4 !important;
+  letter-spacing: .2em !important;
+}
+
+.pie-pagina .footer-marca h2 {
+  margin: 0 0 11px !important;
+  color: #fff !important;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: clamp(27px, 2.2vw, 36px) !important;
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  letter-spacing: .035em !important;
+}
+
+.pie-pagina .footer-marca h2 span {
+  display: inline !important;
+  color: #e5a93b !important;
+}
+
+.pie-pagina .footer-marca > p:last-child {
+  max-width: 290px !important;
+  margin: 0 !important;
+  color: #d0c5b8 !important;
+  font-size: 13px !important;
+  line-height: 1.65 !important;
+}
+
+@media (min-width: 800px) {
+  .pie-pagina > .footer-contenido-final {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .9fr) minmax(0, 1.2fr) minmax(0, 1fr) !important;
+  }
+  .pie-pagina > .footer-contenido-final > .footer-marca {
+    grid-column: auto !important;
+    margin: 0 !important;
+  }
+}
