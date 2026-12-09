@@ -9691,3 +9691,229 @@ img,
 @media (prefers-reduced-motion: reduce) {
     .categorias a { transition: none !important; }
 }
+
+/* ==========================================================
+   AH PARRILLA — EXPERIENCIA DE ESCRITORIO
+   Solo aplica desde 800px; conserva intacta la vista móvil.
+   ========================================================== */
+@media (min-width: 800px) {
+    /* La portada deja de estar limitada al ancho móvil */
+    main {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+    }
+
+    .portada {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+    }
+
+    .portada-visual {
+        width: 100% !important;
+        max-width: 1680px !important;
+        margin: 0 auto !important;
+    }
+
+    .portada-visual .imagen-portada {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: min(48vw, 620px) !important;
+        margin-top: 82px !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+
+    .video-fuego-portada {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+    }
+
+    .separador-portada {
+        max-width: 1500px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    /* Carta amplia, centrada y con mejor aprovechamiento del monitor */
+    .menu {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: start !important;
+        column-gap: clamp(28px, 3.2vw, 54px) !important;
+        row-gap: 30px !important;
+        width: min(100% - 64px, 1480px) !important;
+        max-width: 1480px !important;
+        margin: 0 auto !important;
+        padding: 42px 0 70px !important;
+    }
+
+    .bienvenida-carta,
+    .categorias,
+    .especial-dia {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+    }
+
+    .bienvenida-carta {
+        max-width: 980px !important;
+        margin: 0 auto 4px !important;
+        padding: 28px 34px !important;
+    }
+
+    /* En escritorio, categorías visibles como navegación horizontal */
+    .categorias {
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 100 !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 14px 18px !important;
+        border-radius: 14px !important;
+        backdrop-filter: blur(12px);
+    }
+
+    .categorias a {
+        min-height: 44px !important;
+        padding: 10px 20px !important;
+        font-size: 13px !important;
+    }
+
+    /* El especial ocupa todo el ancho y respira más */
+    .especial-dia {
+        margin: 0 !important;
+        padding: clamp(24px, 3vw, 42px) !important;
+    }
+
+    .card-especial {
+        width: 100% !important;
+        max-width: 1260px !important;
+        margin: 0 auto !important;
+        padding: clamp(26px, 3vw, 44px) !important;
+    }
+
+    .especial-dia .detalle-especial {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+        align-items: center !important;
+        gap: clamp(24px, 3vw, 48px) !important;
+    }
+
+    .presentacion-especial {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) !important;
+        gap: 22px !important;
+    }
+
+    .foto-especial {
+        height: clamp(220px, 22vw, 320px) !important;
+    }
+
+    .selector-almuerzos.selector-especial {
+        width: 100% !important;
+        max-width: none !important;
+    }
+
+    /* Las secciones se organizan en dos columnas; almuerzos conserva
+       el ancho completo por la cantidad de información que contiene. */
+    .categoria-menu {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 22px !important;
+        border: 1px solid rgba(151, 103, 57, .28);
+        border-radius: 18px;
+        background: linear-gradient(150deg, rgba(30, 20, 13, .82), rgba(15, 11, 8, .72));
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .16), inset 0 1px 0 rgba(255, 235, 205, .035);
+        scroll-margin-top: 92px !important;
+    }
+
+    #almuerzos {
+        grid-column: 1 / -1 !important;
+    }
+
+    .categoria-menu > h2 {
+        font-size: clamp(23px, 2vw, 30px) !important;
+        margin-bottom: 8px !important;
+    }
+
+    .descripcion-categoria {
+        font-size: 14px !important;
+        margin-bottom: 16px !important;
+    }
+
+    .imagen-categoria {
+        width: 100% !important;
+        height: clamp(190px, 18vw, 270px) !important;
+        aspect-ratio: 16 / 9 !important;
+        margin: 16px 0 20px !important;
+        object-fit: cover !important;
+        border-radius: 12px !important;
+    }
+
+    .lista-platos {
+        gap: 10px !important;
+    }
+
+    .lista-platos .plato-listado {
+        min-height: 62px !important;
+        padding: 14px 16px !important;
+    }
+
+    .lista-platos .plato-listado h3 {
+        font-size: 15px !important;
+    }
+
+    .lista-platos .plato-listado p {
+        font-size: 13px !important;
+    }
+
+    .lista-platos .plato-listado > strong {
+        font-size: 16px !important;
+    }
+
+    #almuerzos .galeria-acompanantes {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        max-width: 880px !important;
+        margin-right: auto !important;
+        margin-left: auto !important;
+    }
+
+    /* Pie de página más ancho y distribuido */
+    .pie-pagina {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding: 48px max(40px, calc((100% - 1380px) / 2)) 24px !important;
+    }
+
+    .footer-contenido-final {
+        width: 100% !important;
+        max-width: 1380px !important;
+        margin: 0 auto !important;
+        grid-template-columns: minmax(220px, 1.25fr) repeat(3, minmax(180px, 1fr)) !important;
+        gap: clamp(28px, 4vw, 64px) !important;
+    }
+
+    .footer-contenido-final .footer-marca {
+        grid-column: auto !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .menu {
+        width: min(100% - 100px, 1560px) !important;
+        max-width: 1560px !important;
+    }
+
+    .categoria-menu {
+        padding: 28px !important;
+    }
+}
+
