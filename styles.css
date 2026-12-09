@@ -10598,3 +10598,31 @@ img,
     max-height: 460px !important;
   }
 }
+
+
+/* AJUSTE DEFINITIVO DE FOTOGRAFÍAS EN PC:
+   conservar proporciones, evitar recortes y aprovechar el ancho disponible. */
+@media (min-width: 800px) {
+  .menu .categoria-menu img.imagen-categoria {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 420px !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    margin: 14px auto 22px !important;
+    padding: 0 !important;
+    border-radius: 14px !important;
+    background: transparent !important;
+    transform: none !important;
+  }
+
+  #almuerzos img.imagen-categoria {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 440px !important;
+    object-fit: contain !important;
+  }
+}
