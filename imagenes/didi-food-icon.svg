@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 6 177 208" role="img" aria-label="DiDi Food">
-  <defs>
-    <clipPath id="logo-shape">
-      <rect x="30" y="6" width="177" height="208" rx="25" ry="25"/>
-    </clipPath>
-  </defs>
-  <image href="didi-food.png" x="0" y="0" width="220" height="221" preserveAspectRatio="none" clip-path="url(#logo-shape)"/>
-</svg>
