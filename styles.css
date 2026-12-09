@@ -11560,3 +11560,26 @@ img,
     fill: none !important;
   }
 }
+
+
+/* Integrar los derechos reservados al mismo fondo del footer en escritorio. */
+@media (min-width: 800px) {
+  .pie-pagina > .footer-pie {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 22px 0 0 !important;
+    padding: 12px 0 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-align: center !important;
+  }
+  .pie-pagina > .footer-pie > span {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+}
