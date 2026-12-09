@@ -10794,3 +10794,11 @@ img,
     object-position: center 65% !important;
   }
 }
+
+
+/* Jugos naturales: bajar el encuadre de la fotografía un 10% (solo PC). */
+@media (min-width: 800px) {
+  .menu #jugos img.imagen-categoria {
+    object-position: center 60% !important;
+  }
+}
