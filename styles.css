@@ -10866,3 +10866,98 @@ img,
     object-position: center 35% !important;
   }
 }
+
+
+/* Pie de página en escritorio: cuatro columnas equilibradas y alineadas. */
+@media (min-width: 800px) {
+  .pie-pagina {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 52px clamp(36px, 5vw, 90px) 22px !important;
+  }
+
+  .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: minmax(250px, 1.35fr) repeat(3, minmax(190px, 1fr)) !important;
+    grid-template-areas: none !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    gap: clamp(24px, 3vw, 52px) !important;
+    width: 100% !important;
+    max-width: 1380px !important;
+    margin: 0 auto !important;
+  }
+
+  .footer-contenido-final .footer-marca,
+  .footer-contenido-final .footer-domicilios,
+  .footer-contenido-final .footer-visitanos,
+  .footer-contenido-final .footer-redes {
+    grid-area: auto !important;
+    grid-column: auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    align-items: flex-start !important;
+    justify-self: stretch !important;
+    text-align: left !important;
+  }
+
+  .footer-contenido-final .footer-marca h2 {
+    margin: 5px 0 12px !important;
+    font-size: clamp(27px, 2.2vw, 34px) !important;
+    white-space: nowrap;
+  }
+
+  .footer-contenido-final .footer-marca > p:last-child {
+    max-width: 290px;
+    line-height: 1.7 !important;
+  }
+
+  .footer-contenido-final .footer-columna h3,
+  .footer-contenido-final .footer-domicilios h3,
+  .footer-contenido-final .footer-visitanos h3,
+  .footer-contenido-final .footer-redes h3 {
+    width: 100% !important;
+    margin: 4px 0 14px !important;
+    text-align: left !important;
+    font-size: 17px !important;
+  }
+
+  .footer-contenido-final .footer-domicilios a.footer-red-link,
+  .footer-contenido-final .footer-redes a.footer-red-link,
+  .footer-contenido-final .footer-visitanos a.footer-direccion {
+    justify-content: flex-start !important;
+    align-self: flex-start !important;
+    max-width: 100% !important;
+    padding: 6px 0 !important;
+    text-align: left !important;
+    font-size: 14px !important;
+  }
+
+  .footer-contenido-final .footer-visitanos {
+    gap: 8px !important;
+  }
+
+  .footer-contenido-final .footer-visitanos a.footer-direccion {
+    align-items: flex-start !important;
+    line-height: 1.6 !important;
+  }
+
+  .footer-contenido-final .footer-ubicacion-icon {
+    flex: 0 0 22px !important;
+    width: 22px !important;
+    height: 22px !important;
+    margin-top: 2px;
+  }
+
+  .footer-contenido-final .footer-redes .footer-red-copy small {
+    overflow-wrap: anywhere;
+  }
+
+  .footer-pie {
+    max-width: 1380px;
+    margin: 32px auto 0 !important;
+    padding-top: 17px !important;
+    text-align: center !important;
+  }
+}
