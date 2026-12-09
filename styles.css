@@ -10690,3 +10690,36 @@ img,
     margin-right: auto !important;
   }
 }
+
+
+/* Desde Desayunos en adelante: aumentar 20% el alto sin cambiar el ancho. */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria,
+  .menu #almuerzos img.imagen-categoria,
+  .menu #platos-fuertes img.imagen-categoria,
+  .menu #sopas img.imagen-categoria,
+  .menu #jugos img.imagen-categoria,
+  .menu #bebidas img.imagen-categoria {
+    height: clamp(384px, 36vw, 528px) !important;
+    min-height: 384px !important;
+    max-height: 528px !important;
+  }
+}
+
+@media (min-width: 1400px) {
+  .menu #desayunos img.imagen-categoria,
+  .menu #platos-fuertes img.imagen-categoria,
+  .menu #sopas img.imagen-categoria,
+  .menu #jugos img.imagen-categoria,
+  .menu #bebidas img.imagen-categoria {
+    height: 504px !important;
+    min-height: 504px !important;
+    max-height: 504px !important;
+  }
+
+  .menu #almuerzos img.imagen-categoria {
+    height: 552px !important;
+    min-height: 552px !important;
+    max-height: 552px !important;
+  }
+}
