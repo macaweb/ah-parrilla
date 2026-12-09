@@ -10802,3 +10802,11 @@ img,
     object-position: center 60% !important;
   }
 }
+
+
+/* Sopas y cremas: bajar el encuadre un 8% adicional (solo PC). */
+@media (min-width: 800px) {
+  .menu #sopas img.imagen-categoria {
+    object-position: center 73% !important;
+  }
+}
