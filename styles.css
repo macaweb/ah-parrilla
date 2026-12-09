@@ -10850,3 +10850,11 @@ img,
     object-position: center 40% !important;
   }
 }
+
+
+/* Bebidas: subir el encuadre otro 10% adicional (solo PC). */
+@media (min-width: 800px) {
+  .menu #bebidas img.imagen-categoria {
+    object-position: center 30% !important;
+  }
+}
