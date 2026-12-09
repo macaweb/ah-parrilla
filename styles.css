@@ -10826,3 +10826,11 @@ img,
     object-position: 60% 70% !important;
   }
 }
+
+
+/* Jugos naturales: subir el encuadre un 5% respecto al ajuste anterior (solo PC). */
+@media (min-width: 800px) {
+  .menu #jugos img.imagen-categoria {
+    object-position: 60% 65% !important;
+  }
+}
