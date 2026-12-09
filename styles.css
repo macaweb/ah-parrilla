@@ -10961,3 +10961,211 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* Rediseño definitivo del pie de página en escritorio.
+   Reemplaza las reglas anteriores que estaban entrando en conflicto. */
+@media (min-width: 800px) {
+  .pie-pagina {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 58px 5vw 24px !important;
+    border-top: 1px solid rgba(229,169,59,.32) !important;
+    background:
+      radial-gradient(ellipse at 15% 0%, rgba(211,84,0,.12), transparent 42%),
+      linear-gradient(180deg, #120d09 0%, #080605 100%) !important;
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: minmax(250px, 1.35fr) repeat(3, minmax(0, 1fr)) !important;
+    grid-template-areas: none !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    gap: clamp(28px, 3.2vw, 58px) !important;
+    width: 100% !important;
+    max-width: 1260px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    justify-self: stretch !important;
+    min-width: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-marca .footer-sobrelinea {
+    margin: 0 0 10px !important;
+    color: #d7a64c !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    letter-spacing: .24em !important;
+  }
+
+  .pie-pagina .footer-marca h2 {
+    margin: 0 0 13px !important;
+    color: #fff !important;
+    font-size: clamp(29px, 2.4vw, 36px) !important;
+    font-weight: 900 !important;
+    letter-spacing: .035em !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+  }
+
+  .pie-pagina .footer-marca h2 span {
+    color: #e5a93b !important;
+  }
+
+  .pie-pagina .footer-marca > p:last-child {
+    max-width: 275px !important;
+    margin: 0 !important;
+    color: #c9bfb3 !important;
+    font-size: 13px !important;
+    line-height: 1.8 !important;
+  }
+
+  .pie-pagina .footer-columna h3 {
+    width: auto !important;
+    margin: 3px 0 17px !important;
+    padding: 0 0 10px !important;
+    border-bottom: 1px solid rgba(229,169,59,.3) !important;
+    color: #e8b75b !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: .09em !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+    text-transform: uppercase !important;
+  }
+
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link,
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    align-self: flex-start !important;
+    gap: 11px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    min-height: 38px !important;
+    margin: 0 0 9px !important;
+    padding: 3px 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: #eee5da !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.55 !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    transition: color .2s ease, transform .2s ease !important;
+  }
+
+  .pie-pagina .footer-social-icon,
+  .pie-pagina .footer-ubicacion-icon {
+    display: block !important;
+    flex: 0 0 21px !important;
+    width: 21px !important;
+    height: 21px !important;
+    margin: 0 !important;
+    color: #e5a93b !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.7 !important;
+  }
+
+  .pie-pagina .footer-ubicacion-icon {
+    align-self: flex-start !important;
+    margin-top: 2px !important;
+  }
+
+  .pie-pagina .footer-didi-symbol {
+    display: inline-flex !important;
+    flex: 0 0 25px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 25px !important;
+    height: 25px !important;
+    overflow: hidden !important;
+  }
+
+  .pie-pagina .footer-didi-symbol img {
+    display: block !important;
+    width: 23px !important;
+    height: 23px !important;
+    max-width: none !important;
+    object-fit: contain !important;
+  }
+
+  .pie-pagina .footer-red-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+    min-width: 0 !important;
+  }
+
+  .pie-pagina .footer-red-copy strong {
+    color: #eee5da !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  .pie-pagina .footer-red-copy small {
+    color: #a99b8b !important;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .pie-pagina a.footer-red-link:hover,
+  .pie-pagina a.footer-direccion:hover {
+    color: #f2bd5b !important;
+    transform: translateX(3px) !important;
+  }
+
+  .pie-pagina .footer-pie {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1260px !important;
+    margin: 38px auto 0 !important;
+    padding: 18px 0 0 !important;
+    border-top: 1px solid rgba(255,255,255,.10) !important;
+    color: #8f8377 !important;
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1099px) {
+  .pie-pagina .footer-contenido-final {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    row-gap: 34px !important;
+    max-width: 850px !important;
+  }
+
+  .pie-pagina .footer-marca {
+    grid-column: 1 / -1 !important;
+  }
+
+  .pie-pagina .footer-marca > p:last-child {
+    max-width: 420px !important;
+  }
+}
