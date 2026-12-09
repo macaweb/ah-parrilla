@@ -10222,3 +10222,53 @@ img,
         grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     }
 }
+
+
+/* ===== Distribución uniforme de secciones en escritorio ===== */
+@media (min-width: 800px) {
+  .menu {
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: stretch;
+  }
+
+  .bienvenida-carta,
+  .categorias,
+  .especial-dia,
+  .categoria-menu {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+  }
+
+  .categoria-menu {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: stretch;
+    box-sizing: border-box;
+  }
+
+  #almuerzos,
+  #desayunos,
+  #platos-fuertes,
+  #sopas,
+  #jugos,
+  #bebidas {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+  }
+
+  .categoria-menu img,
+  .categoria-menu .imagen-categoria {
+    max-width: 100%;
+  }
+
+  .especial-dia,
+  .card-especial {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+  }
+}
