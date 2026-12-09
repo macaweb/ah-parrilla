@@ -11607,3 +11607,18 @@ img,
     text-align: right !important;
   }
 }
+
+
+/* Mantener el aviso de derechos reservados centrado en todas las vistas de escritorio. */
+@media (min-width: 800px) {
+  .pie-pagina > .footer-pie,
+  .pie-pagina > .footer-pie > span {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    justify-self: center !important;
+  }
+}
