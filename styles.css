@@ -10858,3 +10858,11 @@ img,
     object-position: center 30% !important;
   }
 }
+
+
+/* Bebidas: bajar el encuadre un 5% respecto al ajuste anterior (solo PC). */
+@media (min-width: 800px) {
+  .menu #bebidas img.imagen-categoria {
+    object-position: center 35% !important;
+  }
+}
