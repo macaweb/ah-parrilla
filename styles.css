@@ -11443,3 +11443,109 @@ img,
     color: #938779 !important;
   }
 }
+
+
+/* Escritorio amplio: repartir marca, domicilios, ubicación y redes en cuatro columnas reales. */
+@media (min-width: 1100px) {
+  .pie-pagina {
+    padding: 48px clamp(38px, 5vw, 84px) 22px !important;
+  }
+  .pie-pagina .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: minmax(230px, 1.2fr) minmax(180px, .85fr) minmax(260px, 1.25fr) minmax(220px, 1.1fr) !important;
+    grid-template-areas: none !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    gap: clamp(28px, 3.2vw, 58px) !important;
+    width: 100% !important;
+    max-width: 1480px !important;
+    margin: 0 auto !important;
+  }
+  .pie-pagina .footer-contenido-final > section,
+  .pie-pagina .footer-contenido-final .footer-marca,
+  .pie-pagina .footer-contenido-final .footer-domicilios,
+  .pie-pagina .footer-contenido-final .footer-visitanos,
+  .pie-pagina .footer-contenido-final .footer-redes {
+    grid-area: auto !important;
+    grid-column: auto !important;
+    justify-self: stretch !important;
+    align-self: start !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-marca h2 {
+    font-size: clamp(28px, 2.2vw, 36px) !important;
+    white-space: nowrap !important;
+  }
+  .pie-pagina .footer-marca > p:last-child {
+    max-width: 270px !important;
+    font-size: 13px !important;
+  }
+  .pie-pagina .footer-columna {
+    gap: 13px !important;
+  }
+  .pie-pagina .footer-columna h3 {
+    width: 100% !important;
+    margin: 3px 0 8px !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link,
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    align-self: flex-start !important;
+    justify-content: flex-start !important;
+    max-width: 100% !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    align-items: flex-start !important;
+    line-height: 1.65 !important;
+  }
+  .pie-pagina .footer-visitanos .footer-ubicacion-icon {
+    flex: 0 0 23px !important;
+    margin-top: 2px !important;
+  }
+  .pie-pagina .footer-pie {
+    max-width: 1480px !important;
+    margin: 34px auto 0 !important;
+  }
+}
+
+/* Portátiles: distribución ordenada en dos columnas para evitar que se comprima. */
+@media (min-width: 800px) and (max-width: 1099px) {
+  .pie-pagina .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-areas: none !important;
+    gap: 34px 48px !important;
+    max-width: 850px !important;
+  }
+  .pie-pagina .footer-contenido-final > section {
+    grid-area: auto !important;
+    grid-column: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    align-items: flex-start !important;
+    justify-self: stretch !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-marca {
+    grid-column: 1 / -1 !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-visitanos {
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-visitanos h3 {
+    text-align: left !important;
+  }
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+}
