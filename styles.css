@@ -10626,3 +10626,49 @@ img,
     object-fit: contain !important;
   }
 }
+
+
+/* Alejar el encuadre de todas las fotos desde Desayunos en adelante (solo PC). */
+@media (min-width: 800px) {
+  .menu #desayunos .imagen-categoria,
+  .menu #almuerzos .imagen-categoria,
+  .menu #platos-fuertes .imagen-categoria,
+  .menu #sopas .imagen-categoria,
+  .menu #jugos .imagen-categoria,
+  .menu #bebidas .imagen-categoria {
+    width: 80% !important;
+    max-width: 80% !important;
+    height: clamp(320px, 30vw, 440px) !important;
+    min-height: 320px !important;
+    max-height: 440px !important;
+    margin: 14px auto 22px !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    background: transparent !important;
+    transform: none !important;
+  }
+
+  .menu #almuerzos .imagen-categoria {
+    height: clamp(340px, 32vw, 460px) !important;
+    min-height: 340px !important;
+    max-height: 460px !important;
+  }
+}
+
+@media (min-width: 1400px) {
+  .menu #desayunos .imagen-categoria,
+  .menu #platos-fuertes .imagen-categoria,
+  .menu #sopas .imagen-categoria,
+  .menu #jugos .imagen-categoria,
+  .menu #bebidas .imagen-categoria {
+    height: 420px !important;
+    min-height: 420px !important;
+    max-height: 420px !important;
+  }
+
+  .menu #almuerzos .imagen-categoria {
+    height: 460px !important;
+    min-height: 460px !important;
+    max-height: 460px !important;
+  }
+}
