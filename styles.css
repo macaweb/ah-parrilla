@@ -10749,3 +10749,11 @@ img,
     object-position: center 60% !important;
   }
 }
+
+
+/* Platos fuertes: bajar el encuadre 8% adicional (solo PC). */
+@media (min-width: 800px) {
+  .menu #platos-fuertes img.imagen-categoria {
+    object-position: center 68% !important;
+  }
+}
