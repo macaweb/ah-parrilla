@@ -10663,3 +10663,11 @@ img,
     object-position: 70% 70% !important;
   }
 }
+
+
+/* Almuerzos: desplazar el encuadre otro 20% hacia la derecha. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    object-position: 90% 70% !important;
+  }
+}
