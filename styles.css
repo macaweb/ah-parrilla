@@ -11840,7 +11840,7 @@ img,
   }
 }
 
-/* Footer de escritorio restaurado según la referencia aprobada: marca + tres columnas. */
+/* Footer de escritorio: restauración completa de las cuatro columnas aprobadas. */
 @media (min-width: 800px) {
   .pie-pagina {
     position: relative !important;
@@ -11850,54 +11850,79 @@ img,
     margin-left: -50vw !important;
     margin-right: 0 !important;
     box-sizing: border-box !important;
-    padding: 48px clamp(28px, 3.3vw, 48px) 22px !important;
+    padding: 42px clamp(28px, 4vw, 64px) 22px !important;
+    overflow: visible !important;
+    text-align: left !important;
   }
 
-  .pie-pagina .footer-contenido-final {
+  .pie-pagina > .footer-contenido-final {
     display: grid !important;
-    grid-template-columns: minmax(250px, 1.25fr) minmax(145px, .8fr) minmax(230px, 1.15fr) minmax(190px, 1fr) !important;
+    grid-template-columns: minmax(250px, 1.25fr) minmax(150px, .8fr) minmax(230px, 1.15fr) minmax(190px, 1fr) !important;
     grid-template-areas: none !important;
     align-items: start !important;
     justify-items: stretch !important;
-    column-gap: clamp(18px, 2.7vw, 38px) !important;
+    column-gap: clamp(22px, 3vw, 44px) !important;
     row-gap: 0 !important;
     width: 100% !important;
-    max-width: 1480px !important;
+    max-width: 1440px !important;
     margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
   }
 
-  .pie-pagina .footer-contenido-final > .footer-marca,
-  .pie-pagina .footer-contenido-final > .footer-domicilios,
-  .pie-pagina .footer-contenido-final > .footer-visitanos,
-  .pie-pagina .footer-contenido-final > .footer-redes {
+  .pie-pagina > .footer-contenido-final > .footer-marca,
+  .pie-pagina > .footer-contenido-final > .footer-domicilios,
+  .pie-pagina > .footer-contenido-final > .footer-visitanos,
+  .pie-pagina > .footer-contenido-final > .footer-redes {
     display: flex !important;
-    grid-area: auto !important;
-    grid-column: auto !important;
     flex-direction: column !important;
     align-items: flex-start !important;
+    justify-content: flex-start !important;
     justify-self: stretch !important;
     align-self: start !important;
+    grid-area: auto !important;
+    grid-column: auto !important;
     width: 100% !important;
     min-width: 0 !important;
     margin: 0 !important;
-    text-align: left !important;
+    padding: 0 !important;
     visibility: visible !important;
     opacity: 1 !important;
+    text-align: left !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
   }
 
+  .pie-pagina .footer-marca .footer-sobrelinea {
+    margin: 0 0 8px !important;
+    color: #e5a93b !important;
+    letter-spacing: .18em !important;
+  }
   .pie-pagina .footer-marca h2 {
+    margin: 0 0 10px !important;
     white-space: nowrap !important;
+    color: #fff !important;
     font-size: clamp(27px, 2.2vw, 34px) !important;
+  }
+  .pie-pagina .footer-marca h2 span {
+    color: #e5a93b !important;
+  }
+  .pie-pagina .footer-marca > p:last-child {
+    max-width: 290px !important;
+    margin: 0 !important;
+    text-align: left !important;
   }
 
   .pie-pagina .footer-columna {
     gap: 13px !important;
   }
-
   .pie-pagina .footer-columna h3 {
     width: 100% !important;
     margin: 3px 0 8px !important;
-    padding: 0 !important;
+    padding: 0 0 7px !important;
+    color: #e5a93b !important;
     text-align: left !important;
     border: 0 !important;
     box-shadow: none !important;
@@ -11907,41 +11932,65 @@ img,
   .pie-pagina .footer-domicilios a.footer-red-link,
   .pie-pagina .footer-redes a.footer-red-link,
   .pie-pagina .footer-visitanos a.footer-direccion {
-    align-self: flex-start !important;
-    justify-content: flex-start !important;
-    max-width: 100% !important;
-    text-align: left !important;
+    display: flex !important;
     flex-direction: row !important;
+    align-self: flex-start !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: left !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
   }
-
+  .pie-pagina .footer-social-icon,
+  .pie-pagina .footer-ubicacion-icon {
+    flex: 0 0 22px !important;
+    width: 22px !important;
+    height: 22px !important;
+    margin: 0 !important;
+  }
   .pie-pagina .footer-visitanos a.footer-direccion {
     align-items: flex-start !important;
     line-height: 1.65 !important;
-    background: transparent !important;
-    box-shadow: none !important;
   }
-
   .pie-pagina .footer-visitanos .footer-ubicacion-icon {
-    flex: 0 0 23px !important;
     margin-top: 2px !important;
+  }
+  .pie-pagina .footer-didi-symbol {
+    flex: 0 0 22px !important;
+    width: 22px !important;
+    height: 22px !important;
+  }
+  .pie-pagina .footer-didi-symbol img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
   }
 
   .pie-pagina > .footer-pie {
     display: block !important;
-    width: min(100%, 1480px) !important;
-    max-width: 1480px !important;
-    margin: 34px auto 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    text-align: left !important;
     box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    min-width: 0 !important;
+    margin: 30px auto 0 !important;
+    padding: 16px 0 0 !important;
+    border: 0 !important;
+    float: none !important;
+    clear: both !important;
+    position: static !important;
+    transform: none !important;
+    text-align: center !important;
   }
-
   .pie-pagina > .footer-pie > span {
     display: block !important;
-    width: 360px !important;
-    max-width: 100% !important;
-    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 auto !important;
     text-align: center !important;
   }
 }
