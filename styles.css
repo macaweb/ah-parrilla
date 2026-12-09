@@ -10627,3 +10627,15 @@ img,
     margin-right: 0 !important;
   }
 }
+
+
+/* Almuerzos: recuperar el ancho anterior y subir el encuadre de la foto. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    object-position: center 40% !important;
+  }
+}
