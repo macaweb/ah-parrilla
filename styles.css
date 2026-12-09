@@ -10773,3 +10773,16 @@ img,
     margin-right: auto !important;
   }
 }
+
+
+/* Desayunos: conservar el zoom, igualando el ancho visible al resto (solo PC). */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria {
+    width: 73.9% !important;
+    max-width: 73.9% !important;
+    transform: scale(1.15) !important;
+    transform-origin: center center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
