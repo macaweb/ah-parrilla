@@ -10671,3 +10671,11 @@ img,
     object-position: 90% 70% !important;
   }
 }
+
+
+/* Desayunos: bajar el encuadre de la fotografía un 15% (solo escritorio). */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria {
+    object-position: center 65% !important;
+  }
+}
