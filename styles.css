@@ -11840,9 +11840,7 @@ img,
   }
 }
 
-
-/* Corrección basada en la captura: el footer debe ocupar todo el ancho visible.
-   Se eliminan los subrayados decorativos de los títulos y enlaces en escritorio. */
+/* Footer de escritorio restaurado según la referencia aprobada: marca + tres columnas. */
 @media (min-width: 800px) {
   .pie-pagina {
     position: relative !important;
@@ -11852,96 +11850,98 @@ img,
     margin-left: -50vw !important;
     margin-right: 0 !important;
     box-sizing: border-box !important;
+    padding: 48px clamp(28px, 3.3vw, 48px) 22px !important;
   }
 
-  .pie-pagina .footer-contenido-final {
-    width: min(100%, 1480px) !important;
-    max-width: 1480px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-  }
-
-  .pie-pagina .footer-columna h3 {
-    border: 0 !important;
-    border-bottom: 0 !important;
-    padding-bottom: 0 !important;
-    box-shadow: none !important;
-    background: transparent !important;
-  }
-
-  .pie-pagina .footer-columna a.footer-red-link,
-  .pie-pagina .footer-visitanos a.footer-direccion {
-    background: transparent !important;
-    box-shadow: none !important;
-  }
-
-  .pie-pagina .footer-columna a.footer-red-link::before,
-  .pie-pagina .footer-columna a.footer-red-link::after,
-  .pie-pagina .footer-visitanos a.footer-direccion::before,
-  .pie-pagina .footer-visitanos a.footer-direccion::after {
-    content: none !important;
-    display: none !important;
-    background: none !important;
-    box-shadow: none !important;
-    animation: none !important;
-  }
-
-  .pie-pagina > .footer-pie {
-    display: block !important;
-    width: min(100%, 1480px) !important;
-    max-width: 1480px !important;
-    margin: 30px auto 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    text-align: center !important;
-    box-sizing: border-box !important;
-  }
-
-  .pie-pagina > .footer-pie > span {
-    display: block !important;
-    width: 100% !important;
-    margin: 0 auto !important;
-    text-align: center !important;
-  }
-}
-
-
-/* Recuperar la marca en escritorio: cuatro columnas reales también entre 800 y 1099px. */
-@media (min-width: 800px) {
   .pie-pagina .footer-contenido-final {
     display: grid !important;
-    grid-template-columns: minmax(190px, 1.2fr) minmax(145px, .9fr) minmax(190px, 1.15fr) minmax(170px, 1fr) !important;
+    grid-template-columns: minmax(250px, 1.25fr) minmax(145px, .8fr) minmax(230px, 1.15fr) minmax(190px, 1fr) !important;
     grid-template-areas: none !important;
     align-items: start !important;
     justify-items: stretch !important;
-    column-gap: clamp(16px, 2.2vw, 34px) !important;
+    column-gap: clamp(18px, 2.7vw, 38px) !important;
     row-gap: 0 !important;
     width: 100% !important;
     max-width: 1480px !important;
     margin: 0 auto !important;
   }
 
-  .pie-pagina .footer-contenido-final > .footer-marca {
+  .pie-pagina .footer-contenido-final > .footer-marca,
+  .pie-pagina .footer-contenido-final > .footer-domicilios,
+  .pie-pagina .footer-contenido-final > .footer-visitanos,
+  .pie-pagina .footer-contenido-final > .footer-redes {
     display: flex !important;
     grid-area: auto !important;
     grid-column: auto !important;
     flex-direction: column !important;
     align-items: flex-start !important;
     justify-self: stretch !important;
+    align-self: start !important;
     width: 100% !important;
     min-width: 0 !important;
     margin: 0 !important;
     text-align: left !important;
+    visibility: visible !important;
+    opacity: 1 !important;
   }
 
-  .pie-pagina .footer-contenido-final > .footer-domicilios,
-  .pie-pagina .footer-contenido-final > .footer-visitanos,
-  .pie-pagina .footer-contenido-final > .footer-redes {
-    grid-area: auto !important;
-    grid-column: auto !important;
-    justify-self: stretch !important;
-    min-width: 0 !important;
+  .pie-pagina .footer-marca h2 {
+    white-space: nowrap !important;
+    font-size: clamp(27px, 2.2vw, 34px) !important;
+  }
+
+  .pie-pagina .footer-columna {
+    gap: 13px !important;
+  }
+
+  .pie-pagina .footer-columna h3 {
     width: 100% !important;
+    margin: 3px 0 8px !important;
+    padding: 0 !important;
+    text-align: left !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link,
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    align-self: flex-start !important;
+    justify-content: flex-start !important;
+    max-width: 100% !important;
+    text-align: left !important;
+    flex-direction: row !important;
+  }
+
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    align-items: flex-start !important;
+    line-height: 1.65 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .pie-pagina .footer-visitanos .footer-ubicacion-icon {
+    flex: 0 0 23px !important;
+    margin-top: 2px !important;
+  }
+
+  .pie-pagina > .footer-pie {
+    display: block !important;
+    width: min(100%, 1480px) !important;
+    max-width: 1480px !important;
+    margin: 34px auto 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  .pie-pagina > .footer-pie > span {
+    display: block !important;
+    width: 360px !important;
+    max-width: 100% !important;
     margin: 0 !important;
+    text-align: center !important;
   }
 }
