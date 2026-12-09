@@ -10639,3 +10639,11 @@ img,
     object-position: center 40% !important;
   }
 }
+
+
+/* Almuerzos: subir y desplazar a la derecha el encuadre de la foto. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    object-position: 60% 30% !important;
+  }
+}
