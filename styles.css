@@ -11549,3 +11549,14 @@ img,
     text-align: left !important;
   }
 }
+
+
+/* El icono de Facebook conserva su azul propio también en escritorio. */
+@media (min-width: 800px) {
+  .pie-pagina .footer-redes .footer-facebook .footer-social-icon,
+  .pie-pagina .footer-redes .footer-facebook .footer-social-icon.icono-facebook {
+    color: #5795f5 !important;
+    stroke: #5795f5 !important;
+    fill: none !important;
+  }
+}
