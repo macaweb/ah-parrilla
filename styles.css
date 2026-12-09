@@ -11904,3 +11904,44 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* Recuperar la marca en escritorio: cuatro columnas reales también entre 800 y 1099px. */
+@media (min-width: 800px) {
+  .pie-pagina .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: minmax(190px, 1.2fr) minmax(145px, .9fr) minmax(190px, 1.15fr) minmax(170px, 1fr) !important;
+    grid-template-areas: none !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    column-gap: clamp(16px, 2.2vw, 34px) !important;
+    row-gap: 0 !important;
+    width: 100% !important;
+    max-width: 1480px !important;
+    margin: 0 auto !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca {
+    display: flex !important;
+    grid-area: auto !important;
+    grid-column: auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-domicilios,
+  .pie-pagina .footer-contenido-final > .footer-visitanos,
+  .pie-pagina .footer-contenido-final > .footer-redes {
+    grid-area: auto !important;
+    grid-column: auto !important;
+    justify-self: stretch !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
