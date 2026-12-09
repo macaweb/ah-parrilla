@@ -10508,3 +10508,54 @@ img,
         grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     }
 }
+
+
+/* Ajuste de fotografía en categorías: más presencia y encuadre cercano (solo PC). */
+@media (min-width: 800px) {
+  .categoria-menu .imagen-categoria {
+    width: 100% !important;
+    height: clamp(250px, 23vw, 360px) !important;
+    max-height: 360px !important;
+    min-height: 250px !important;
+    object-fit: cover !important;
+    object-position: center 48% !important;
+    background: transparent !important;
+    border-radius: 14px !important;
+    margin: 12px 0 20px !important;
+    transform: scale(1.015);
+  }
+
+  #almuerzos .imagen-categoria {
+    height: clamp(270px, 24vw, 380px) !important;
+    max-height: 380px !important;
+    object-fit: cover !important;
+    object-position: center 48% !important;
+  }
+
+  #desayunos .imagen-categoria,
+  #platos-fuertes .imagen-categoria,
+  #sopas .imagen-categoria,
+  #jugos .imagen-categoria,
+  #bebidas .imagen-categoria {
+    height: clamp(270px, 24vw, 370px) !important;
+    max-height: 370px !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+}
+
+@media (min-width: 1400px) {
+  .categoria-menu .imagen-categoria {
+    height: 340px !important;
+    max-height: 340px !important;
+  }
+
+  #desayunos .imagen-categoria,
+  #platos-fuertes .imagen-categoria,
+  #sopas .imagen-categoria,
+  #jugos .imagen-categoria,
+  #bebidas .imagen-categoria {
+    height: 370px !important;
+    max-height: 370px !important;
+  }
+}
