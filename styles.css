@@ -11395,3 +11395,51 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* Escritorio: replicar exactamente la paleta de iconos y textos usada en móvil. */
+@media (min-width: 800px) {
+  .pie-pagina .footer-social-icon,
+  .pie-pagina .footer-ubicacion-icon {
+    color: #e5a93b !important;
+    stroke: currentColor !important;
+  }
+  .pie-pagina .footer-domicilios .footer-whatsapp .footer-social-icon {
+    color: #35c979 !important;
+  }
+  .pie-pagina .footer-domicilios .footer-didi .footer-social-icon {
+    color: #ff8a43 !important;
+  }
+  .pie-pagina .footer-redes .footer-instagram .footer-social-icon {
+    color: #e66a9c !important;
+  }
+  .pie-pagina .footer-redes .footer-facebook .footer-social-icon {
+    color: #5795f5 !important;
+  }
+  .pie-pagina .footer-columna h3 {
+    color: #e5ad58 !important;
+  }
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link,
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    color: #d5c8b8 !important;
+  }
+  .pie-pagina .footer-red-copy strong {
+    color: #f3e7d6 !important;
+  }
+  .pie-pagina .footer-red-copy small {
+    color: #c4ad96 !important;
+  }
+  .pie-pagina .footer-marca .footer-sobrelinea {
+    color: #d7a64c !important;
+  }
+  .pie-pagina .footer-marca h2 span {
+    color: #e5a93b !important;
+  }
+  .pie-pagina .footer-marca > p:last-child {
+    color: #c4b29d !important;
+  }
+  .pie-pagina .footer-pie {
+    color: #938779 !important;
+  }
+}
