@@ -10757,3 +10757,19 @@ img,
     object-position: center 68% !important;
   }
 }
+
+
+/* Igualar el ancho de todas las fotos desde Desayunos hasta Bebidas (solo PC). */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria,
+  .menu #almuerzos img.imagen-categoria,
+  .menu #platos-fuertes img.imagen-categoria,
+  .menu #sopas img.imagen-categoria,
+  .menu #jugos img.imagen-categoria,
+  .menu #bebidas img.imagen-categoria {
+    width: 85% !important;
+    max-width: 85% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
