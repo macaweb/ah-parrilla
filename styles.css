@@ -10598,3 +10598,21 @@ img,
     max-height: 460px !important;
   }
 }
+
+
+/* Ajuste fino: acercar 10% las fotos y eliminar márgenes laterales visibles. */
+@media (min-width: 800px) {
+  .menu #desayunos .imagen-categoria,
+  .menu #almuerzos .imagen-categoria,
+  .menu #platos-fuertes .imagen-categoria,
+  .menu #sopas .imagen-categoria,
+  .menu #jugos .imagen-categoria,
+  .menu #bebidas .imagen-categoria {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+}
