@@ -11119,42 +11119,56 @@ img,
 }
 
 
-/* VISIBILIDAD FORZADA DE LA MARCA AH PARRILLA EN TODAS LAS PANTALLAS */
-.pie-pagina,
-.pie-pagina > .footer-contenido-final,
+/* FOOTER AH PARRILLA — misma jerarquía visual en móvil y escritorio.
+   La marca ocupa una fila completa; debajo quedan las tres columnas de contacto. */
+.pie-pagina > .footer-contenido-final {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-template-areas:
+    "marca marca marca"
+    "domicilios visita redes" !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+  gap: 28px 30px !important;
+  width: 100% !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+}
+
 .pie-pagina > .footer-contenido-final > .footer-marca {
-  display: block !important;
+  display: flex !important;
+  grid-area: marca !important;
+  grid-column: 1 / -1 !important;
+  grid-row: 1 !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  justify-self: stretch !important;
+  align-self: start !important;
+  position: relative !important;
   visibility: visible !important;
   opacity: 1 !important;
+  width: 100% !important;
   height: auto !important;
-  min-height: 0 !important;
   max-height: none !important;
   overflow: visible !important;
-  clip: auto !important;
-  clip-path: none !important;
-  position: relative !important;
+  margin: 0 0 8px !important;
+  padding: 0 !important;
+  text-align: left !important;
+  background: transparent !important;
+  border: 0 !important;
   transform: none !important;
 }
 
-.pie-pagina > .footer-contenido-final {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) !important;
+.pie-pagina > .footer-contenido-final > .footer-domicilios {
+  grid-area: domicilios !important;
 }
-
-.pie-pagina > .footer-contenido-final > .footer-marca {
-  grid-column: 1 / -1 !important;
-  grid-row: 1 !important;
-  align-self: start !important;
-  justify-self: start !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 0 24px !important;
-  padding: 0 !important;
-  text-align: left !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  background: transparent !important;
-  border: 0 !important;
+.pie-pagina > .footer-contenido-final > .footer-visitanos {
+  grid-area: visita !important;
+}
+.pie-pagina > .footer-contenido-final > .footer-redes {
+  grid-area: redes !important;
 }
 
 .pie-pagina .footer-marca .footer-sobrelinea,
@@ -11172,13 +11186,13 @@ img,
   clip-path: none !important;
   transform: none !important;
   text-indent: 0 !important;
-  white-space: normal !important;
 }
 
 .pie-pagina .footer-marca .footer-sobrelinea {
   margin: 0 0 9px !important;
   color: #e5a93b !important;
   font-size: 10px !important;
+  font-weight: 800 !important;
   line-height: 1.4 !important;
   letter-spacing: .2em !important;
 }
@@ -11191,6 +11205,7 @@ img,
   font-weight: 900 !important;
   line-height: 1.15 !important;
   letter-spacing: .035em !important;
+  white-space: nowrap !important;
 }
 
 .pie-pagina .footer-marca h2 span {
@@ -11199,19 +11214,44 @@ img,
 }
 
 .pie-pagina .footer-marca > p:last-child {
-  max-width: 290px !important;
+  max-width: 360px !important;
   margin: 0 !important;
   color: #d0c5b8 !important;
   font-size: 13px !important;
   line-height: 1.65 !important;
 }
 
-@media (min-width: 800px) {
+@media (max-width: 600px) {
   .pie-pagina > .footer-contenido-final {
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, .9fr) minmax(0, 1.2fr) minmax(0, 1fr) !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px 9px !important;
   }
   .pie-pagina > .footer-contenido-final > .footer-marca {
-    grid-column: auto !important;
-    margin: 0 !important;
+    margin-bottom: 8px !important;
+  }
+}
+
+@media (min-width: 800px) {
+  .pie-pagina > .footer-contenido-final {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 28px 44px !important;
+  }
+  .pie-pagina > .footer-contenido-final > .footer-marca {
+    margin-bottom: 10px !important;
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1099px) {
+  .pie-pagina > .footer-contenido-final {
+    gap: 26px 28px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .pie-pagina > .footer-contenido-final {
+    gap: 16px 7px !important;
+  }
+  .pie-pagina .footer-marca h2 {
+    font-size: 25px !important;
   }
 }
