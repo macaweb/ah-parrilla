@@ -11994,3 +11994,61 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* FIX DIRECTO: asegurar que la marca AH PARRILLA se renderice en el footer. */
+.pie-pagina .footer-contenido-final > section.footer-marca {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  grid-area: auto !important;
+  grid-column: auto !important;
+  position: relative !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 1px !important;
+  max-height: none !important;
+  overflow: visible !important;
+  clip: auto !important;
+  color: #d0c5b8 !important;
+  text-align: left !important;
+  z-index: 2 !important;
+}
+.pie-pagina .footer-contenido-final > section.footer-marca > .footer-sobrelinea,
+.pie-pagina .footer-contenido-final > section.footer-marca > h2,
+.pie-pagina .footer-contenido-final > section.footer-marca > p:last-child {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+.pie-pagina .footer-contenido-final > section.footer-marca > .footer-sobrelinea {
+  color: #e5a93b !important;
+  margin: 0 0 8px !important;
+}
+.pie-pagina .footer-contenido-final > section.footer-marca > h2 {
+  color: #fff !important;
+  margin: 0 0 10px !important;
+  font-size: clamp(27px, 2.2vw, 36px) !important;
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  white-space: nowrap !important;
+}
+.pie-pagina .footer-contenido-final > section.footer-marca > h2 span {
+  color: #e5a93b !important;
+}
+.pie-pagina .footer-contenido-final > section.footer-marca > p:last-child {
+  color: #d0c5b8 !important;
+  margin: 0 !important;
+  max-width: 290px !important;
+  line-height: 1.65 !important;
+}
