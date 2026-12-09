@@ -10723,3 +10723,13 @@ img,
     max-height: 552px !important;
   }
 }
+
+
+/* Desayunos: recuperar 15% de zoom y bajar el encuadre otro 10%. */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria {
+    transform: scale(1.15) !important;
+    transform-origin: center center !important;
+    object-position: center 75% !important;
+  }
+}
