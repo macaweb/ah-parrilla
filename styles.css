@@ -11655,3 +11655,53 @@ img,
   font: inherit !important;
   text-align: center !important;
 }
+
+
+/* Alinear con precisión los bloques de contacto en escritorio. */
+@media (min-width: 1100px) {
+  .pie-pagina .footer-contenido-final .footer-domicilios,
+  .pie-pagina .footer-contenido-final .footer-redes {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    text-align: right !important;
+    gap: 14px !important;
+  }
+  .pie-pagina .footer-domicilios h3,
+  .pie-pagina .footer-redes h3 {
+    width: 100% !important;
+    margin: 0 0 4px !important;
+    text-align: right !important;
+  }
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link {
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    align-self: flex-end !important;
+    width: max-content !important;
+    max-width: 100% !important;
+    text-align: right !important;
+    gap: 11px !important;
+  }
+  .pie-pagina .footer-redes .footer-red-copy {
+    align-items: flex-end !important;
+    text-align: right !important;
+  }
+  .pie-pagina .footer-redes .footer-red-copy strong,
+  .pie-pagina .footer-redes .footer-red-copy small {
+    text-align: right !important;
+  }
+  .pie-pagina .footer-contenido-final .footer-visitanos {
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+  .pie-pagina .footer-visitanos h3 {
+    text-align: left !important;
+  }
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+}
