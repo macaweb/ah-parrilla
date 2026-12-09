@@ -153,18 +153,32 @@ document.addEventListener('DOMContentLoaded', () => {
     function actualizarCategoriaVisible() {
         if (!seccionesMenu.length) return;
         const lineaLectura = Math.min(window.innerHeight * 0.32, 260);
-        const seccionesActivas = seccionesMenu.filter(seccion => {
-            const rect = seccion.getBoundingClientRect();
-            return rect.top <= lineaLectura && rect.bottom > lineaLectura;
-        });
-        const seccionActual = seccionesActivas[seccionesActivas.length - 1];
+
+        // La categoría activa es la última cuyo inicio ya pasó la línea de lectura.
+        // Así no queda pegado el resaltado de Desayunos cuando la línea cae entre secciones.
+        const seccionActual = seccionesMenu
+            .filter(seccion => seccion.getBoundingClientRect().top <= lineaLectura)
+            .at(-1);
 
         if (seccionActual) {
             const enlaceActual = enlacesMenuLateral.find(
                 enlace => enlace.getAttribute('href') === '#' + seccionActual.id
             );
-            if (enlaceActual) marcarEnlaceMenu(enlaceActual);
+            if (enlaceActual) {
+                marcarEnlaceMenu(enlaceActual);
+                return;
+            }
         }
+
+        // Antes de llegar a la primera categoría, ningún botón queda marcado.
+        enlacesMenuLateral.forEach(enlace => {
+            enlace.classList.remove('seleccionada');
+            enlace.removeAttribute('aria-current');
+        });
+        enlaces.forEach(enlace => {
+            enlace.classList.remove('seleccionada');
+            enlace.removeAttribute('aria-current');
+        });
     }
 
     // Al abrir la barra, conserva la categoría correspondiente a la posición actual.
