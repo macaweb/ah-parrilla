@@ -365,10 +365,10 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     // Opciones de sopas para cada selector.
-    const opcionesSopasAlmuerzos = ['Fríjoles', 'Sopa de verduras', 'Crema de verduras'];
-    const opcionesSopasEspecial = ['Fríjoles', 'Sopa de verduras', 'Crema de verduras'];
-    const opcionesBebidasAlmuerzos = ['Claro', 'Guarapo', 'Jugo de tamarindo', 'Jugo de piña'];
-    const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de tamarindo', 'Jugo de piña'];
+    const opcionesSopasAlmuerzos = ['Fríjoles', 'Sopa de pastas', 'Crema de calabacín'];
+    const opcionesSopasEspecial = ['Fríjoles', 'Sopa de pastas', 'Crema de calabacín'];
+    const opcionesBebidasAlmuerzos = ['Claro', 'Guarapo', 'Jugo de piña', 'Jugo de tamarindo'];
+    const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de piña', 'Jugo de tamarindo'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
     const seccionAlmuerzos = document.getElementById('almuerzos');
