@@ -10786,3 +10786,11 @@ img,
     margin-right: auto !important;
   }
 }
+
+
+/* Sopas y cremas: bajar el encuadre de la fotografía un 15% (solo PC). */
+@media (min-width: 800px) {
+  .menu #sopas img.imagen-categoria {
+    object-position: center 65% !important;
+  }
+}
