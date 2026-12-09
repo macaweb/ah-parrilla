@@ -11622,3 +11622,36 @@ img,
     justify-self: center !important;
   }
 }
+
+
+/* Aviso legal: texto sencillo, sin tarjeta, fondo, borde ni contenedor visual separado. */
+.pie-pagina > .footer-pie {
+  all: unset !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+  color: #938779 !important;
+  font-size: 11px !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+.pie-pagina > .footer-pie::before,
+.pie-pagina > .footer-pie::after {
+  content: none !important;
+  display: none !important;
+}
+.pie-pagina > .footer-pie > span {
+  all: unset !important;
+  display: inline !important;
+  color: inherit !important;
+  font: inherit !important;
+  text-align: center !important;
+}
