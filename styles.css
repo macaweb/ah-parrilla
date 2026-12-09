@@ -11676,7 +11676,7 @@ img,
   .pie-pagina .footer-domicilios a.footer-red-link,
   .pie-pagina .footer-redes a.footer-red-link {
     display: flex !important;
-    flex-direction: row-reverse !important;
+    flex-direction: row !important;
     align-items: center !important;
     justify-content: flex-start !important;
     align-self: flex-end !important;
