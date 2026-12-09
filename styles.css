@@ -9917,3 +9917,58 @@ img,
     }
 }
 
+
+
+/* ==========================================================
+   AJUSTE FINAL — UNIFORMIDAD DE LOS CUADROS EN ESCRITORIO
+   Mantiene intactos los estilos de móvil.
+   ========================================================== */
+@media (min-width: 800px) {
+    .menu {
+        align-items: stretch !important;
+        grid-auto-rows: auto !important;
+    }
+
+    .categoria-menu {
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-self: stretch !important;
+        height: 100% !important;
+        min-height: 100% !important;
+    }
+
+    .categoria-menu .imagen-categoria {
+        flex: 0 0 auto !important;
+        height: clamp(210px, 18vw, 270px) !important;
+        min-height: clamp(210px, 18vw, 270px) !important;
+        max-height: clamp(210px, 18vw, 270px) !important;
+        object-fit: cover !important;
+    }
+
+    .categoria-menu .lista-platos,
+    .categoria-menu .sabores-jugos,
+    .categoria-menu .nota-incluye-almuerzos {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    /* El contenido se distribuye sin dejar tarjetas visualmente encogidas. */
+    .categoria-menu .lista-platos {
+        margin-top: auto !important;
+    }
+
+    #almuerzos {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    #almuerzos .lista-platos {
+        margin-top: 18px !important;
+    }
+
+    #jugos .sabores-jugos {
+        margin-top: auto !important;
+    }
+}
