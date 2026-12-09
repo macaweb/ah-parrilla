@@ -10655,3 +10655,11 @@ img,
     object-position: 70% 50% !important;
   }
 }
+
+
+/* Almuerzos: bajar el encuadre otro 20%, conservando el desplazamiento horizontal. */
+@media (min-width: 800px) {
+  .menu #almuerzos img.imagen-categoria {
+    object-position: 70% 70% !important;
+  }
+}
