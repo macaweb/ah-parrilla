@@ -11259,3 +11259,74 @@ img,
     color: #eee5da !important;
   }
 }
+
+
+/* PIE DE PÁGINA EN PC: cuatro bloques completos en una sola fila.
+   Esta corrección solo aplica a pantallas de escritorio amplias. */
+@media (min-width: 1100px) {
+  .pie-pagina .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .95fr) minmax(0, 1.2fr) minmax(0, 1fr) !important;
+    grid-template-areas: "marca domicilios visita redes" !important;
+    column-gap: clamp(22px, 2.4vw, 38px) !important;
+    row-gap: 0 !important;
+    align-items: start !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca {
+    grid-area: marca !important;
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    min-width: 0 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca .footer-sobrelinea,
+  .pie-pagina .footer-contenido-final > .footer-marca h2,
+  .pie-pagina .footer-contenido-final > .footer-marca > p:last-child {
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-domicilios {
+    grid-area: domicilios !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-visitanos {
+    grid-area: visita !important;
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-redes {
+    grid-area: redes !important;
+    grid-column: 4 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna {
+    min-width: 0 !important;
+    width: 100% !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    row-gap: 10px !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna h3 {
+    margin-bottom: 5px !important;
+    white-space: nowrap !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna a {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-visitanos a.footer-direccion {
+    align-items: flex-start !important;
+  }
+}
