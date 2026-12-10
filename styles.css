@@ -11077,3 +11077,60 @@ img,
     overflow-wrap: anywhere !important;
   }
 }
+
+
+/* AH PARRILLA — textura cálida de humo y brasas en superficies puntuales.
+   Se construye con degradados CSS: sin imágenes adicionales ni peso de descarga. */
+.panel-menu-lateral {
+    background-color: #100904 !important;
+    background-image:
+        radial-gradient(ellipse at 0% 0%, rgba(226, 91, 16, .24) 0%, rgba(139, 49, 9, .11) 22%, transparent 48%),
+        radial-gradient(ellipse at 100% 72%, rgba(185, 67, 12, .16) 0%, transparent 38%),
+        radial-gradient(ellipse at 35% 100%, rgba(102, 40, 10, .2) 0%, transparent 42%),
+        radial-gradient(circle at 18% 16%, rgba(255, 132, 35, .48) 0 1px, transparent 2px),
+        radial-gradient(circle at 78% 29%, rgba(255, 111, 20, .38) 0 1px, transparent 2px),
+        radial-gradient(circle at 63% 83%, rgba(255, 157, 54, .3) 0 1px, transparent 2px),
+        linear-gradient(155deg, #211208 0%, #100904 48%, #090604 100%) !important;
+}
+
+.panel-menu-lateral > a {
+    background: linear-gradient(105deg, rgba(108, 52, 20, .18), rgba(35, 19, 10, .12)) !important;
+    border-bottom-color: rgba(229, 169, 59, .16) !important;
+}
+
+.panel-menu-lateral > a:active,
+.panel-menu-lateral > a:focus-visible {
+    background: linear-gradient(105deg, rgba(171, 82, 25, .42), rgba(75, 39, 16, .35)) !important;
+}
+
+.panel-carrito {
+    background-color: #100904 !important;
+    background-image:
+        radial-gradient(ellipse at 100% 0%, rgba(224, 91, 15, .2) 0%, transparent 38%),
+        radial-gradient(ellipse at 0% 68%, rgba(153, 55, 10, .15) 0%, transparent 43%),
+        radial-gradient(ellipse at 82% 100%, rgba(115, 46, 12, .18) 0%, transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(255, 132, 35, .38) 0 1px, transparent 2px),
+        radial-gradient(circle at 12% 54%, rgba(255, 105, 20, .3) 0 1px, transparent 2px),
+        linear-gradient(160deg, #1b1009 0%, #100904 54%, #090605 100%) !important;
+}
+
+.encabezado-carrito {
+    background-image:
+        radial-gradient(ellipse at 100% 0%, rgba(229, 103, 22, .2), transparent 55%),
+        linear-gradient(120deg, rgba(49, 27, 12, .96), rgba(18, 11, 7, .97)) !important;
+}
+
+#carrito-fondo .contenido-carrito {
+    background-color: transparent !important;
+    background-image:
+        radial-gradient(ellipse at 95% 5%, rgba(205, 82, 15, .12), transparent 34%),
+        radial-gradient(ellipse at 4% 76%, rgba(145, 52, 12, .1), transparent 38%),
+        linear-gradient(180deg, rgba(16, 9, 5, .16), rgba(9, 6, 4, .36)) !important;
+}
+
+#carrito-fondo .formulario-pedido {
+    background-image:
+        radial-gradient(ellipse at 100% 0%, rgba(229, 105, 24, .2), transparent 48%),
+        radial-gradient(ellipse at 0% 100%, rgba(147, 57, 14, .16), transparent 44%),
+        linear-gradient(145deg, rgba(38, 22, 12, .96) 0%, rgba(23, 14, 8, .97) 58%, rgba(32, 18, 10, .96) 100%) !important;
+}
