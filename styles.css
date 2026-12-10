@@ -11330,3 +11330,113 @@ img,
     align-items: flex-start !important;
   }
 }
+
+
+/* AJUSTE DE ALINEACIÓN DEL PIE EN PC:
+   contenido centrado, con ancho útil y cuatro bloques equilibrados. */
+@media (min-width: 1100px) {
+  .pie-pagina {
+    padding: 38px clamp(28px, 5vw, 76px) 18px !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina .footer-contenido-final {
+    width: 100% !important;
+    max-width: 1320px !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-template-areas: "marca domicilios visita redes" !important;
+    column-gap: clamp(28px, 3.2vw, 52px) !important;
+    align-items: start !important;
+    justify-items: center !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca,
+  .pie-pagina .footer-contenido-final > .footer-columna {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca {
+    grid-area: marca !important;
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    gap: 8px !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca .footer-sobrelinea,
+  .pie-pagina .footer-contenido-final > .footer-marca h2,
+  .pie-pagina .footer-contenido-final > .footer-marca > p:last-child {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-marca > p:last-child {
+    line-height: 1.6 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-domicilios {
+    grid-area: domicilios !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-visitanos {
+    grid-area: visita !important;
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-redes {
+    grid-area: redes !important;
+    grid-column: 4 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna {
+    gap: 12px !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna h3 {
+    width: 100% !important;
+    margin: 0 0 4px !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-columna a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    text-align: center !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .pie-pagina .footer-contenido-final > .footer-visitanos a.footer-direccion {
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+  }
+
+  .pie-pagina .footer-pie {
+    width: 100% !important;
+    max-width: 1320px !important;
+    margin: 28px auto 0 !important;
+    text-align: center !important;
+  }
+}
