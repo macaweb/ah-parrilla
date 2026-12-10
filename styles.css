@@ -11017,3 +11017,63 @@ img,
     text-align: center !important;
   }
 }
+
+
+/* Footer PC: filas ordenadas con iconos alineados en un mismo eje vertical. */
+@media (min-width: 800px) {
+  .pie-pagina .footer-contenido-final .footer-domicilios,
+  .pie-pagina .footer-contenido-final .footer-redes {
+    align-items: center !important;
+  }
+
+  .pie-pagina .footer-contenido-final .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-contenido-final .footer-redes a.footer-red-link {
+    display: grid !important;
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+    align-items: center !important;
+    justify-content: initial !important;
+    justify-items: start !important;
+    column-gap: 12px !important;
+    width: min(100%, 260px) !important;
+    min-height: 38px !important;
+    margin: 0 auto !important;
+    padding: 5px 0 !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-contenido-final .footer-domicilios a.footer-red-link > .footer-social-icon,
+  .pie-pagina .footer-contenido-final .footer-redes a.footer-red-link > .footer-social-icon,
+  .pie-pagina .footer-contenido-final .footer-domicilios a.footer-didi > .footer-didi-symbol {
+    grid-column: 1 !important;
+    justify-self: center !important;
+    align-self: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    margin: 0 !important;
+    flex: none !important;
+  }
+
+  .pie-pagina .footer-contenido-final .footer-domicilios a.footer-red-link > span:last-child,
+  .pie-pagina .footer-contenido-final .footer-redes a.footer-red-link > .footer-red-copy {
+    grid-column: 2 !important;
+    justify-self: start !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  .pie-pagina .footer-contenido-final .footer-redes .footer-red-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+  }
+
+  .pie-pagina .footer-contenido-final .footer-redes .footer-red-copy strong,
+  .pie-pagina .footer-contenido-final .footer-redes .footer-red-copy small {
+    text-align: left !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}
