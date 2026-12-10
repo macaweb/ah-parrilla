@@ -10868,17 +10868,24 @@ img,
 }
 
 
-/* FOOTER AH PARRILLA — escritorio
-   Mantiene la jerarquía móvil: marca arriba y tres columnas debajo.
-   Una sola regla de escritorio para evitar conflictos de cascada. */
+/* FOOTER AH PARRILLA — ancho real de pantalla y distribución amplia.
+   El main también se libera del límite heredado de 760px en escritorio. */
 @media (min-width: 800px) {
+  main {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
   .pie-pagina {
-    position: static !important;
+    position: relative !important;
     left: auto !important;
-    width: 100% !important;
-    max-width: none !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
     margin: 56px 0 0 !important;
-    padding: 44px clamp(32px, 5vw, 80px) 20px !important;
+    padding: 46px clamp(44px, 7vw, 120px) 22px !important;
     box-sizing: border-box !important;
     text-align: center !important;
     overflow: visible !important;
@@ -10895,10 +10902,10 @@ img,
     grid-template-areas:
       "marca marca marca"
       "domicilios visita redes" !important;
-    column-gap: clamp(32px, 4.5vw, 68px) !important;
-    row-gap: 34px !important;
+    column-gap: clamp(52px, 7vw, 112px) !important;
+    row-gap: 38px !important;
     align-items: start !important;
-    justify-items: center !important;
+    justify-items: stretch !important;
   }
 
   .pie-pagina > .footer-contenido-final > .footer-marca {
@@ -10918,16 +10925,10 @@ img,
     text-align: center !important;
   }
 
-  .pie-pagina .footer-marca .footer-sobrelinea {
-    width: 100% !important;
-    margin: 0 !important;
-    text-align: center !important;
-  }
-
+  .pie-pagina .footer-marca .footer-sobrelinea,
   .pie-pagina .footer-marca h2 {
     width: 100% !important;
     margin: 0 !important;
-    white-space: normal !important;
     text-align: center !important;
   }
 
@@ -10938,8 +10939,6 @@ img,
     text-align: center !important;
     line-height: 1.65 !important;
     white-space: normal !important;
-    overflow-wrap: normal !important;
-    word-break: normal !important;
   }
 
   .pie-pagina > .footer-contenido-final > .footer-domicilios {
@@ -10969,14 +10968,14 @@ img,
     width: 100% !important;
     min-width: 0 !important;
     margin: 0 !important;
-    padding: 0 !important;
-    gap: 12px !important;
+    padding: 0 14px !important;
+    gap: 13px !important;
     text-align: center !important;
   }
 
   .pie-pagina .footer-columna h3 {
     width: 100% !important;
-    margin: 0 0 5px !important;
+    margin: 0 0 6px !important;
     text-align: center !important;
   }
 
@@ -10988,12 +10987,12 @@ img,
     align-items: center !important;
     justify-content: center !important;
     align-self: center !important;
-    gap: 10px !important;
+    gap: 11px !important;
     width: auto !important;
     max-width: 100% !important;
     min-width: 0 !important;
     margin: 0 !important;
-    padding: 5px 0 !important;
+    padding: 6px 0 !important;
     text-align: center !important;
     white-space: normal !important;
     overflow-wrap: anywhere !important;
@@ -11007,8 +11006,8 @@ img,
     display: block !important;
     width: 100% !important;
     max-width: 1200px !important;
-    margin: 32px auto 0 !important;
-    padding: 16px 0 0 !important;
+    margin: 34px auto 0 !important;
+    padding: 17px 0 0 !important;
     text-align: center !important;
   }
 
