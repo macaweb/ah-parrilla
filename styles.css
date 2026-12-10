@@ -10868,7 +10868,8 @@ img,
 }
 
 
-/* FOOTER AH PARRILLA — una sola distribución de escritorio, sin reglas duplicadas. */
+/* FOOTER AH PARRILLA — escritorio reconstruido siguiendo la jerarquía móvil.
+   Este bloque solo aplica desde 800px; la distribución móvil queda intacta. */
 @media (min-width: 800px) {
   .pie-pagina {
     position: relative !important;
@@ -10877,250 +10878,12 @@ img,
     max-width: 100vw !important;
     margin: 0 0 0 -50vw !important;
     box-sizing: border-box !important;
-    padding: 46px clamp(30px, 4.5vw, 76px) 24px !important;
+    padding: 48px clamp(36px, 5vw, 84px) 26px !important;
     border-top: 1px solid rgba(229,169,59,.32) !important;
     background: linear-gradient(180deg, #120d09 0%, #080605 100%) !important;
     overflow: visible !important;
-    text-align: left !important;
   }
 
-  .pie-pagina > .footer-contenido-final {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, .9fr) minmax(0, 1.2fr) minmax(0, 1fr) !important;
-    grid-template-areas: none !important;
-    align-items: start !important;
-    justify-items: stretch !important;
-    gap: clamp(24px, 3vw, 48px) !important;
-    width: 100% !important;
-    max-width: 1440px !important;
-    margin: 0 auto !important;
-    padding: 0 !important;
-    box-sizing: border-box !important;
-  }
-
-  .pie-pagina > .footer-contenido-final > .footer-marca,
-  .pie-pagina > .footer-contenido-final > .footer-domicilios,
-  .pie-pagina > .footer-contenido-final > .footer-visitanos,
-  .pie-pagina > .footer-contenido-final > .footer-redes {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    justify-content: flex-start !important;
-    justify-self: stretch !important;
-    align-self: start !important;
-    grid-area: auto !important;
-    grid-column: auto !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    min-height: 0 !important;
-    height: auto !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    position: relative !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    overflow: visible !important;
-    text-align: left !important;
-    border: 0 !important;
-    box-shadow: none !important;
-    background: transparent !important;
-  }
-
-  .pie-pagina .footer-marca .footer-sobrelinea {
-    display: block !important;
-    margin: 0 0 9px !important;
-    color: #e5a93b !important;
-    font-size: 10px !important;
-    font-weight: 800 !important;
-    letter-spacing: .2em !important;
-    line-height: 1.4 !important;
-  }
-
-  .pie-pagina .footer-marca h2 {
-    display: block !important;
-    margin: 0 0 11px !important;
-    color: #fff !important;
-    font-size: clamp(27px, 2.2vw, 36px) !important;
-    font-weight: 900 !important;
-    letter-spacing: .035em !important;
-    line-height: 1.15 !important;
-    white-space: nowrap !important;
-  }
-
-  .pie-pagina .footer-marca h2 span {
-    color: #e5a93b !important;
-  }
-
-  .pie-pagina .footer-marca > p:last-child {
-    display: block !important;
-    max-width: 290px !important;
-    margin: 0 !important;
-    color: #d0c5b8 !important;
-    font-size: 13px !important;
-    line-height: 1.65 !important;
-  }
-
-  .pie-pagina .footer-columna {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 10px !important;
-  }
-
-  .pie-pagina .footer-columna h3 {
-    display: block !important;
-    width: 100% !important;
-    margin: 2px 0 8px !important;
-    padding: 0 !important;
-    color: #e5b45d !important;
-    font-size: 15px !important;
-    font-weight: 800 !important;
-    line-height: 1.35 !important;
-    letter-spacing: .04em !important;
-    text-align: left !important;
-    border: 0 !important;
-    background: transparent !important;
-    box-shadow: none !important;
-  }
-
-  .pie-pagina .footer-domicilios a.footer-red-link,
-  .pie-pagina .footer-redes a.footer-red-link,
-  .pie-pagina .footer-visitanos a.footer-direccion {
-    display: inline-flex !important;
-    flex-direction: row !important;
-    align-items: center !important;
-    justify-content: flex-start !important;
-    align-self: flex-start !important;
-    gap: 10px !important;
-    width: auto !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    min-height: 34px !important;
-    margin: 0 !important;
-    padding: 3px 0 !important;
-    color: #eee5da !important;
-    font-size: 13px !important;
-    font-weight: 500 !important;
-    line-height: 1.55 !important;
-    text-align: left !important;
-    text-decoration: none !important;
-    background: transparent !important;
-    border: 0 !important;
-    box-shadow: none !important;
-  }
-
-  .pie-pagina .footer-social-icon,
-  .pie-pagina .footer-ubicacion-icon {
-    display: block !important;
-    flex: 0 0 22px !important;
-    width: 22px !important;
-    height: 22px !important;
-    margin: 0 !important;
-    fill: none !important;
-    stroke: #e5a93b !important;
-    stroke-width: 1.8 !important;
-    stroke-linecap: round !important;
-    stroke-linejoin: round !important;
-  }
-
-  .pie-pagina .footer-whatsapp .footer-social-icon {
-    stroke: #35c979 !important;
-  }
-
-  .pie-pagina .footer-instagram .footer-social-icon {
-    stroke: #e66a9c !important;
-  }
-
-  .pie-pagina .footer-facebook .footer-social-icon {
-    stroke: #5795f5 !important;
-  }
-
-  .pie-pagina .footer-didi-symbol {
-    display: inline-flex !important;
-    flex: 0 0 22px !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 22px !important;
-    height: 22px !important;
-    overflow: hidden !important;
-  }
-
-  .pie-pagina .footer-didi-symbol img {
-    display: block !important;
-    width: 22px !important;
-    height: 22px !important;
-    object-fit: contain !important;
-  }
-
-  .pie-pagina .footer-red-copy {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 2px !important;
-    min-width: 0 !important;
-  }
-
-  .pie-pagina .footer-red-copy strong {
-    color: #f1e8dc !important;
-    font-size: 13px !important;
-    font-weight: 700 !important;
-    line-height: 1.3 !important;
-  }
-
-  .pie-pagina .footer-red-copy small {
-    color: #b9aa98 !important;
-    font-size: 11px !important;
-    line-height: 1.4 !important;
-    overflow-wrap: anywhere !important;
-  }
-
-  .pie-pagina a.footer-red-link:hover,
-  .pie-pagina a.footer-direccion:hover {
-    color: #f2bd5b !important;
-    transform: translateY(-1px) !important;
-  }
-
-  .pie-pagina > .footer-pie {
-    display: block !important;
-    box-sizing: border-box !important;
-    width: 100% !important;
-    max-width: 1440px !important;
-    min-width: 0 !important;
-    margin: 30px auto 0 !important;
-    padding: 15px 0 0 !important;
-    color: #938779 !important;
-    font-size: 11px !important;
-    line-height: 1.5 !important;
-    text-align: center !important;
-    border-top: 1px solid rgba(255,255,255,.11) !important;
-    background: transparent !important;
-  }
-
-  .pie-pagina > .footer-pie > span {
-    display: block !important;
-    width: 100% !important;
-    margin: 0 auto !important;
-    text-align: center !important;
-  }
-}
-
-/* Portátiles: dos filas ordenadas; ninguna sección se oculta ni se elimina. */
-@media (min-width: 800px) and (max-width: 1099px) {
-  .pie-pagina > .footer-contenido-final {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 30px 44px !important;
-    max-width: 900px !important;
-  }
-
-  .pie-pagina > .footer-contenido-final > .footer-marca,
-  .pie-pagina > .footer-contenido-final > .footer-visitanos {
-    grid-column: 1 / -1 !important;
-  }
-}
-
-/* Ajuste exclusivo de escritorio: conservar intacto el pie móvil.
-   Marca centrada arriba y las tres secciones completas en una fila debajo. */
-@media (min-width: 800px) {
   .pie-pagina > .footer-contenido-final {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
@@ -11129,11 +10892,13 @@ img,
       "domicilios visita redes" !important;
     align-items: start !important;
     justify-items: stretch !important;
-    column-gap: clamp(28px, 4vw, 64px) !important;
-    row-gap: 30px !important;
+    column-gap: clamp(34px, 5vw, 76px) !important;
+    row-gap: 34px !important;
     width: 100% !important;
-    max-width: 1240px !important;
+    max-width: 1320px !important;
     margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
   }
 
   .pie-pagina > .footer-contenido-final > .footer-marca {
@@ -11145,11 +10910,47 @@ img,
     align-items: center !important;
     justify-content: center !important;
     width: 100% !important;
-    max-width: none !important;
-    margin: 0 0 6px !important;
-    padding: 0 16px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 18px !important;
     text-align: center !important;
-    overflow: visible !important;
+  }
+
+  .pie-pagina .footer-marca .footer-sobrelinea {
+    display: block !important;
+    margin: 0 0 10px !important;
+    color: #e5a93b !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    letter-spacing: .22em !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina .footer-marca h2 {
+    display: block !important;
+    margin: 0 0 12px !important;
+    color: #fff !important;
+    font-size: clamp(32px, 2.7vw, 42px) !important;
+    font-weight: 900 !important;
+    letter-spacing: .04em !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina .footer-marca h2 span {
+    color: #e5a93b !important;
+  }
+
+  .pie-pagina .footer-marca > p:last-child {
+    display: block !important;
+    max-width: 560px !important;
+    margin: 0 !important;
+    color: #d0c5b8 !important;
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    text-align: center !important;
   }
 
   .pie-pagina > .footer-contenido-final > .footer-domicilios {
@@ -11174,20 +10975,194 @@ img,
     display: flex !important;
     flex-direction: column !important;
     align-items: flex-start !important;
+    justify-content: flex-start !important;
     justify-self: stretch !important;
+    align-self: start !important;
     width: 100% !important;
     min-width: 0 !important;
     height: auto !important;
     margin: 0 !important;
     padding: 0 !important;
-    overflow: visible !important;
+    gap: 12px !important;
+    position: relative !important;
     visibility: visible !important;
     opacity: 1 !important;
+    overflow: visible !important;
     text-align: left !important;
   }
 
-  .pie-pagina .footer-marca h2 {
-    white-space: nowrap !important;
+  .pie-pagina .footer-columna h3 {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+    color: #e5b45d !important;
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    line-height: 1.35 !important;
+    letter-spacing: .04em !important;
+    text-align: left !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .pie-pagina .footer-domicilios a.footer-red-link,
+  .pie-pagina .footer-redes a.footer-red-link,
+  .pie-pagina .footer-visitanos a.footer-direccion {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    align-self: flex-start !important;
+    gap: 11px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 38px !important;
+    margin: 0 !important;
+    padding: 4px 0 !important;
+    color: #eee5da !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 1.55 !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .pie-pagina .footer-social-icon,
+  .pie-pagina .footer-ubicacion-icon {
+    display: block !important;
+    flex: 0 0 23px !important;
+    width: 23px !important;
+    height: 23px !important;
+    margin: 0 !important;
+    fill: none !important;
+    stroke: #e5a93b !important;
+    stroke-width: 1.8 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+  }
+
+  .pie-pagina .footer-whatsapp .footer-social-icon { stroke: #35c979 !important; }
+  .pie-pagina .footer-instagram .footer-social-icon { stroke: #e66a9c !important; }
+  .pie-pagina .footer-facebook .footer-social-icon { stroke: #5795f5 !important; }
+
+  .pie-pagina .footer-didi-symbol {
+    display: inline-flex !important;
+    flex: 0 0 23px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 23px !important;
+    height: 23px !important;
+    overflow: hidden !important;
+  }
+
+  .pie-pagina .footer-didi-symbol img {
+    display: block !important;
+    width: 23px !important;
+    height: 23px !important;
+    object-fit: contain !important;
+  }
+
+  .pie-pagina .footer-red-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 3px !important;
+    min-width: 0 !important;
+  }
+
+  .pie-pagina .footer-red-copy strong {
+    color: #f1e8dc !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+  }
+
+  .pie-pagina .footer-red-copy small {
+    color: #b9aa98 !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  .pie-pagina a.footer-red-link:hover,
+  .pie-pagina a.footer-direccion:hover {
+    color: #f2bd5b !important;
+    transform: translateY(-1px) !important;
+  }
+
+  .pie-pagina > .footer-pie {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 1320px !important;
+    margin: 34px auto 0 !important;
+    padding: 16px 0 0 !important;
+    color: #938779 !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+    border-top: 1px solid rgba(255,255,255,.11) !important;
+    background: transparent !important;
+  }
+
+  .pie-pagina > .footer-pie > span {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+}
+
+/* Pantallas de escritorio medianas: mantener las cuatro áreas completas
+   y apilar las tres secciones en dos columnas si el ancho no alcanza. */
+@media (min-width: 800px) and (max-width: 1099px) {
+  .pie-pagina > .footer-contenido-final {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-areas:
+      "marca marca"
+      "domicilios redes"
+      "visita visita" !important;
+    column-gap: 36px !important;
+    row-gap: 28px !important;
+    max-width: 900px !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-marca {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-domicilios {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-redes {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-visitanos {
+    grid-column: 1 / -1 !important;
+    grid-row: 3 !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-visitanos h3 {
+    text-align: center !important;
+  }
+
+  .pie-pagina > .footer-contenido-final > .footer-visitanos a.footer-direccion {
+    align-self: center !important;
+    justify-content: center !important;
     text-align: center !important;
   }
 }
