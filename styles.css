@@ -11494,3 +11494,25 @@ img,
         font-size: 11px !important;
     }
 }
+
+
+/* JUGOS — en PC, las opciones En agua y En leche igualan el ancho y alto del Especial del día. */
+@media (min-width: 800px) {
+    #jugos .opciones-preparacion-jugo {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        max-width: 440px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        min-height: 42px !important;
+        padding: 9px 42px 9px 13px !important;
+    }
+}
