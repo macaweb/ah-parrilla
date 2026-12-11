@@ -11575,3 +11575,20 @@ img,
         -webkit-overflow-scrolling: touch;
     }
 }
+
+
+/* MENÚ LATERAL EN PC — botón hamburguesa un poco más grande y visible. */
+@media (min-width: 800px) {
+    .boton-menu-lateral {
+        width: 54px !important;
+        height: 54px !important;
+        padding: 13px !important;
+        gap: 6px !important;
+        border-radius: 12px !important;
+    }
+
+    .boton-menu-lateral span {
+        height: 3px !important;
+        border-radius: 3px !important;
+    }
+}
