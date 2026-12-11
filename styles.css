@@ -11134,3 +11134,82 @@ img,
         radial-gradient(ellipse at 0% 100%, rgba(147, 57, 14, .16), transparent 44%),
         linear-gradient(145deg, rgba(38, 22, 12, .96) 0%, rgba(23, 14, 8, .97) 58%, rgba(32, 18, 10, .96) 100%) !important;
 }
+
+
+/* ESCRITORIO — corregir desplazamiento horizontal y centrar el contenido.
+   El ajuste anterior del footer aplicaba 100vw + margen calculado al main,
+   lo que podía desplazar el lienzo y recortar el borde izquierdo/derecho. */
+@media (min-width: 800px) {
+  html,
+  body {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    overflow-x: clip !important;
+  }
+
+  main {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .portada,
+  .portada-visual {
+    width: 100% !important;
+    max-width: 1680px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .portada-visual .imagen-portada,
+  .portada-visual .video-fuego-portada {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .menu {
+    width: min(calc(100% - clamp(40px, 6vw, 104px)), 1560px) !important;
+    max-width: 1560px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+    justify-self: center !important;
+  }
+
+  .menu > *,
+  .categoria-menu {
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .menu img.imagen-categoria {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .pie-pagina {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 56px auto 0 !important;
+    box-sizing: border-box !important;
+  }
+}
