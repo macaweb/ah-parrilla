@@ -11530,3 +11530,20 @@ img,
         width: 100% !important;
     }
 }
+
+
+/* ALMUERZOS EN PC — dar más presencia a los nombres junto a la fotografía. */
+@media (min-width: 800px) {
+    #almuerzos .lista-platos .plato-listado {
+        min-height: 60px !important;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        box-sizing: border-box !important;
+    }
+
+    #almuerzos .lista-platos .plato-listado h3 {
+        font-size: 16px !important;
+        line-height: 1.4 !important;
+        letter-spacing: .1px !important;
+    }
+}
