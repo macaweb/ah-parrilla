@@ -11610,3 +11610,23 @@ img,
         color: #e0c39a !important;
     }
 }
+
+
+/* MENÚ LATERAL PC — mejorar la lectura de los títulos y el texto del pie. */
+@media (min-width: 800px) {
+    .titulo-navegacion-lateral {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        letter-spacing: 2px !important;
+        color: #c9a77c !important;
+        margin-top: 25px !important;
+        margin-bottom: 13px !important;
+    }
+
+    .pie-menu-lateral {
+        font-size: 15px !important;
+        line-height: 1.5 !important;
+        letter-spacing: .4px !important;
+        color: #c0a17c !important;
+    }
+}
