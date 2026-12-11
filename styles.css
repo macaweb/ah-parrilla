@@ -11242,15 +11242,17 @@ img,
 }
 
 
-/* FOOTER ESCRITORIO — ocupar el ancho visible después del menú lateral fijo.
-   El main comienza después de la barra lateral de 60px; el footer debe extenderse
-   desde ese mismo eje hasta el borde derecho, sin mover el resto del contenido. */
+/* FOOTER ESCRITORIO — alineado con el área visible a la derecha del menú lateral.
+   El footer es hermano de main, no queda limitado por su ancho. */
 @media (min-width: 800px) {
   .pie-pagina {
-    width: calc(100vw - 60px) !important;
+    display: block !important;
+    position: relative !important;
+    left: auto !important;
+    transform: none !important;
+    width: calc(100% - 60px) !important;
     max-width: none !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
+    margin: 56px 0 0 60px !important;
     box-sizing: border-box !important;
   }
 }
