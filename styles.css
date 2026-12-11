@@ -11962,24 +11962,7 @@ img,
     line-height: 1 !important;
 }
 
-/* En móvil se recuperan exactamente las dimensiones anteriores de la nota y los precios. */
-@media (max-width: 799px) {
-    .header-precio-categoria .precio-categoria-bloque {
-        gap: 5px !important;
-        margin: 15px 0 18px !important;
-    }
-
-    .header-precio-categoria .texto-precio-categoria {
-        font-size: 11px !important;
-        letter-spacing: .16em !important;
-    }
-
-    .header-precio-categoria .valor-precio-categoria {
-        padding: 7px 20px 8px !important;
-        font-size: clamp(25px, 5.5vw, 30px) !important;
-        line-height: 1 !important;
-    }
-}
+/* En móvil se conservan los tamaños originales definidos en los estilos base. */
 
 /* AH PARRILLA — ocultar el menú lateral únicamente en navegación de escritorio.
    La navegación horizontal de categorías permanece visible y el menú móvil se conserva. */
