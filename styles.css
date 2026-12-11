@@ -11453,3 +11453,16 @@ img,
     margin: 12px auto 18px !important;
   }
 }
+
+/* ALMUERZOS — igualar ancho y altura de los botones al Especial del día. */
+#almuerzos .selector-almuerzos .opciones-botones-pedido {
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+}
+
+#almuerzos .selector-almuerzos .opcion-pedido-boton {
+    width: 100% !important;
+    min-height: 42px !important;
+    box-sizing: border-box !important;
+}
