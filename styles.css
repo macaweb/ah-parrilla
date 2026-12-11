@@ -11960,3 +11960,12 @@ img,
     font-size: clamp(34px, 5.5vw, 42px) !important;
     line-height: 1 !important;
 }
+
+/* AH PARRILLA — ocultar el menú lateral únicamente en navegación de escritorio.
+   La navegación horizontal de categorías permanece visible y el menú móvil se conserva. */
+@media (min-width: 800px) {
+    .boton-menu-lateral,
+    .fondo-menu-lateral {
+        display: none !important;
+    }
+}
