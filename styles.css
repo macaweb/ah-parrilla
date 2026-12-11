@@ -11425,3 +11425,31 @@ img,
     margin: 0 !important;
   }
 }
+
+
+/* CARTA — todas las fotografías de categorías con el mismo tamaño y encuadre. */
+.menu .categoria-menu img.imagen-categoria {
+  display: block !important;
+  width: 100% !important;
+  max-width: 680px !important;
+  height: clamp(210px, 24vw, 340px) !important;
+  min-height: 0 !important;
+  max-height: 340px !important;
+  aspect-ratio: 16 / 9 !important;
+  margin: 14px auto 22px !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  transform: none !important;
+  transform-origin: center center !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 799px) {
+  .menu .categoria-menu img.imagen-categoria {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: clamp(190px, 55vw, 260px) !important;
+    max-height: 260px !important;
+    margin: 12px auto 18px !important;
+  }
+}
