@@ -11213,3 +11213,250 @@ img,
     box-sizing: border-box !important;
   }
 }
+
+
+/* ==========================================================
+   AH PARRILLA — COMPOSICIÓN DE ESCRITORIO CENTRADA Y UNIFORME
+   Regla maestra: un solo eje central para portada, carta y pie.
+   No modifica la experiencia móvil.
+   ========================================================== */
+@media (min-width: 800px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  body {
+    display: block;
+  }
+
+  main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1760px !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(20px, 2.6vw, 44px) !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+  }
+
+  /* Portada: centrada respecto al mismo eje que el resto del sitio. */
+  .portada {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 1680px !important;
+    margin: 0 auto !important;
+    padding: 0 0 clamp(14px, 1.8vw, 26px) !important;
+    box-sizing: border-box !important;
+  }
+
+  .portada-visual {
+    display: grid !important;
+    place-items: center !important;
+    width: 100% !important;
+    max-width: 1680px !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  .portada-visual .imagen-portada {
+    display: block !important;
+    grid-area: 1 / 1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: min(46vw, 620px) !important;
+    margin: 82px auto 0 !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: none !important;
+  }
+
+  .portada-visual .video-fuego-portada {
+    grid-area: 1 / 1 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+
+  .separador-portada {
+    display: block !important;
+    width: min(100%, 1560px) !important;
+    max-width: 1560px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  /* La carta utiliza un ancho de lectura constante y queda centrada. */
+  .menu {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    grid-auto-rows: auto !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    column-gap: clamp(24px, 2.4vw, 40px) !important;
+    row-gap: clamp(24px, 2.2vw, 36px) !important;
+    width: 100% !important;
+    max-width: 1520px !important;
+    margin: 0 auto !important;
+    padding: clamp(28px, 3vw, 46px) 0 clamp(48px, 5vw, 76px) !important;
+    box-sizing: border-box !important;
+  }
+
+  .bienvenida-carta,
+  .categorias,
+  .especial-dia,
+  #desayunos,
+  #almuerzos {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    justify-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  .bienvenida-carta {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .categorias {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    gap: 10px 14px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .especial-dia {
+    margin: 0 !important;
+    min-width: 0 !important;
+  }
+
+  .card-especial {
+    width: 100% !important;
+    max-width: 1320px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .categoria-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-self: start !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: clamp(20px, 1.8vw, 30px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Todas las fotos comparten el mismo marco y eje central.
+     Se conservan las posiciones de encuadre particulares ya definidas. */
+  .menu .categoria-menu img.imagen-categoria {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: clamp(280px, 25vw, 400px) !important;
+    min-height: 0 !important;
+    max-height: 400px !important;
+    aspect-ratio: 16 / 9 !important;
+    margin: 14px auto 22px !important;
+    padding: 0 !important;
+    object-fit: cover !important;
+    transform: none !important;
+    transform-origin: center center !important;
+    border-radius: 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  #almuerzos .imagen-categoria {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .categoria-menu .lista-platos,
+  .categoria-menu .sabores-jugos,
+  .categoria-menu .nota-incluye-almuerzos {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  #almuerzos .lista-platos {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px 14px !important;
+  }
+
+  #almuerzos .galeria-acompanantes {
+    width: 100% !important;
+    max-width: 980px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  #bebidas {
+    grid-column: 1 / -1 !important;
+  }
+
+  .pie-pagina {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* Portátiles y pantallas medianas: una columna evita tarjetas apretadas. */
+@media (min-width: 800px) and (max-width: 1099px) {
+  .menu {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+  }
+
+  .menu > .categoria-menu {
+    grid-column: 1 / -1 !important;
+  }
+
+  .menu .categoria-menu img.imagen-categoria {
+    height: clamp(260px, 34vw, 360px) !important;
+  }
+}
+
+/* Monitores grandes: limitar el ancho de lectura, sin estirar las tarjetas. */
+@media (min-width: 1800px) {
+  main {
+    max-width: 1760px !important;
+  }
+
+  .menu {
+    max-width: 1520px !important;
+  }
+}
