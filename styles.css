@@ -11924,3 +11924,21 @@ img,
         line-height: 1.5 !important;
     }
 }
+
+
+/* AH PARRILLA — navegación de categorías más grande exclusivamente en PC. */
+@media (min-width: 800px) {
+    .menu > .categorias {
+        gap: 16px !important;
+        padding: 18px 22px !important;
+    }
+
+    .menu > .categorias > a {
+        min-height: 56px !important;
+        padding: 14px 25px !important;
+        font-size: 16px !important;
+        line-height: 1.25 !important;
+        font-weight: 850 !important;
+        border-radius: 14px !important;
+    }
+}
