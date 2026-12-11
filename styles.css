@@ -11675,3 +11675,23 @@ img,
         box-shadow: none !important;
     }
 }
+
+
+/* MENÚ LATERAL — línea de navegación dorado-naranja uniforme en PC y celular. */
+.panel-menu-lateral > a::before {
+    background: linear-gradient(180deg, #f2b94f 0%, #e58a2f 100%) !important;
+    box-shadow: 0 0 5px rgba(229, 138, 47, .22) !important;
+    transition: background .2s ease, box-shadow .2s ease, height .2s ease !important;
+}
+
+.panel-menu-lateral > a:hover::before,
+.panel-menu-lateral > a:active::before {
+    background: linear-gradient(180deg, #ffd477 0%, #f07825 100%) !important;
+    box-shadow: 0 0 8px rgba(240, 120, 37, .42) !important;
+}
+
+.panel-menu-lateral > a.seleccionada::before,
+.panel-menu-lateral > a[aria-current="location"]::before {
+    background: linear-gradient(180deg, #ffd477 0%, #f07825 100%) !important;
+    box-shadow: 0 0 9px rgba(240, 120, 37, .48) !important;
+}
