@@ -11695,3 +11695,11 @@ img,
     background: linear-gradient(180deg, #ffd477 0%, #f07825 100%) !important;
     box-shadow: 0 0 9px rgba(240, 120, 37, .48) !important;
 }
+
+
+/* MARCA DEL MENÚ LATERAL — ampliar únicamente el título AH PARRILLA en PC y celular. */
+.marca-menu-lateral > span {
+    font-size: 19px !important;
+    line-height: 1.2 !important;
+    letter-spacing: 2.4px !important;
+}
