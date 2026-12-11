@@ -11558,3 +11558,20 @@ img,
         margin: 8px auto 18px !important;
     }
 }
+
+
+/* MENÚ LATERAL EN PC — panel más amplio y desplazamiento contenido dentro del menú. */
+@media (min-width: 800px) {
+    .fondo-menu-lateral {
+        overscroll-behavior: contain !important;
+    }
+
+    .panel-menu-lateral {
+        box-sizing: border-box !important;
+        width: clamp(350px, 34vw, 430px) !important;
+        min-width: 350px !important;
+        max-width: 430px !important;
+        overscroll-behavior: contain !important;
+        -webkit-overflow-scrolling: touch;
+    }
+}
