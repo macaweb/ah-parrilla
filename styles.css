@@ -11466,3 +11466,31 @@ img,
     min-height: 42px !important;
     box-sizing: border-box !important;
 }
+
+
+/* ALMUERZOS Y ESPECIAL — mismas dimensiones exactas en los botones de acompañamientos. */
+.selector-especial .opciones-botones-pedido,
+#almuerzos .selector-almuerzos .opciones-botones-pedido {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+}
+
+.selector-especial .opcion-pedido-boton,
+#almuerzos .selector-almuerzos .opcion-pedido-boton {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 42px !important;
+    box-sizing: border-box !important;
+}
+
+@media (max-width: 380px) {
+    .selector-especial .opcion-pedido-boton,
+    #almuerzos .selector-almuerzos .opcion-pedido-boton {
+        min-height: 54px !important;
+        padding: 10px 28px 10px 9px !important;
+        font-size: 11px !important;
+    }
+}
