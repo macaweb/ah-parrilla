@@ -9,6 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const botonWhatsappFlotante = document.querySelector('.whatsapp-flotante-ah');
     let temporizadorCierreMenu = null;
     let finalizarCierreMenu = null;
+    let overflowAnteriorHtml = '';
+    let overflowAnteriorBody = '';
 
     function abrirMenu() {
         // Cancela cualquier cierre anterior si el usuario vuelve a abrir enseguida.
@@ -37,6 +39,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         botonWhatsappFlotante.hidden = true;
         botonMenu.setAttribute('aria-expanded', 'true');
+        // Bloquea el desplazamiento de toda la página mientras el menú lateral está abierto.
+        overflowAnteriorHtml = document.documentElement.style.overflow;
+        overflowAnteriorBody = document.body.style.overflow;
+        document.documentElement.style.overflow = 'hidden';
         document.body.style.overflow = 'hidden';
         actualizarCategoriaVisible();
         cerrarMenu.focus();
@@ -45,7 +51,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (fondoMenu.hidden || fondoMenu.classList.contains('menu-cerrando')) return;
         fondoMenu.classList.add('menu-cerrando');
         botonMenu.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
+        // Restaura el desplazamiento tal como estaba antes de abrir el menú.
+        document.documentElement.style.overflow = overflowAnteriorHtml;
+        document.body.style.overflow = overflowAnteriorBody;
         botonWhatsappFlotante.hidden = false;
         if (devolverFoco) botonMenu.focus();
 
