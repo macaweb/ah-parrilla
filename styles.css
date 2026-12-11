@@ -11242,17 +11242,76 @@ img,
 }
 
 
-/* FOOTER ESCRITORIO — alineado con el área visible a la derecha del menú lateral.
-   El footer es hermano de main, no queda limitado por su ancho. */
+/* FOOTER ESCRITORIO — contenido centrado y línea superior del mismo ancho visual.
+   Solo escritorio: móvil conserva su distribución original. */
 @media (min-width: 800px) {
   .pie-pagina {
     display: block !important;
     position: relative !important;
     left: auto !important;
+    right: auto !important;
     transform: none !important;
     width: calc(100% - 60px) !important;
     max-width: none !important;
     margin: 56px 0 0 60px !important;
+    padding: 42px clamp(24px, 4vw, 64px) 20px !important;
+    border-top: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .pie-pagina::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 50% !important;
+    width: min(1100px, calc(100% - 48px)) !important;
+    height: 1px !important;
+    background: rgba(229,169,59,.3) !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .footer-contenido-final {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-template-areas: none !important;
+    align-items: start !important;
+    justify-items: center !important;
+    gap: clamp(22px, 3vw, 44px) !important;
+    width: min(100%, 1100px) !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    padding-bottom: 30px !important;
+    box-sizing: border-box !important;
+  }
+
+  .footer-contenido-final > .footer-marca,
+  .footer-contenido-final > .footer-domicilios,
+  .footer-contenido-final > .footer-redes,
+  .footer-contenido-final > .footer-visitanos {
+    grid-area: auto !important;
+    grid-column: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    justify-self: stretch !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .footer-contenido-final .footer-marca > p:last-child {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+
+  .footer-contenido-final .footer-columna a {
+    justify-content: center !important;
+  }
+
+  .footer-pie,
+  .pie-pagina > .footer-pie {
+    width: min(100%, 1100px) !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
     box-sizing: border-box !important;
   }
 }
