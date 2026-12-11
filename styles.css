@@ -11713,3 +11713,98 @@ img,
         letter-spacing: 2.4px !important;
     }
 }
+
+
+/* AH PARRILLA — jerarquía tipográfica más visible en PC.
+   Se amplían los textos principales de la carta; las notas auxiliares conservan menor tamaño.
+   Exclusivo para escritorio: la vista móvil permanece intacta. */
+@media (min-width: 800px) {
+    /* Encabezados y descripciones de cada categoría */
+    .categoria-menu > h2 {
+        font-size: clamp(27px, 2.1vw, 32px) !important;
+        line-height: 1.2 !important;
+    }
+
+    .categoria-menu .descripcion-categoria {
+        font-size: 17px !important;
+        line-height: 1.55 !important;
+        margin-bottom: 17px !important;
+    }
+
+    /* Nombres, descripciones y precios de cada plato */
+    .categoria-menu .lista-platos .plato-listado h3 {
+        font-size: 18px !important;
+        line-height: 1.35 !important;
+        font-weight: 800 !important;
+    }
+
+    .categoria-menu .lista-platos .plato-listado p {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+
+    .categoria-menu .lista-platos .plato-listado > strong {
+        font-size: 18px !important;
+        font-weight: 900 !important;
+    }
+
+    /* Platos presentados en listas sencillas, como sopas */
+    .categoria-menu .lista-simple li {
+        font-size: 16px !important;
+        line-height: 1.45 !important;
+    }
+
+    /* Precios destacados de las categorías */
+    .categoria-menu .etiqueta-precio {
+        font-size: 20px !important;
+    }
+
+    .categoria-menu .texto-precio-categoria {
+        font-size: 13px !important;
+    }
+
+    .categoria-menu .valor-precio-categoria {
+        font-size: 21px !important;
+    }
+
+    /* Selector de acompañamientos y opciones */
+    .categoria-menu .selector-almuerzos h3,
+    .categoria-menu .selector-especial h3 {
+        font-size: 19px !important;
+        line-height: 1.35 !important;
+    }
+
+    .categoria-menu .grupo-opciones-pedido h4 {
+        font-size: 15px !important;
+        line-height: 1.4 !important;
+    }
+
+    .categoria-menu .opcion-pedido-boton {
+        font-size: 16px !important;
+    }
+
+    /* Sopas, jugos y nombres de sabores */
+    #jugos .sabores-jugos h4 {
+        font-size: 16px !important;
+    }
+
+    #jugos .titulo-preparacion-jugo {
+        font-size: 15px !important;
+    }
+
+    #jugos .lista-sabores .boton-sabor-jugo {
+        font-size: 16px !important;
+    }
+
+    /* Especial del día: acompañamientos y opciones principales */
+    .especial-dia .lista-opciones-dia li {
+        font-size: 16px !important;
+        line-height: 1.45 !important;
+    }
+
+    .especial-dia .etiqueta-del-dia {
+        font-size: 15px !important;
+    }
+
+    /* Las notas aclaratorias y textos auxiliares mantienen su jerarquía secundaria. */
+}
