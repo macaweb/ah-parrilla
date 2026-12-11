@@ -11315,3 +11315,44 @@ img,
     box-sizing: border-box !important;
   }
 }
+
+
+/* FOOTER PC — alinear verticalmente los accesos de domicilios y redes.
+   WhatsApp sobre DiDi; Instagram sobre Facebook, con iconos en un mismo eje. */
+@media (min-width: 800px) {
+  .footer-contenido-final .footer-domicilios,
+  .footer-contenido-final .footer-redes {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .footer-contenido-final .footer-domicilios h3,
+  .footer-contenido-final .footer-redes h3 {
+    width: 100% !important;
+    margin: 0 0 2px !important;
+    text-align: center !important;
+  }
+
+  .footer-contenido-final .footer-domicilios a.footer-red-link,
+  .footer-contenido-final .footer-redes a.footer-red-link {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    align-self: center !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+  .footer-contenido-final .footer-domicilios a.footer-red-link .footer-social-icon,
+  .footer-contenido-final .footer-redes a.footer-red-link .footer-social-icon {
+    flex: 0 0 20px !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+}
