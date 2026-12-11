@@ -11703,3 +11703,13 @@ img,
     line-height: 1.2 !important;
     letter-spacing: 2.4px !important;
 }
+
+
+/* MARCA DEL MENÚ LATERAL — mayor tamaño exclusivo para escritorio. */
+@media (min-width: 800px) {
+    .panel-menu-lateral .marca-menu-lateral > span {
+        font-size: 25px !important;
+        line-height: 1.2 !important;
+        letter-spacing: 2.4px !important;
+    }
+}
