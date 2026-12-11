@@ -11592,3 +11592,21 @@ img,
         border-radius: 3px !important;
     }
 }
+
+
+/* MENÚ LATERAL PC — dar más presencia a la marca y un poco más de espacio al panel. */
+@media (min-width: 800px) {
+    .panel-menu-lateral {
+        width: clamp(360px, 35vw, 440px) !important;
+        min-width: 360px !important;
+        max-width: 440px !important;
+    }
+
+    .marca-menu-lateral small {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        font-weight: 800 !important;
+        letter-spacing: 2.1px !important;
+        color: #e0c39a !important;
+    }
+}
