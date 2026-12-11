@@ -11422,16 +11422,7 @@ img,
     grid-column: 1 / -1 !important;
   }
 
-  .pie-pagina {
-    position: relative !important;
-    left: auto !important;
-    right: auto !important;
-    transform: none !important;
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 auto !important;
-    box-sizing: border-box !important;
-  }
+  /* El pie conserva su composición de escritorio anterior. */
 }
 
 /* Portátiles y pantallas medianas: una columna evita tarjetas apretadas. */
