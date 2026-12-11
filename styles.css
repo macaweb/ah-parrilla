@@ -11375,3 +11375,53 @@ img,
     z-index: 1 !important;
   }
 }
+
+
+/* ESPECIAL DEL DÍA — alinear el plato y los acompañamientos desde el mismo eje (solo PC). */
+@media (min-width: 800px) {
+  .especial-dia .detalle-especial {
+    display: grid !important;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr) !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    gap: clamp(24px, 3vw, 42px) !important;
+  }
+
+  .especial-dia .presentacion-especial {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    align-self: start !important;
+    gap: 14px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .especial-dia .presentacion-especial .datos-especial {
+    width: 100% !important;
+    align-items: center !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+
+  .especial-dia .foto-especial {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: clamp(240px, 23vw, 330px) !important;
+    max-height: 330px !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  .especial-dia .selector-almuerzos.selector-especial {
+    align-self: start !important;
+    justify-content: flex-start !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+}
