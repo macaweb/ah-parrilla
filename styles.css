@@ -11949,6 +11949,30 @@ img,
     color: #39b96b !important;
 }
 
+/* En celular, restaurar explícitamente las dimensiones originales aprobadas. */
+@media (max-width: 799px) {
+    .header-precio-categoria .precio-categoria-bloque {
+        gap: 5px !important;
+        margin: 15px 0 18px !important;
+    }
+
+    .header-precio-categoria .texto-precio-categoria {
+        font-size: 11px !important;
+        letter-spacing: .16em !important;
+    }
+
+    .header-precio-categoria .valor-precio-categoria {
+        padding: 7px 20px 8px !important;
+        font-size: clamp(25px, 5.5vw, 30px) !important;
+        line-height: 1 !important;
+    }
+}
+
+/* Los tamaños y espacios ampliados se aplican exclusivamente en PC. */
+.header-precio-categoria .texto-precio-categoria {
+    color: #39b96b !important;
+}
+
 /* Los tamaños y espacios ampliados se aplican exclusivamente en PC. */
 @media (min-width: 800px) {
     .header-precio-categoria .precio-categoria-bloque {
