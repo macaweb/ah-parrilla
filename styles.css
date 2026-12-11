@@ -11630,3 +11630,23 @@ img,
         color: #c0a17c !important;
     }
 }
+
+
+/* MENÚ LATERAL PC — aumentar la legibilidad de todas las opciones de navegación. */
+@media (min-width: 800px) {
+    .panel-menu-lateral > a {
+        min-height: 54px !important;
+        padding: 13px 15px !important;
+        font-size: 18px !important;
+        line-height: 1.4 !important;
+        font-weight: 750 !important;
+        letter-spacing: .2px !important;
+    }
+
+    .panel-menu-lateral > a::before {
+        width: 7px !important;
+        height: 7px !important;
+        margin-right: 14px !important;
+        flex: 0 0 7px !important;
+    }
+}
