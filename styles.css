@@ -11894,3 +11894,22 @@ img,
         font-size: 16px !important;
     }
 }
+
+
+/* AJUSTES PUNTUALES DE ALINEACIÓN — AH PARRILLA */
+@media (min-width: 800px) {
+    /* La frase de bienvenida se mantiene en una sola línea en escritorio. */
+    .bienvenida-carta > p {
+        max-width: none !important;
+        width: 100% !important;
+        white-space: nowrap !important;
+        text-align: center !important;
+    }
+}
+
+/* Centrar el título de acompañamientos en ambas presentaciones. */
+.especial-dia .selector-especial > h3,
+#almuerzos .selector-almuerzos > h3 {
+    width: 100% !important;
+    text-align: center !important;
+}
