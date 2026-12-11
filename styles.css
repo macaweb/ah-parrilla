@@ -11516,3 +11516,17 @@ img,
         padding: 9px 42px 9px 13px !important;
     }
 }
+
+
+/* ALMUERZOS EN PC — apilar los dos grupos como en el Especial del día.
+   El problema estaba en la cuadrícula del contenedor, no en los botones. */
+@media (min-width: 800px) {
+    #almuerzos .selector-almuerzos {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    #almuerzos .selector-almuerzos > .grupo-opciones-contenedor {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+    }
+}
