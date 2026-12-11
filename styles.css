@@ -11356,3 +11356,22 @@ img,
     height: 20px !important;
   }
 }
+
+
+/* DESAYUNOS PC — evitar que el zoom de la foto invada el título y la descripción.
+   Se neutraliza únicamente la transformación heredada de esta imagen en escritorio. */
+@media (min-width: 800px) {
+  .menu #desayunos img.imagen-categoria {
+    transform: none !important;
+    transform-origin: center center !important;
+    position: relative !important;
+    z-index: 0 !important;
+    margin-top: 20px !important;
+  }
+
+  .menu #desayunos h2,
+  .menu #desayunos .descripcion-categoria {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+}
