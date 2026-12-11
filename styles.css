@@ -12013,3 +12013,11 @@ img,
     letter-spacing: .3px !important;
     box-sizing: border-box !important;
 }
+
+/* ALMUERZOS Y SOPAS — forzar el verde en la etiqueta CUALQUIER OPCIÓN
+   con prioridad sobre los estilos generales de texto de cada categoría. */
+#almuerzos .header-precio-categoria span.texto-precio-categoria,
+#sopas .header-precio-categoria span.texto-precio-categoria {
+    color: #39b96b !important;
+    -webkit-text-fill-color: #39b96b !important;
+}
