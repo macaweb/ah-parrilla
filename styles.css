@@ -11989,3 +11989,16 @@ img,
         display: none !important;
     }
 }
+
+
+/* ESPECIAL DEL DÍA — dar más cuerpo al botón Agregar, solo en este bloque. */
+.especial-dia .selector-especial #agregar-menu-especial {
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 14px 18px !important;
+    border-width: 2px !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    letter-spacing: .3px !important;
+    box-sizing: border-box !important;
+}
