@@ -11913,3 +11913,14 @@ img,
     width: 100% !important;
     text-align: center !important;
 }
+
+
+/* AH PARRILLA — igualar descripciones de desayunos y platos fuertes al texto del especial.
+   Solo escritorio; la tipografía móvil conserva sus tamaños actuales. */
+@media (min-width: 800px) {
+    #desayunos .lista-platos .plato-listado p,
+    #platos-fuertes .lista-platos .plato-listado p {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+    }
+}
