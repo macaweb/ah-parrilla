@@ -407,7 +407,8 @@ document.addEventListener('DOMContentLoaded', () => {
         ? ['Fríjoles', 'Sancocho']
         : ['Fríjoles', 'Sopa de blanquillo', 'Crema de auyama'];
     const opcionesSopasEspecial = ['Fríjoles', 'Sopa de blanquillo', 'Crema de auyama'];
-    const opcionesBebidasAlmuerzos = ['Claro', 'Guarapo', 'Jugo de maracupiña', 'Jugo de lulo'];
+    // En el selector de Almuerzos, Claro y Guarapo son fijos; hoy el único jugo adicional es Maracuyá.
+    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de maracuyá'];
     const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de maracupiña', 'Jugo de lulo'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
