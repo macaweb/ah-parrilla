@@ -1,5 +1,7 @@
 // Navegación de categorías y pedidos por WhatsApp.
 document.addEventListener('DOMContentLoaded', () => {
+    // Regla permanente de los sábados: únicamente Fríjoles y Sancocho.
+    const esSabado = new Date().getDay() === 6;
     const enlaces = [...document.querySelectorAll('.categorias a')];
 
     // Menú lateral: abre, cierra y navega a cada sección.
@@ -288,6 +290,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
+    // Los sábados, la sección independiente de sopas muestra solo Fríjoles y Sancocho.
+    // En los demás días se conserva la lista habitual.
+    const seccionSopasSabado = document.getElementById('sopas');
+    if (seccionSopasSabado) {
+        const platosSopa = [...seccionSopasSabado.querySelectorAll('.lista-platos .plato-listado')];
+        platosSopa.forEach(plato => {
+            const nombre = plato.querySelector('h3')?.textContent.trim();
+            const conservar = esSabado
+                ? ['Fríjoles', 'Sancocho'].includes(nombre)
+                : nombre !== 'Sancocho';
+            if (!conservar) plato.remove();
+        });
+    }
+
     // Los almuerzos se eligen primero; el pedido se agrega con sus acompañamientos.
     let almuerzoElegido = null;
     document.querySelectorAll('.categoria-menu .lista-platos .plato-listado').forEach(plato => {
@@ -386,8 +402,10 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     };
 
-    // Opciones de sopas para cada selector.
-    const opcionesSopasAlmuerzos = ['Fríjoles', 'Sopa de blanquillo', 'Crema de auyama'];
+    // Opciones de sopas: los sábados quedan fijas Fríjoles y Sancocho.
+    const opcionesSopasAlmuerzos = esSabado
+        ? ['Fríjoles', 'Sancocho']
+        : ['Fríjoles', 'Sopa de blanquillo', 'Crema de auyama'];
     const opcionesSopasEspecial = ['Fríjoles', 'Sopa de blanquillo', 'Crema de auyama'];
     const opcionesBebidasAlmuerzos = ['Claro', 'Guarapo', 'Jugo de maracupiña', 'Jugo de lulo'];
     const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de maracupiña', 'Jugo de lulo'];
@@ -705,7 +723,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // El especial del día no se muestra ni se habilita los sábados.
     const bloqueEspecial = document.querySelector('.especial-dia');
-    const esSabado = new Date().getDay() === 6;
     if (bloqueEspecial && esSabado) {
         bloqueEspecial.hidden = true;
         bloqueEspecial.style.display = 'none';
