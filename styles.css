@@ -12333,3 +12333,38 @@ img,
 @media (max-width: 380px) {
     .categorias a { padding-left: 14px; padding-right: 14px; font-size: 12px; }
 }
+
+
+/* BORDE DE FUEGO ANIMADO — solo navegación principal */
+@media (prefers-reduced-motion: no-preference) {
+    .categorias a::after {
+        content: "";
+        position: absolute;
+        z-index: 2;
+        inset: -1px;
+        padding: 1.6px;
+        border-radius: inherit;
+        background: conic-gradient(
+            from 0deg,
+            transparent 0deg 235deg,
+            rgba(255, 190, 91, .18) 255deg,
+            #ffd982 278deg,
+            #ff8a24 300deg,
+            rgba(255, 102, 18, .12) 318deg,
+            transparent 340deg 360deg
+        );
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+        animation: recorrido-borde-fuego-ah 4.2s linear infinite;
+    }
+
+    @keyframes recorrido-borde-fuego-ah {
+        to { transform: rotate(360deg); }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .categorias a::after { display: none; }
+}
