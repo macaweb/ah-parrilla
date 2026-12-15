@@ -12894,3 +12894,53 @@ img,
     border-color: #49301F !important;
     border-left-color: var(--naranja) !important;
 }
+
+/* JUGOS — igualar En agua / En leche a los botones del Especial del día.
+   Se conserva el estilo de selección; este bloque ajusta únicamente dimensiones y tipografía. */
+#jugos .opciones-preparacion-jugo {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 42px !important;
+    padding: 9px 42px 9px 13px !important;
+    box-sizing: border-box !important;
+    font-size: 16px !important;
+    line-height: 1.25 !important;
+}
+
+@media (max-width: 380px) {
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        min-height: 54px !important;
+        padding: 10px 28px 10px 9px !important;
+        font-size: 11px !important;
+    }
+}
+
+/* El Agregar + de Jugos tendrá el mismo tamaño del Agregar + del Especial. */
+#jugos .selector-preparacion-jugo > .boton-agregar-jugo {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 14px 18px !important;
+    margin-top: 5px !important;
+    border-width: 2px !important;
+    border-radius: 10px !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    letter-spacing: .3px !important;
+    line-height: 1 !important;
+    box-sizing: border-box !important;
+}
