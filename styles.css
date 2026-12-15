@@ -12671,3 +12671,49 @@ img,
     text-decoration: none !important;
     box-shadow: 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.38) !important;
 }
+
+
+/* NAVEGACION PRINCIPAL: interior neutro y relieve 3D naranja/dorado.
+   Conserva dimensiones y distribución actuales en PC y móvil. */
+.menu > nav.categorias > a,
+.menu > nav.categorias > a:hover,
+.menu > nav.categorias > a:active,
+.menu > nav.categorias > a:focus,
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    background: #120b07 !important;
+    color: #ffe2ad !important;
+    border: 2px solid #d99a42 !important;
+    border-top-color: #ffd783 !important;
+    border-left-color: #f0b65c !important;
+    border-bottom: 6px solid #9b5018 !important;
+    box-shadow: 0 3px 0 #6f350e,
+                0 6px 0 #080503,
+                0 9px 13px rgba(0,0,0,.48),
+                0 0 9px rgba(224,145,42,.20) !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.9) !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    background: #120b07 !important;
+    color: #fff0c9 !important;
+    border-color: #ffe0a0 !important;
+    border-bottom-color: #c87520 !important;
+    box-shadow: 0 3px 0 #85400f,
+                0 6px 0 #080503,
+                0 9px 13px rgba(0,0,0,.5),
+                0 0 12px rgba(255,184,76,.38) !important;
+}
+.menu > nav.categorias > a::before,
+.menu > nav.categorias > a::after,
+.menu > nav.categorias > a.seleccionada::before,
+.menu > nav.categorias > a.seleccionada::after,
+.menu > nav.categorias > a[aria-current="location"]::before,
+.menu > nav.categorias > a[aria-current="location"]::after {
+    content: none !important;
+    display: none !important;
+}
