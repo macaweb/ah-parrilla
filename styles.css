@@ -12119,13 +12119,13 @@ img,
 }
 
 
-/* JUGOS NATURALES EN PC — tipografía protagonista y efecto 3D real.
-   Cubre tanto las etiquetas originales como los botones creados por JavaScript. */
+/* JUGOS NATURALES EN PC — botones proporcionados a la navegación de categorías.
+   Conserva el relieve 3D, con dimensiones y letras más discretas. */
 @media (min-width: 800px) {
     #jugos .lista-sabores {
-        grid-template-columns: repeat(3, minmax(170px, 1fr)) !important;
-        gap: 18px !important;
-        max-width: 820px !important;
+        grid-template-columns: repeat(3, minmax(150px, 1fr)) !important;
+        gap: 14px !important;
+        max-width: 760px !important;
     }
 
     #jugos .lista-sabores > span,
@@ -12136,20 +12136,20 @@ img,
         justify-content: center !important;
         width: 100% !important;
         min-width: 0 !important;
-        min-height: 78px !important;
-        padding: 18px 16px !important;
+        min-height: 56px !important;
+        padding: 12px 14px !important;
         border: 2px solid #d99a3c !important;
-        border-radius: 15px !important;
+        border-radius: 13px !important;
         background: linear-gradient(160deg, #68431e 0%, #3b260f 48%, #24170c 100%) !important;
         color: #fff4df !important;
         font-family: Arial, Helvetica, sans-serif !important;
-        font-size: 24px !important;
-        font-weight: 900 !important;
-        line-height: 1.15 !important;
-        letter-spacing: .35px !important;
+        font-size: 16px !important;
+        font-weight: 850 !important;
+        line-height: 1.2 !important;
+        letter-spacing: .2px !important;
         text-align: center !important;
-        text-shadow: 0 2px 2px rgba(0,0,0,.7) !important;
-        box-shadow: inset 0 2px 1px rgba(255,235,190,.38), inset 0 -4px 0 rgba(0,0,0,.24), 0 6px 0 #8a531d, 0 10px 17px rgba(0,0,0,.38) !important;
+        text-shadow: 0 1px 1px rgba(0,0,0,.6) !important;
+        box-shadow: inset 0 1px 1px rgba(255,235,190,.3), inset 0 -2px 0 rgba(0,0,0,.2), 0 3px 0 #8a531d, 0 6px 11px rgba(0,0,0,.28) !important;
         transform: translateY(0) !important;
         transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease, filter .16s ease !important;
         cursor: pointer !important;
@@ -12158,15 +12158,15 @@ img,
     #jugos .lista-sabores > span:hover,
     #jugos .lista-sabores > button.boton-sabor-jugo:hover {
         border-color: #ffd17a !important;
-        filter: brightness(1.13) !important;
-        transform: translateY(-3px) !important;
-        box-shadow: inset 0 2px 1px rgba(255,245,215,.48), inset 0 -4px 0 rgba(0,0,0,.2), 0 9px 0 #8a531d, 0 15px 21px rgba(0,0,0,.4) !important;
+        filter: brightness(1.1) !important;
+        transform: translateY(-2px) !important;
+        box-shadow: inset 0 1px 1px rgba(255,245,215,.4), inset 0 -2px 0 rgba(0,0,0,.18), 0 5px 0 #8a531d, 0 9px 13px rgba(0,0,0,.32) !important;
     }
 
     #jugos .lista-sabores > span:active,
     #jugos .lista-sabores > button.boton-sabor-jugo:active {
-        transform: translateY(4px) !important;
-        box-shadow: inset 0 2px 3px rgba(0,0,0,.28), 0 2px 0 #8a531d, 0 4px 8px rgba(0,0,0,.3) !important;
+        transform: translateY(2px) !important;
+        box-shadow: inset 0 1px 2px rgba(0,0,0,.25), 0 1px 0 #8a531d, 0 2px 5px rgba(0,0,0,.25) !important;
     }
 
     #jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
@@ -12174,7 +12174,7 @@ img,
         border-color: #ffe0a0 !important;
         background: linear-gradient(160deg, #ffd77d 0%, #e8a63e 52%, #c66b17 100%) !important;
         color: #241306 !important;
-        text-shadow: 0 1px 0 rgba(255,255,255,.35) !important;
-        box-shadow: inset 0 2px 1px rgba(255,255,255,.55), inset 0 -4px 0 rgba(120,61,8,.2), 0 6px 0 #99500f, 0 11px 18px rgba(0,0,0,.38) !important;
+        text-shadow: 0 1px 0 rgba(255,255,255,.3) !important;
+        box-shadow: inset 0 1px 1px rgba(255,255,255,.45), inset 0 -2px 0 rgba(120,61,8,.18), 0 3px 0 #99500f, 0 6px 11px rgba(0,0,0,.3) !important;
     }
 }
