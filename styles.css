@@ -12847,3 +12847,32 @@ img,
         transition: none !important;
     }
 }
+
+/* JUGOS NATURALES — mismo estado seleccionado naranja dorado de los almuerzos.
+   Conserva tamaño, distribución y estilo oscuro cuando no están seleccionados. */
+#jugos .lista-sabores > button.boton-sabor-jugo {
+    transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    background: linear-gradient(135deg, #ffd27a 0%, #f5a638 52%, #e77a1d 100%) !important;
+    border-color: #ffca69 !important;
+    border-left-color: #c85a0b !important;
+    color: #2b1808 !important;
+    text-shadow: 0 1px 0 rgba(255,255,255,.28) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.58),
+        inset 0 -2px 0 rgba(137,65,9,.18),
+        0 3px 0 #a94b10,
+        0 7px 16px rgba(0,0,0,.32),
+        0 0 0 2px rgba(255,183,75,.2) !important;
+    transform: scale(1.025) !important;
+    transform-origin: center center !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    #jugos .lista-sabores > button.boton-sabor-jugo {
+        transition: none !important;
+    }
+}
