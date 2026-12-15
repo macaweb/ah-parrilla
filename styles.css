@@ -12649,3 +12649,25 @@ img,
     content: none !important;
     display: none !important;
 }
+
+
+/* Corrección definitiva: sin rayas ni brillos horizontales sobre el texto. */
+.menu > nav.categorias > a::before,
+.menu > nav.categorias > a::after,
+.menu > nav.categorias > a.seleccionada::before,
+.menu > nav.categorias > a.seleccionada::after,
+.menu > nav.categorias > a[aria-current="location"]::before,
+.menu > nav.categorias > a[aria-current="location"]::after {
+    content: none !important;
+    display: none !important;
+    background: none !important;
+}
+.menu > nav.categorias > a,
+.menu > nav.categorias > a:hover,
+.menu > nav.categorias > a:active,
+.menu > nav.categorias > a:focus,
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    text-decoration: none !important;
+    box-shadow: 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.38) !important;
+}
