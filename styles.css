@@ -13071,3 +13071,18 @@ img,
         font-size: 11px !important;
     }
 }
+
+/* JUGOS NATURALES — igualar el tamaño de letra de los sabores
+   Mango, Lulo, Guanábana, Borojó, Maracuyá y Mora al de los nombres
+   de platos de Platos fuertes (.plato-listado h3).
+   Móvil: 15px. Escritorio: 18px. No cambia dimensiones ni distribución. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+}
+@media (min-width: 800px) {
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
+        font-size: 18px !important;
+        line-height: 1.35 !important;
+    }
+}
