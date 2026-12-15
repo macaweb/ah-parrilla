@@ -12995,11 +12995,16 @@ img,
 }
 
 
-/* JUGOS NATURALES — igualar el ancho de los botones al de Sopa o crema / Jugo o bebida.
-   Los tres controles quedan centrados y limitados al mismo ancho útil (440px), no a toda la página. */
+/* JUGOS NATURALES — copiar la distribución real de los selectores de Almuerzos.
+   En agua / En leche: mismo ancho máximo y grosor que las opciones de sopa y bebida.
+   Agregar +: mismo ancho y alto que el botón Agregar de Almuerzos.
+   Solo afecta estos tres controles; no modifica ningún otro selector. */
 #jugos .selector-preparacion-jugo {
-    width: 100% !important;
-    max-width: 440px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: min(100%, 620px) !important;
+    max-width: 620px !important;
     margin: 17px auto 0 !important;
     box-sizing: border-box !important;
 }
@@ -13007,24 +13012,25 @@ img,
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) !important;
     width: 100% !important;
-    max-width: 100% !important;
+    max-width: 440px !important;
     margin: 0 auto !important;
-    gap: 9px !important;
+    gap: 6px !important;
     box-sizing: border-box !important;
 }
 #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
     display: flex !important;
     align-items: center !important;
-    justify-content: center !important;
+    justify-content: flex-start !important;
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
-    min-height: 43px !important;
+    min-height: 42px !important;
     height: auto !important;
-    padding: 10px 12px !important;
+    padding: 9px 42px 9px 13px !important;
     font-size: 13px !important;
-    font-weight: 650 !important;
-    line-height: 1.25 !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
     box-sizing: border-box !important;
 }
 #jugos .selector-preparacion-jugo > button.boton-agregar-jugo {
@@ -13037,6 +13043,7 @@ img,
     min-height: 58px !important;
     height: 58px !important;
     padding: 14px 18px !important;
+    margin-top: 5px !important;
     border-width: 2px !important;
     font-size: 16px !important;
     font-weight: 900 !important;
@@ -13044,8 +13051,10 @@ img,
     line-height: 1 !important;
     box-sizing: border-box !important;
 }
-@media (min-width: 800px) {
+@media (max-width: 380px) {
     #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
-        font-size: 16px !important;
+        min-height: 54px !important;
+        padding: 10px 28px 10px 9px !important;
+        font-size: 11px !important;
     }
 }
