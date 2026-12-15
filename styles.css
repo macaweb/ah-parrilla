@@ -12475,3 +12475,100 @@ img,
         font-size: 12px !important;
     }
 }
+
+
+/* REDISENO VISIBLE — seis accesos en tarjetas 3D estaticas.
+   Alcance exclusivo: navegacion principal .menu > nav.categorias. */
+.menu > nav.categorias {
+    position: relative !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+    width: auto !important;
+    margin: 20px 0 32px !important;
+    padding: 18px !important;
+    overflow: visible !important;
+    border: 2px solid #c99a50 !important;
+    border-radius: 20px !important;
+    background: linear-gradient(145deg, #2a190d 0%, #120b07 100%) !important;
+    box-shadow: 0 9px 0 #080503, 0 14px 24px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,226,174,.18) !important;
+}
+.menu > nav.categorias > a,
+.menu > nav.categorias > a:hover,
+.menu > nav.categorias > a:active,
+.menu > nav.categorias > a:focus {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 76px !important;
+    box-sizing: border-box !important;
+    padding: 15px 12px !important;
+    border: 2px solid #f0d49b !important;
+    border-bottom: 7px solid #a66b25 !important;
+    border-radius: 15px !important;
+    background: linear-gradient(180deg, #fff0cf 0%, #e9c98d 100%) !important;
+    color: #321b0b !important;
+    font-size: 16px !important;
+    font-weight: 950 !important;
+    letter-spacing: .2px !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    text-shadow: 0 1px 0 rgba(255,255,255,.65) !important;
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.85), inset 0 -2px 0 rgba(116,69,19,.12), 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.38) !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+.menu > nav.categorias > a::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 7px !important;
+    left: 22% !important;
+    width: 56% !important;
+    height: 3px !important;
+    border-radius: 8px !important;
+    background: #b77b2e !important;
+    opacity: .9 !important;
+    display: block !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+.menu > nav.categorias > a::after { content: none !important; display: none !important; }
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    border-color: #ffe5a9 !important;
+    border-bottom-color: #6f3a10 !important;
+    background: linear-gradient(180deg, #d88b2c 0%, #a94d12 100%) !important;
+    color: #fff8e9 !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.55) !important;
+    box-shadow: inset 0 2px 0 rgba(255,238,197,.45), 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.4) !important;
+}
+.menu > nav.categorias > a.seleccionada::before,
+.menu > nav.categorias > a[aria-current="location"]::before {
+    background: #ffe4a8 !important;
+}
+@media (max-width: 799px) {
+    .menu > nav.categorias {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 11px !important;
+        margin: 16px 0 26px !important;
+        padding: 13px !important;
+        border-radius: 17px !important;
+    }
+    .menu > nav.categorias > a,
+    .menu > nav.categorias > a:hover,
+    .menu > nav.categorias > a:active,
+    .menu > nav.categorias > a:focus {
+        min-height: 64px !important;
+        padding: 13px 8px !important;
+        font-size: 14px !important;
+        border-radius: 13px !important;
+        border-bottom-width: 6px !important;
+    }
+}
