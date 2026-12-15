@@ -12796,3 +12796,10 @@ img,
     letter-spacing: .3px !important;
     box-sizing: border-box !important;
 }
+
+
+/* ALMUERZOS — igualar a 16 px el título y la indicación del selector. */
+#almuerzos .selector-almuerzos > h3,
+#almuerzos .selector-almuerzos > p {
+    font-size: 16px !important;
+}
