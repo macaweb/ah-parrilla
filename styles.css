@@ -12572,3 +12572,71 @@ img,
         border-bottom-width: 6px !important;
     }
 }
+
+
+/* AJUSTE DE UNIFORMIDAD: mismos efectos en PC y móvil.
+   PC: seis botones reparten el ancho disponible.
+   Móvil: conserva exactamente el tamaño y desplazamiento horizontal previos. */
+.menu > nav.categorias {
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    gap: 12px !important;
+    margin: 20px 0 32px !important;
+    padding: 14px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+}
+.menu > nav.categorias > a,
+.menu > nav.categorias > a:hover,
+.menu > nav.categorias > a:active,
+.menu > nav.categorias > a:focus {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 56px !important;
+    padding: 10px 8px !important;
+    font-size: 14px !important;
+    border-radius: 13px !important;
+    border: 2px solid #f0d49b !important;
+    border-bottom: 6px solid #a66b25 !important;
+    background: linear-gradient(180deg, #fff0cf 0%, #e9c98d 100%) !important;
+    color: #321b0b !important;
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.85), inset 0 -2px 0 rgba(116,69,19,.12), 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.38) !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    border-color: #ffe5a9 !important;
+    border-bottom-color: #6f3a10 !important;
+    background: linear-gradient(180deg, #d88b2c 0%, #a94d12 100%) !important;
+    color: #fff8e9 !important;
+    box-shadow: inset 0 2px 0 rgba(255,238,197,.45), 0 4px 0 #080503, 0 7px 12px rgba(0,0,0,.4) !important;
+}
+@media (max-width: 799px) {
+    .menu > nav.categorias {
+        justify-content: flex-start !important;
+        gap: 7px !important;
+        margin: 16px -14px 24px !important;
+        padding: 10px 14px !important;
+        overflow-x: auto !important;
+        border-radius: 0 !important;
+    }
+    .menu > nav.categorias > a,
+    .menu > nav.categorias > a:hover,
+    .menu > nav.categorias > a:active,
+    .menu > nav.categorias > a:focus {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        min-height: 42px !important;
+        padding: 9px 14px !important;
+        font-size: 12px !important;
+        border-radius: 12px !important;
+        border-bottom-width: 6px !important;
+    }
+}
