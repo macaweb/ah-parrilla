@@ -411,7 +411,7 @@ document.addEventListener('DOMContentLoaded', () => {
         : ['Fríjoles', 'Caldo de pescado', 'Crema de zanahoria'];
     // Claro y Guarapo son permanentes; se agregan los dos jugos variables del día.
     const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de tomate de árbol', 'Jugo de mora'];
-    const opcionesBebidasCompartidas = ['Claro', 'Guarapo', 'Jugo de tomate de árbol', 'Jugo de mora'];
+    const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de tomate de árbol', 'Jugo de mora'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
     const seccionAlmuerzos = document.getElementById('almuerzos');
