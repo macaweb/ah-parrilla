@@ -13058,3 +13058,16 @@ img,
         font-size: 11px !important;
     }
 }
+
+/* JUGOS NATURALES — igualar la tipografía de En agua / En leche
+   a los botones de opciones del selector del Especial del día (16px).
+   En pantallas muy estrechas se conserva el ajuste responsive de 11px,
+   igual que en el Especial. Agregar + ya utiliza 16px. */
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    font-size: 16px !important;
+}
+@media (max-width: 380px) {
+    #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        font-size: 11px !important;
+    }
+}
