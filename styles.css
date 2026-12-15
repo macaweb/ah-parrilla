@@ -13192,3 +13192,23 @@ img,
         line-height: 1.35 !important;
     }
 }
+
+
+/* JUGOS NATURALES — copiar colores y forma de las tarjetas de platos
+   Bondiola, Carne sudada y Pernil campesino sudado.
+   Se conservan intactos tamaño, tipografía, separación y distribución. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]) {
+    border: 1px solid #49301F !important;
+    border-left: 3px solid var(--naranja) !important;
+    border-radius: 8px !important;
+    background: linear-gradient(135deg, #1B120C, #100C09) !important;
+    color: var(--blanco) !important;
+    -webkit-text-fill-color: var(--blanco) !important;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, .2) !important;
+    text-shadow: none !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    border-radius: 8px !important;
+}
