@@ -13176,3 +13176,32 @@ img,
         transition: none !important;
     }
 }
+
+
+/* ELIMINAR DEFINITIVAMENTE ICONOS DECORATIVOS DE ACOMPAÑAMIENTOS.
+   Sin fuego, puntos, círculos ni marcas al seleccionar. Se mantienen las dimensiones.
+   El estado seleccionado solo aplica zoom suave. */
+.selector-almuerzos .opcion-pedido-boton::before,
+.selector-almuerzos .opcion-pedido-boton::after,
+.selector-especial .opcion-pedido-boton::before,
+.selector-especial .opcion-pedido-boton::after {
+    content: none !important;
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+}
+.selector-almuerzos .opcion-pedido-boton,
+.selector-especial .opcion-pedido-boton {
+    gap: 0 !important;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada,
+.selector-almuerzos .opcion-pedido-boton[aria-pressed="true"],
+.selector-especial .opcion-pedido-boton.seleccionada,
+.selector-especial .opcion-pedido-boton[aria-pressed="true"] {
+    transform: scale(1.035) !important;
+}
