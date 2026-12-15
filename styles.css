@@ -12411,3 +12411,67 @@ img,
     }
 }
 
+
+
+/* CORRECCION DEFINITIVA — navegación principal 3D estática.
+   !important neutraliza reglas anteriores de botones y estados hover/active.
+   Solo afecta los seis enlaces dentro de .categorias. */
+.menu > nav.categorias {
+    background: linear-gradient(180deg, #21140d 0%, #100b08 100%) !important;
+    border-top: 1px solid #80501f !important;
+    border-bottom: 2px solid #9a5b20 !important;
+    box-shadow: 0 5px 12px rgba(0,0,0,.55), inset 0 1px rgba(255,221,155,.10) !important;
+}
+.menu > nav.categorias > a,
+.menu > nav.categorias > a:hover,
+.menu > nav.categorias > a:active,
+.menu > nav.categorias > a:focus {
+    min-height: 48px !important;
+    padding: 10px 17px !important;
+    border: 2px solid #b8792d !important;
+    border-top-color: #f0c36b !important;
+    border-left-color: #d99a42 !important;
+    border-radius: 13px !important;
+    background: linear-gradient(180deg, #754019 0%, #4a260f 48%, #2b160b 100%) !important;
+    color: #fff4df !important;
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    letter-spacing: .25px !important;
+    line-height: 1.2 !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.85) !important;
+    box-shadow: inset 0 2px 0 rgba(255,231,177,.30),
+                inset 0 -3px 0 rgba(0,0,0,.38),
+                0 4px 0 #1b0e07,
+                0 6px 9px rgba(0,0,0,.42) !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+.menu > nav.categorias > a::before,
+.menu > nav.categorias > a::after {
+    content: none !important;
+    display: none !important;
+    animation: none !important;
+    transition: none !important;
+}
+.menu > nav.categorias > a.seleccionada,
+.menu > nav.categorias > a[aria-current="location"] {
+    border-color: #ffe09a !important;
+    background: linear-gradient(180deg, #ffd77e 0%, #d98a28 52%, #a94b0b 100%) !important;
+    color: #2a1608 !important;
+    text-shadow: 0 1px rgba(255,255,255,.35) !important;
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.48),
+                inset 0 -3px 0 rgba(105,45,5,.30),
+                0 4px 0 #5a2b0b,
+                0 6px 9px rgba(0,0,0,.42) !important;
+}
+@media (max-width: 600px) {
+    .menu > nav.categorias > a,
+    .menu > nav.categorias > a:hover,
+    .menu > nav.categorias > a:active {
+        min-height: 42px !important;
+        padding: 9px 14px !important;
+        font-size: 12px !important;
+    }
+}
