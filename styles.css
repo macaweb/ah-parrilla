@@ -12243,3 +12243,93 @@ img,
     box-shadow: 0 5px 16px rgba(0,0,0,.2),
                 inset 0 1px 0 rgba(255,255,255,.55) !important;
 }
+
+
+/* Navegacion AH Parrilla: botones con energia de fuego */
+.categorias {
+    position: sticky;
+    isolation: isolate;
+    background: linear-gradient(180deg, rgba(16, 10, 6, .98), rgba(8, 6, 5, .97));
+    box-shadow: 0 8px 24px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,190,92,.12);
+}
+.categorias a {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 44px;
+    padding: 9px 17px;
+    border: 1px solid rgba(255,164,65,.58);
+    border-radius: 12px;
+    background: linear-gradient(155deg, #543018 0%, #321b0e 48%, #1b100a 100%);
+    color: #fff0d8;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: .25px;
+    text-shadow: 0 1px 2px rgba(0,0,0,.75);
+    box-shadow: inset 0 1px 0 rgba(255,231,184,.22), inset 0 -3px 0 rgba(0,0,0,.3), 0 4px 0 #1a0d07, 0 6px 13px rgba(0,0,0,.35), 0 0 12px rgba(226,91,14,.13);
+    transition: transform .22s ease, border-color .22s ease, background .22s ease, box-shadow .22s ease, color .22s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.categorias a::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: auto 8% -13px;
+    height: 19px;
+    border-radius: 50%;
+    background: #ff6a12;
+    filter: blur(11px);
+    opacity: .28;
+    transition: opacity .22s ease, transform .22s ease;
+}
+.categorias a::after {
+    content: "";
+    position: absolute;
+    top: -65%;
+    left: -45%;
+    width: 38%;
+    height: 230%;
+    transform: rotate(24deg);
+    background: linear-gradient(90deg, transparent, rgba(255,236,195,.2), transparent);
+    transition: left .55s ease;
+    pointer-events: none;
+}
+@media (hover: hover) {
+    .categorias a:hover {
+        transform: translateY(-3px) scale(1.035);
+        border-color: #ffd078;
+        background: linear-gradient(145deg, #ffb13f 0%, #ed741b 48%, #a83d0d 100%);
+        color: #211006;
+        text-shadow: 0 1px rgba(255,255,255,.22);
+        box-shadow: inset 0 1px 0 rgba(255,244,211,.55), inset 0 -3px 0 rgba(111,39,5,.28), 0 5px 0 #6e2a0a, 0 9px 19px rgba(230,91,13,.32), 0 0 22px rgba(255,123,24,.35);
+    }
+    .categorias a:hover::before { opacity: .85; transform: scale(1.2); }
+    .categorias a:hover::after { left: 125%; }
+}
+.categorias a:active {
+    transform: translateY(2px) scale(.97);
+    border-color: #ffd078;
+    background: linear-gradient(145deg, #ffb13f, #d95b12 65%, #8e3109);
+    color: #1c0d04;
+    box-shadow: inset 0 2px 5px rgba(73,24,0,.35), 0 1px 0 #6e2a0a, 0 0 17px rgba(255,112,20,.4);
+}
+.categorias a[aria-current="location"],
+.categorias a.seleccionada {
+    border-color: #ffd17b;
+    background: linear-gradient(145deg, #ffc45b 0%, #ed7a20 52%, #a9430e 100%);
+    color: #211006;
+    text-shadow: 0 1px rgba(255,255,255,.22);
+    box-shadow: inset 0 1px 0 rgba(255,246,216,.55), inset 0 -3px 0 rgba(105,37,4,.25), 0 4px 0 #6e2a0a, 0 0 18px rgba(255,123,24,.28);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .categorias a[aria-current="location"], .categorias a.seleccionada {
+        animation: pulso-fuego-ah 2.8s ease-in-out infinite;
+    }
+    @keyframes pulso-fuego-ah {
+        0%, 100% { filter: brightness(1); }
+        50% { filter: brightness(1.12); }
+    }
+}
+@media (max-width: 380px) {
+    .categorias a { padding-left: 14px; padding-right: 14px; font-size: 12px; }
+}
