@@ -13124,6 +13124,11 @@ img,
 
 
 /* INDICADOR DE SELECCIÓN — fuego animado para Almuerzos y Especial del día */
+.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
+.selector-especial .opcion-pedido-boton.seleccionada::before {
+    display: none !important;
+    content: none !important;
+}
 .selector-almuerzos .opcion-pedido-boton.seleccionada::after,
 .selector-especial .opcion-pedido-boton.seleccionada::after {
     content: "🔥" !important;
@@ -13132,9 +13137,9 @@ img,
     justify-content: center !important;
     position: absolute !important;
     top: 50% !important;
-    right: 10px !important;
-    width: 22px !important;
-    height: 22px !important;
+    right: 12px !important;
+    width: 27px !important;
+    height: 27px !important;
     border: 0 !important;
     border-radius: 0 !important;
     background: transparent !important;
