@@ -13121,3 +13121,46 @@ img,
     background: #2A190D !important;
     color: #FFF8ED !important;
 }
+
+
+/* INDICADOR DE SELECCIÓN — fuego animado para Almuerzos y Especial del día */
+.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
+.selector-especial .opcion-pedido-boton.seleccionada::after {
+    content: "🔥" !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: absolute !important;
+    top: 50% !important;
+    right: 10px !important;
+    width: 22px !important;
+    height: 22px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: initial !important;
+    font-size: 18px !important;
+    line-height: 1 !important;
+    transform: translateY(-50%);
+    transform-origin: center;
+    animation: fuegoSeleccionado .72s cubic-bezier(.2,.85,.3,1.25) both,
+               brilloFuego 1.8s ease-in-out .72s 2;
+    filter: drop-shadow(0 0 3px rgba(255,119,25,.35));
+    pointer-events: none;
+}
+@keyframes fuegoSeleccionado {
+    0% { opacity: 0; transform: translateY(-50%) scale(.2) rotate(-25deg); filter: blur(2px); }
+    55% { opacity: 1; transform: translateY(-58%) scale(1.35) rotate(10deg); filter: drop-shadow(0 0 7px rgba(255,125,25,.85)); }
+    78% { transform: translateY(-47%) scale(.92) rotate(-5deg); }
+    100% { opacity: 1; transform: translateY(-50%) scale(1) rotate(0); filter: drop-shadow(0 0 3px rgba(255,119,25,.4)); }
+}
+@keyframes brilloFuego {
+    0%, 100% { filter: drop-shadow(0 0 2px rgba(255,119,25,.25)); }
+    50% { filter: drop-shadow(0 0 6px rgba(255,119,25,.7)); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .selector-almuerzos .opcion-pedido-boton.seleccionada::after,
+    .selector-especial .opcion-pedido-boton.seleccionada::after {
+        animation: none !important;
+    }
+}
