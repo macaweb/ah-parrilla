@@ -12640,3 +12640,12 @@ img,
         border-bottom-width: 6px !important;
     }
 }
+
+
+/* Quitar la línea decorativa superior de los botones de categorías. */
+.menu > nav.categorias > a::before,
+.menu > nav.categorias > a.seleccionada::before,
+.menu > nav.categorias > a[aria-current="location"]::before {
+    content: none !important;
+    display: none !important;
+}
