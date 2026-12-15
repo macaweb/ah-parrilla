@@ -12995,8 +12995,9 @@ img,
 }
 
 
-/* AJUSTE DE ANCHO — selectores de Jugos naturales y Almuerzos.
-   Las opciones ocupan todo el ancho disponible, sin límites estrechos. */
+/* AJUSTE EXACTO — Jugos naturales: copiar medidas del selector del Especial del día.
+   Mismo alto, tipografía y peso en las opciones; Agregar + replica el botón del Especial.
+   Solo afecta En agua, En leche y Agregar + de Jugos naturales. */
 #jugos .selector-preparacion-jugo,
 #jugos .selector-preparacion-jugo .opciones-preparacion-jugo {
     width: 100% !important;
@@ -13005,43 +13006,39 @@ img,
     box-sizing: border-box !important;
 }
 #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     width: 100% !important;
     max-width: none !important;
     min-width: 0 !important;
+    min-height: 43px !important;
+    height: auto !important;
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+    font-weight: 650 !important;
+    line-height: 1.25 !important;
     box-sizing: border-box !important;
 }
 #jugos .selector-preparacion-jugo > button.boton-agregar-jugo {
     display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     width: 100% !important;
     max-width: none !important;
     min-width: 0 !important;
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 14px 18px !important;
+    border-width: 2px !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    letter-spacing: .3px !important;
+    line-height: 1 !important;
     box-sizing: border-box !important;
 }
-
-/* En Almuerzos, cada alternativa de sopa/bebida ocupa una fila completa.
-   El botón Agregar conserva el mismo ancho del bloque de selección. */
-#almuerzos .grupo-opciones-pedido,
-#almuerzos .grupo-opciones-pedido .opciones-botones-pedido {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
-    box-sizing: border-box !important;
-}
-#almuerzos .grupo-opciones-pedido .opciones-botones-pedido > button.opcion-pedido-boton,
-#almuerzos .grupo-opciones-pedido .opciones-botones-pedido > button.opcion-frijoles {
-    grid-column: 1 / -1 !important;
-    justify-self: stretch !important;
-    width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
-    box-sizing: border-box !important;
-}
-#almuerzos .selector-almuerzos > button.boton-agregar-almuerzo {
-    display: flex !important;
-    width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
-    box-sizing: border-box !important;
+@media (min-width: 800px) {
+    #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        font-size: 16px !important;
+    }
 }
