@@ -12876,3 +12876,21 @@ img,
         transition: none !important;
     }
 }
+
+/* JUGOS NATURALES — acabado normal idéntico a los botones de Almuerzos.
+   Aplica solo cuando el sabor no está seleccionado; conserva el degradado naranja dorado al elegir. */
+#jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]) {
+    border: 1px solid #49301F !important;
+    border-left: 3px solid var(--naranja) !important;
+    border-radius: 8px !important;
+    background: linear-gradient(135deg, #1B120C, #100C09) !important;
+    color: var(--blanco) !important;
+    text-shadow: none !important;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, .2) !important;
+}
+#jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]):hover {
+    background: linear-gradient(135deg, #1B120C, #100C09) !important;
+    filter: brightness(1.12) !important;
+    border-color: #49301F !important;
+    border-left-color: var(--naranja) !important;
+}
