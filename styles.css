@@ -12944,3 +12944,24 @@ img,
     line-height: 1 !important;
     box-sizing: border-box !important;
 }
+
+
+/* AJUSTE DEFINITIVO — degradado visible en los seis sabores de Jugos naturales.
+   Reproduce el acabado café de las tarjetas de Almuerzos, con más profundidad 3D.
+   Solo afecta Mango, Lulo, Guanábana, Borojó, Maracuyá y Mora cuando están sin seleccionar. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]) {
+    background: linear-gradient(145deg, #382316 0%, #24170f 48%, #100b08 100%) !important;
+    background-image: linear-gradient(145deg, #382316 0%, #24170f 48%, #100b08 100%) !important;
+    border: 1px solid #725033 !important;
+    border-left: 3px solid #d9822b !important;
+    border-bottom: 3px solid #080503 !important;
+    border-radius: 8px !important;
+    color: #fff0d2 !important;
+    box-shadow: inset 0 1px 0 rgba(255,220,170,.13), 0 3px 0 #080503, 0 5px 9px rgba(0,0,0,.38) !important;
+    text-shadow: 0 1px 1px rgba(0,0,0,.65) !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]):hover {
+    background: linear-gradient(145deg, #46301f 0%, #2b1b10 48%, #130d09 100%) !important;
+    background-image: linear-gradient(145deg, #46301f 0%, #2b1b10 48%, #130d09 100%) !important;
+    filter: none !important;
+}
