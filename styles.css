@@ -8667,29 +8667,6 @@ a:focus-visible {
     margin: 0 !important;
     text-align: left !important;
 }
-.selector-especial .opcion-pedido-boton::before,
-.selector-almuerzos .opcion-pedido-boton::before {
-    content: "";
-    flex: 0 0 6px;
-    width: 6px;
-    height: 6px;
-    margin-right: 10px;
-    border-radius: 50%;
-    background: #b98c4d;
-    box-shadow: 0 0 0 3px rgba(185, 140, 77, .10);
-}
-.selector-especial .opcion-pedido-boton::after,
-.selector-almuerzos .opcion-pedido-boton::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    right: 13px;
-    width: 15px;
-    height: 15px;
-    border: 1px solid rgba(231, 211, 177, .42);
-    border-radius: 50%;
-    transform: translateY(-50%);
-}
 .selector-especial .opcion-pedido-boton.seleccionada,
 .selector-almuerzos .opcion-pedido-boton.seleccionada {
     border-color: #dfc18d !important;
@@ -8697,28 +8674,6 @@ a:focus-visible {
     color: #332719 !important;
     box-shadow: 0 0 0 2px rgba(223, 193, 141, .12), 0 3px 9px rgba(0,0,0,.14) !important;
     font-weight: 800 !important;
-}
-.selector-especial .opcion-pedido-boton.seleccionada::before,
-.selector-almuerzos .opcion-pedido-boton.seleccionada::before {
-    background: #49341d;
-    box-shadow: 0 0 0 3px rgba(73, 52, 29, .10);
-}
-.selector-especial .opcion-pedido-boton.seleccionada::after,
-.selector-almuerzos .opcion-pedido-boton.seleccionada::after {
-    content: "✓";
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 17px;
-    height: 17px;
-    border: 0;
-    border-radius: 50%;
-    background: #49341d;
-    color: #fff7e9;
-    font-size: 11px;
-    font-weight: 900;
-    line-height: 1;
-    transform: translateY(-50%);
 }
 @media (max-width: 380px) {
     .selector-especial .opcion-pedido-boton,
