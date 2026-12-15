@@ -13123,144 +13123,56 @@ img,
 }
 
 
-/* INDICADOR DE SELECCIÓN — fuego animado para Almuerzos y Especial del día */
-.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
-.selector-especial .opcion-pedido-boton.seleccionada::before {
-    display: none !important;
-    content: none !important;
-}
-.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
-.selector-especial .opcion-pedido-boton.seleccionada::after {
-    content: "🔥" !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    position: absolute !important;
-    top: 50% !important;
-    right: 12px !important;
-    width: 27px !important;
-    height: 27px !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    background: transparent !important;
-    color: initial !important;
-    font-size: 18px !important;
-    line-height: 1 !important;
-    transform: translateY(-50%);
-    transform-origin: center;
-    animation: fuegoSeleccionado .72s cubic-bezier(.2,.85,.3,1.25) both,
-               brilloFuego 1.8s ease-in-out .72s 2;
-    filter: drop-shadow(0 0 3px rgba(255,119,25,.35));
-    pointer-events: none;
-}
-@keyframes fuegoSeleccionado {
-    0% { opacity: 0; transform: translateY(-50%) scale(.2) rotate(-25deg); filter: blur(2px); }
-    55% { opacity: 1; transform: translateY(-58%) scale(1.35) rotate(10deg); filter: drop-shadow(0 0 7px rgba(255,125,25,.85)); }
-    78% { transform: translateY(-47%) scale(.92) rotate(-5deg); }
-    100% { opacity: 1; transform: translateY(-50%) scale(1) rotate(0); filter: drop-shadow(0 0 3px rgba(255,119,25,.4)); }
-}
-@keyframes brilloFuego {
-    0%, 100% { filter: drop-shadow(0 0 2px rgba(255,119,25,.25)); }
-    50% { filter: drop-shadow(0 0 6px rgba(255,119,25,.7)); }
-}
-@media (prefers-reduced-motion: reduce) {
-    .selector-almuerzos .opcion-pedido-boton.seleccionada::after,
-    .selector-especial .opcion-pedido-boton.seleccionada::after {
-        animation: none !important;
-    }
-}
-
-
-/* ESTILO UNIFICADO DE SELECTORES — Almuerzos, Especial del día y Jugos naturales.
-   Botones limpios: sin punto inicial, sin círculo ni icono final.
-   Mismo color, tipografía, altura y respuesta de selección en todas las secciones. */
+/* SELECTORES UNIFICADOS — Almuerzos, Especial del día y Jugos naturales.
+   Se conservan las dimensiones originales de cada botón: solo cambia el estilo visual.
+   Sin punto inicial, círculo final ni emoji. Al seleccionar, solo hace un zoom suave. */
 .selector-almuerzos .opcion-pedido-boton,
 .selector-especial .opcion-pedido-boton,
-#jugos .opcion-pedido-boton {
-    position: relative !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-sizing: border-box !important;
-    min-height: 52px !important;
-    height: auto !important;
-    padding: 12px 14px !important;
+#jugos .sabores-jugos .boton-sabor-jugo,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo {
     border: 1px solid #725033 !important;
     border-radius: 10px !important;
     background: linear-gradient(145deg, #382316 0%, #24170f 52%, #100b08 100%) !important;
     color: #fff0d2 !important;
     -webkit-text-fill-color: #fff0d2 !important;
-    font-size: 16px !important;
-    font-weight: 700 !important;
-    line-height: 1.3 !important;
-    text-align: center !important;
     text-shadow: none !important;
     box-shadow: inset 0 1px 0 rgba(255,220,170,.12), 0 3px 7px rgba(0,0,0,.28) !important;
-    transform: none !important;
     transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease !important;
 }
 .selector-almuerzos .opcion-pedido-boton::before,
 .selector-almuerzos .opcion-pedido-boton::after,
 .selector-especial .opcion-pedido-boton::before,
 .selector-especial .opcion-pedido-boton::after,
-#jugos .opcion-pedido-boton::before,
-#jugos .opcion-pedido-boton::after {
+#jugos .sabores-jugos .boton-sabor-jugo::before,
+#jugos .sabores-jugos .boton-sabor-jugo::after,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo::before,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo::after {
     content: none !important;
     display: none !important;
 }
 .selector-almuerzos .opcion-pedido-boton.seleccionada,
 .selector-especial .opcion-pedido-boton.seleccionada,
-#jugos .opcion-pedido-boton.seleccionada,
-#jugos .opcion-pedido-boton.seleccionado,
 .selector-almuerzos .opcion-pedido-boton[aria-pressed="true"],
 .selector-especial .opcion-pedido-boton[aria-pressed="true"],
-#jugos .opcion-pedido-boton[aria-pressed="true"] {
-    border: 1px solid #D8A65F !important;
+#jugos .sabores-jugos .boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .boton-sabor-jugo[aria-pressed="true"],
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionado,
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo[aria-pressed="true"] {
+    border-color: #D8A65F !important;
     background: linear-gradient(110deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
     color: #2A190D !important;
     -webkit-text-fill-color: #2A190D !important;
-    font-weight: 850 !important;
     box-shadow: inset 0 2px 0 rgba(255,248,225,.55), inset 0 -3px 0 rgba(112,68,28,.2), 0 5px 13px rgba(0,0,0,.25) !important;
-    transform: scale(1.045) !important;
+    transform: scale(1.035) !important;
     z-index: 2 !important;
-}
-.selector-almuerzos .opcion-pedido-boton:hover,
-.selector-especial .opcion-pedido-boton:hover,
-#jugos .opcion-pedido-boton:hover {
-    filter: brightness(1.08) !important;
-}
-.selector-almuerzos .opcion-pedido-boton:active,
-.selector-especial .opcion-pedido-boton:active,
-#jugos .opcion-pedido-boton:active {
-    transform: scale(1.025) !important;
-}
-@media (max-width: 380px) {
-    .selector-almuerzos .opcion-pedido-boton,
-    .selector-especial .opcion-pedido-boton,
-    #jugos .opcion-pedido-boton {
-        min-height: 48px !important;
-        font-size: 15px !important;
-    }
 }
 @media (prefers-reduced-motion: reduce) {
     .selector-almuerzos .opcion-pedido-boton,
     .selector-especial .opcion-pedido-boton,
-    #jugos .opcion-pedido-boton {
+    #jugos .sabores-jugos .boton-sabor-jugo,
+    #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo {
         transition: none !important;
-    }
-}
-
-
-/* JUGOS NATURALES — misma tipografía exacta que los botones de Almuerzos
-   y Especial del día: 16px en móvil y escritorio; 15px solo en móviles
-   muy estrechos (hasta 380px), igual que el resto de selectores. */
-#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
-    font-size: 16px !important;
-    line-height: 1.3 !important;
-    font-weight: 700 !important;
-}
-@media (max-width: 380px) {
-    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
-        font-size: 15px !important;
     }
 }
