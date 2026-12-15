@@ -12783,3 +12783,16 @@ img,
         transition: none !important;
     }
 }
+
+
+/* ALMUERZOS — el botón Agregar debe tener exactamente el mismo tamaño que el del Especial. */
+#almuerzos .selector-almuerzos .boton-agregar-almuerzo {
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 14px 18px !important;
+    border-width: 2px !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    letter-spacing: .3px !important;
+    box-sizing: border-box !important;
+}
