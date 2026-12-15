@@ -12216,3 +12216,30 @@ img,
                 inset 0 1px 0 rgba(255,255,255,.55) !important;
     transform: translateY(-1px) !important;
 }
+
+
+/* Sabores de jugos: aspecto neutro sin seleccionar; beige únicamente al elegir. */
+#jugos .lista-sabores > button.boton-sabor-jugo {
+    background: linear-gradient(160deg, #68431e 0%, #3b260f 48%, #24170c 100%) !important;
+    color: #fff4df !important;
+    border-color: #b99a68 !important;
+    text-shadow: 0 1px 1px rgba(0,0,0,.6) !important;
+    box-shadow: inset 0 1px 1px rgba(255,235,190,.3),
+                inset 0 -2px 0 rgba(0,0,0,.2),
+                0 3px 0 #8a531d,
+                0 6px 11px rgba(0,0,0,.28) !important;
+}
+#jugos .lista-sabores > button.boton-sabor-jugo:hover {
+    background: linear-gradient(160deg, #68431e 0%, #3b260f 48%, #24170c 100%) !important;
+    filter: brightness(1.1) !important;
+    border-color: #d99a3c !important;
+}
+#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    border-color: #e8b94f !important;
+    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
+    color: #2b2013 !important;
+    text-shadow: none !important;
+    box-shadow: 0 5px 16px rgba(0,0,0,.2),
+                inset 0 1px 0 rgba(255,255,255,.55) !important;
+}
