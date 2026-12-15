@@ -12965,3 +12965,31 @@ img,
     background-image: linear-gradient(145deg, #46301f 0%, #2b1b10 48%, #130d09 100%) !important;
     filter: none !important;
 }
+
+
+/* CORRECCIÓN FINAL — En agua / En leche: tamaño real uniforme en móvil y PC.
+   Este bloque va al final para neutralizar reglas anteriores que reducían la letra en móviles. */
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    gap: 9px !important;
+}
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 12px 14px !important;
+    font-size: 16px !important;
+    line-height: 1.25 !important;
+    font-weight: 850 !important;
+    white-space: normal !important;
+}
