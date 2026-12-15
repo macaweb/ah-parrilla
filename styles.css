@@ -12814,3 +12814,36 @@ img,
     border-radius: 8px !important;
     box-shadow: 0 2px 7px rgba(0, 0, 0, .2) !important;
 }
+
+
+/* ALMUERZOS — estado seleccionado naranja dorado, legible y con zoom sutil.
+   Solo modifica colores, sombras y animación; conserva todas las dimensiones. */
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido,
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido[aria-pressed="true"] {
+    background: linear-gradient(135deg, #ffd27a 0%, #f5a638 52%, #e77a1d 100%) !important;
+    border-color: #ffca69 !important;
+    border-left-color: #c85a0b !important;
+    color: #2b1808 !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.58),
+        inset 0 -2px 0 rgba(137,65,9,.18),
+        0 3px 0 #a94b10,
+        0 7px 16px rgba(0,0,0,.32),
+        0 0 0 2px rgba(255,183,75,.2) !important;
+    transform: scale(1.025) !important;
+    transform-origin: center center !important;
+    position: relative !important;
+    z-index: 2 !important;
+    transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido h3,
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido p,
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > strong {
+    color: #2b1808 !important;
+    text-shadow: 0 1px 0 rgba(255,255,255,.28) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    #almuerzos .lista-platos .plato-listado.almuerzo-elegido {
+        transition: none !important;
+    }
+}
