@@ -12803,3 +12803,14 @@ img,
 #almuerzos .selector-almuerzos > p {
     font-size: 16px !important;
 }
+
+
+/* JUGOS NATURALES — mismo borde y acabado de las tarjetas de platos a la parrilla.
+   Solo cambia el estilo del contorno; conserva tamaños, espacios y tipografía en PC y móvil. */
+#jugos .lista-sabores > span,
+#jugos .lista-sabores > button.boton-sabor-jugo {
+    border: 1px solid #49301F !important;
+    border-left: 3px solid var(--naranja) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, .2) !important;
+}
