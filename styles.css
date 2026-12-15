@@ -12717,3 +12717,17 @@ img,
     content: none !important;
     display: none !important;
 }
+
+
+/* En móvil: quitar únicamente el recuadro que envuelve los botones.
+   Los botones conservan sus bordes y relieves 3D naranja/dorados. */
+@media (max-width: 799px) {
+    .menu > nav.categorias {
+        background: transparent !important;
+        border: 0 !important;
+        outline: 0 !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        padding: 10px 14px !important;
+    }
+}
