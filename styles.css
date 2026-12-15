@@ -12995,14 +12995,21 @@ img,
 }
 
 
-/* AJUSTE EXACTO — Jugos naturales: copiar medidas del selector del Especial del día.
-   Mismo alto, tipografía y peso en las opciones; Agregar + replica el botón del Especial.
-   Solo afecta En agua, En leche y Agregar + de Jugos naturales. */
-#jugos .selector-preparacion-jugo,
-#jugos .selector-preparacion-jugo .opciones-preparacion-jugo {
+/* JUGOS NATURALES — igualar el ancho de los botones al de Sopa o crema / Jugo o bebida.
+   Los tres controles quedan centrados y limitados al mismo ancho útil (440px), no a toda la página. */
+#jugos .selector-preparacion-jugo {
     width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
+    max-width: 440px !important;
+    margin: 17px auto 0 !important;
+    box-sizing: border-box !important;
+}
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    gap: 9px !important;
     box-sizing: border-box !important;
 }
 #jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
@@ -13010,7 +13017,7 @@ img,
     align-items: center !important;
     justify-content: center !important;
     width: 100% !important;
-    max-width: none !important;
+    max-width: 100% !important;
     min-width: 0 !important;
     min-height: 43px !important;
     height: auto !important;
@@ -13025,7 +13032,7 @@ img,
     align-items: center !important;
     justify-content: center !important;
     width: 100% !important;
-    max-width: none !important;
+    max-width: 100% !important;
     min-width: 0 !important;
     min-height: 58px !important;
     height: 58px !important;
