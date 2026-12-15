@@ -13176,3 +13176,19 @@ img,
         line-height: 1.5 !important;
     }
 }
+
+/* AJUSTE FINAL — sabores de Jugos naturales con la misma jerarquía tipográfica
+   que los nombres de platos a la parrilla. Refuerza la regla sobre cualquier
+   estilo anterior del botón, tanto en móvil como en escritorio. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.opcion-pedido-boton {
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    line-height: 1.35 !important;
+}
+@media (min-width: 800px) {
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.opcion-pedido-boton {
+        font-size: 18px !important;
+        font-weight: 800 !important;
+        line-height: 1.35 !important;
+    }
+}
