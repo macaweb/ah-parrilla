@@ -13086,3 +13086,34 @@ img,
         line-height: 1.35 !important;
     }
 }
+
+
+/* SELECCIÓN DORADA — mismo degradado activo de la barra lateral móvil.
+   Aplicado a preparaciones de jugos y a todos los selectores de Almuerzos
+   y Especial del día; conserva tamaños, distribución y estado sin seleccionar. */
+.selector-almuerzos .opcion-pedido-boton.seleccionada,
+.selector-especial .opcion-pedido-boton.seleccionada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"] {
+    border-color: #e5a93b !important;
+    background: linear-gradient(135deg, #D35400, #B94A00) !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 2px rgba(229,169,59,.2), 0 4px 12px rgba(0,0,0,.28) !important;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
+.selector-especial .opcion-pedido-boton.seleccionada::before,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada::before,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionado::before,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"]::before {
+    background: #fff !important;
+    box-shadow: 0 0 0 3px rgba(255,255,255,.18) !important;
+}
+.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
+.selector-especial .opcion-pedido-boton.seleccionada::after,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada::after,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionado::after,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"]::after {
+    background: #7a2f00 !important;
+    color: #fff !important;
+}
