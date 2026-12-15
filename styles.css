@@ -12993,3 +12993,55 @@ img,
     font-weight: 850 !important;
     white-space: normal !important;
 }
+
+
+/* AJUSTE DE ANCHO — selectores de Jugos naturales y Almuerzos.
+   Las opciones ocupan todo el ancho disponible, sin límites estrechos. */
+#jugos .selector-preparacion-jugo,
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+#jugos .selector-preparacion-jugo .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+#jugos .selector-preparacion-jugo > button.boton-agregar-jugo {
+    display: flex !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* En Almuerzos, cada alternativa de sopa/bebida ocupa una fila completa.
+   El botón Agregar conserva el mismo ancho del bloque de selección. */
+#almuerzos .grupo-opciones-pedido,
+#almuerzos .grupo-opciones-pedido .opciones-botones-pedido {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+#almuerzos .grupo-opciones-pedido .opciones-botones-pedido > button.opcion-pedido-boton,
+#almuerzos .grupo-opciones-pedido .opciones-botones-pedido > button.opcion-frijoles {
+    grid-column: 1 / -1 !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+#almuerzos .selector-almuerzos > button.boton-agregar-almuerzo {
+    display: flex !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
