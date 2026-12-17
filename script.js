@@ -325,10 +325,6 @@ document.addEventListener('DOMContentLoaded', () => {
             iconoSeleccionAlmuerzo.setAttribute('aria-label', 'Seleccionar almuerzo: ' + titulo);
             iconoSeleccionAlmuerzo.setAttribute('aria-pressed', 'false');
             iconoSeleccionAlmuerzo.textContent = '+';
-            const estadoAlmuerzo = document.createElement('span');
-            estadoAlmuerzo.className = 'estado-almuerzo-agregado';
-            estadoAlmuerzo.textContent = 'AGREGADO ✓';
-            estadoAlmuerzo.hidden = true;
             const seleccionarAlmuerzo = () => {
                 const yaElegido = plato.classList.contains('almuerzo-elegido');
                 almuerzoElegido = yaElegido ? null : { titulo, precio, elemento: plato };
@@ -339,8 +335,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (icono) {
                         icono.textContent = activo ? '✓' : '+';
                         icono.setAttribute('aria-pressed', String(activo));
-                        const estado = item.querySelector('.estado-almuerzo-agregado');
-                        if (estado) estado.hidden = !activo;
                         icono.setAttribute('aria-label', (activo ? 'Quitar selección de ' : 'Seleccionar almuerzo: ') + (item.querySelector('h3')?.textContent.trim() || titulo));
                     }
                 });
@@ -348,7 +342,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (aviso && !yaElegido) aviso.hidden = true;
             };
             iconoSeleccionAlmuerzo.addEventListener('click', seleccionarAlmuerzo);
-            plato.append(iconoSeleccionAlmuerzo, estadoAlmuerzo);
+            plato.appendChild(iconoSeleccionAlmuerzo);
             return;
         }
 
@@ -555,11 +549,7 @@ document.addEventListener('DOMContentLoaded', () => {
             iconoMasSabor.className = 'icono-mas-seleccion icono-mas-jugo';
             iconoMasSabor.setAttribute('aria-hidden', 'true');
             iconoMasSabor.textContent = '+';
-            const estadoSabor = document.createElement('span');
-            estadoSabor.className = 'estado-opcion-agregado';
-            estadoSabor.textContent = 'AGREGADO ✓';
-            estadoSabor.hidden = true;
-            botonSabor.append(textoSabor, iconoMasSabor, estadoSabor);
+            botonSabor.append(textoSabor, iconoMasSabor);
             botonSabor.setAttribute('aria-pressed', 'false');
             botonSabor.addEventListener('click', () => {
                 const yaElegido = botonSabor.getAttribute('aria-pressed') === 'true';
@@ -571,8 +561,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     b.setAttribute('aria-pressed', String(activo));
                     const icono = b.querySelector('.icono-mas-jugo');
                     if (icono) icono.textContent = activo ? '✓' : '+';
-                    const estado = b.querySelector('.estado-opcion-agregado');
-                    if (estado) estado.hidden = !activo;
                 });
                 listaSabores.classList.remove('falta-seleccion');
             });
