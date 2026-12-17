@@ -13445,3 +13445,18 @@ img,
         z-index: 30 !important;
     }
 }
+
+
+/* JUGOS NATURALES — eliminar definitivamente la forma ovalada de los sabores.
+   Mango, Lulo, Guanábana, Borojó, Maracuyá y Mora conservan el formato
+   rectangular de las tarjetas de platos a la parrilla, estén seleccionados o no. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:hover,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:active,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:focus,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:focus-visible,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    border-radius: 8px !important;
+}
