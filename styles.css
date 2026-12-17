@@ -13212,3 +13212,20 @@ img,
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
     border-radius: 8px !important;
 }
+
+
+/* ALMUERZOS — centrar el aviso de selección en escritorio sin alterar móvil. */
+@media (min-width: 800px) {
+    #almuerzos .selector-almuerzos > .aviso-plato-almuerzo:not([hidden]) {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 12px auto 14px !important;
+        text-align: center !important;
+        align-self: stretch !important;
+        box-sizing: border-box !important;
+    }
+}
+#almuerzos .selector-almuerzos > .aviso-plato-almuerzo[hidden] {
+    display: none !important;
+}
