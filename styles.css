@@ -13420,3 +13420,28 @@ img,
     font-weight: 800 !important;
     line-height: 1 !important;
 }
+
+
+/* TOQUE EN CELULAR — mantener el + de cada almuerzo por encima de la tarjeta
+   y habilitar explícitamente la interacción táctil. */
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable {
+    isolation: isolate !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .icono-mas-almuerzo {
+    position: absolute !important;
+    z-index: 20 !important;
+    pointer-events: auto !important;
+    touch-action: manipulation !important;
+    -webkit-tap-highlight-color: transparent !important;
+    cursor: pointer !important;
+}
+@media (max-width: 799px) {
+    #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .icono-mas-almuerzo {
+        right: 10px !important;
+        min-width: 42px !important;
+        min-height: 42px !important;
+        width: 42px !important;
+        height: 42px !important;
+        z-index: 30 !important;
+    }
+}
