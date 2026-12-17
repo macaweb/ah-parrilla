@@ -408,7 +408,7 @@ document.addEventListener('DOMContentLoaded', () => {
             icono.textContent = '+';
             const estado = document.createElement('span');
             estado.className = 'estado-opcion-agregado';
-            estado.textContent = 'AGREGADO ✓';
+            estado.textContent = mostrarEstadoAgregado ? 'AGREGADO' : 'AGREGADO ✓';
             estado.hidden = true;
             indicador.append(icono, estado);
             opcion.append(texto, indicador);
@@ -425,8 +425,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
                         icono.classList.remove('icono-seleccion-expirada');
-                        icono.textContent = activa ? '✓' : '+';
-                        if (activa) {
+                        // En los acompañamientos de Almuerzos, el + permanece:
+                        // la confirmación se comunica únicamente con el aviso temporal.
+                        icono.textContent = mostrarEstadoAgregado ? '+' : (activa ? '✓' : '+');
+                        if (activa && !mostrarEstadoAgregado) {
                             icono._temporizadorChulo = setTimeout(() => {
                                 if (boton.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
                             }, 5000);
