@@ -13460,3 +13460,23 @@ img,
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
     border-radius: 8px !important;
 }
+
+
+/* ALMUERZOS — asegurar selección táctil de sopa/crema y jugo/bebida.
+   Los botones conservan su diseño; esta regla solo garantiza que reciban el toque. */
+#almuerzos .selector-almuerzos,
+#almuerzos .selector-almuerzos .grupo-opciones-contenedor,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido,
+#almuerzos .selector-almuerzos .opciones-botones-pedido {
+    position: relative !important;
+    z-index: 5 !important;
+    pointer-events: auto !important;
+}
+#almuerzos .selector-almuerzos .opcion-pedido-boton {
+    position: relative !important;
+    z-index: 6 !important;
+    pointer-events: auto !important;
+    touch-action: manipulation !important;
+    -webkit-tap-highlight-color: transparent !important;
+    cursor: pointer !important;
+}
