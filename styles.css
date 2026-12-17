@@ -14460,3 +14460,35 @@ img,
     35% { opacity: 1; transform: translate(-50%, -50%) scale(1.07); filter: brightness(1.35); }
     100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1); }
 }
+
+
+/* CONFIRMACION COMPACTA — el texto queda dentro del mismo cuadro del +.
+   Se adapta al botón pequeño sin invadir precios ni elementos vecinos. */
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+.icono-mas-seleccion.mostrar-agregado-temporal::after {
+    content: "AGREGADO\\A ✓" !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    padding: 1px !important;
+    box-sizing: border-box !important;
+    border-radius: 8px !important;
+    font-size: 6px !important;
+    line-height: 1.08 !important;
+    letter-spacing: -.2px !important;
+    text-align: center !important;
+    white-space: pre-line !important;
+    overflow: hidden !important;
+    transform: translate(-50%, -50%) !important;
+    animation: mensaje-brasa-compacto 1.15s ease-out both !important;
+}
+@keyframes mensaje-brasa-compacto {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(.94); filter: brightness(1.8); }
+    35% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1.35); }
+    100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1); }
+}
