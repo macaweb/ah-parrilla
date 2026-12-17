@@ -896,10 +896,12 @@ document.addEventListener('DOMContentLoaded', () => {
         boton.classList.add('confirmacion-agregado');
         boton.setAttribute('aria-live', 'polite');
         if (boton._restaurarTexto) clearTimeout(boton._restaurarTexto);
+        boton.classList.remove('icono-seleccion-expirada');
         boton._restaurarTexto = setTimeout(() => {
             boton.textContent = esBotonIcono ? '+' : textoOriginal;
             boton.classList.remove('confirmacion-agregado');
-        }, 1400);
+            if (esBotonIcono) boton.classList.add('icono-seleccion-expirada');
+        }, esBotonIcono ? 5000 : 1400);
     }
 
     function agregar(nombre, precio, recipiente = 0, categoria = 'productos') {
