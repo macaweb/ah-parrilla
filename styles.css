@@ -14435,3 +14435,28 @@ img,
         animation: none !important;
     }
 }
+
+
+/* EL AVISO REEMPLAZA AL + NARANJA DURANTE 5 SEGUNDOS.
+   Centrado sobre el propio icono; al retirar la clase reaparece el + original. */
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal,
+.icono-mas-seleccion.mostrar-agregado-temporal {
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+.icono-mas-seleccion.mostrar-agregado-temporal::after {
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translate(-50%, -50%) !important;
+    animation: mensaje-brasa-en-su-lugar 1.15s ease-out both !important;
+}
+@keyframes mensaje-brasa-en-su-lugar {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(.82); filter: brightness(1.8); }
+    35% { opacity: 1; transform: translate(-50%, -50%) scale(1.07); filter: brightness(1.35); }
+    100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1); }
+}
