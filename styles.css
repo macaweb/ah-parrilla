@@ -13992,3 +13992,57 @@ img,
     right: 0 !important;
     transform: none !important;
 }
+
+
+/* ALMUERZOS — la confirmación no debe cambiar la altura del botón.
+   El aviso AGREGADO ✓ queda superpuesto al +, igual que en Especial del día. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton {
+    position: relative !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    max-height: 48px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    overflow: hidden !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido {
+    position: absolute !important;
+    top: 50% !important;
+    right: 9px !important;
+    width: 94px !important;
+    height: 34px !important;
+    transform: translateY(-50%) !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado {
+    position: absolute !important;
+    inset: 0 0 0 auto !important;
+    left: auto !important;
+    right: 0 !important;
+    transform: none !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 34px !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
+    display: none !important;
+}
+@media (max-width: 420px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido {
+        right: 6px !important;
+        width: 88px !important;
+    }
+}
