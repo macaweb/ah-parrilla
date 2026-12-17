@@ -6144,13 +6144,6 @@ a:focus-visible {
     box-shadow: inset 0 1px 0 rgba(255, 248, 232, .045);
     transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease, color .2s ease;
 }
-/* Fruta seleccionada: champagne cálido */
-#jugos .lista-sabores .boton-sabor-jugo.seleccionado {
-    border-color: #e4c995;
-    background: linear-gradient(135deg, #e6d2ad, #c8ad7e);
-    color: #302416;
-    box-shadow: 0 0 0 2px rgba(214, 190, 145, .14), 0 4px 12px rgba(0, 0, 0, .2);
-}
 /* Preparación seleccionada: beige piedra, cercano pero diferente */
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada {
     border-color: #c9c1ad;
@@ -6306,16 +6299,6 @@ a:focus-visible {
     .especial-dia .lista-opciones-dia {
         grid-template-columns: 1fr;
     }
-}
-
-
-/* AH Parrilla — tonos de selección suaves para jugos; no modifica tipografía ni medidas */
-#jugos .lista-sabores .boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores .boton-sabor-jugo[aria-pressed="true"] {
-    border-color: #dfc18d;
-    background: linear-gradient(135deg, #ead9b8, #d4bd91);
-    color: #332719;
-    box-shadow: 0 0 0 2px rgba(223, 193, 141, .13), 0 3px 10px rgba(0, 0, 0, .16);
 }
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada,
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionado,
@@ -7712,8 +7695,7 @@ a:focus-visible {
     font-size: 12px;
     line-height: 1.25;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada,
-.selector-especial .opcion-pedido-boton.seleccionada {
+.selector-especial .opcion-pedido-boton.seleccionada  {
     border-color: #d9b56e;
     background: linear-gradient(135deg, #ead9b8, #d4bd91);
     color: #2c2114;
@@ -7814,8 +7796,7 @@ a:focus-visible {
     border-radius: 50%;
     transform: translateY(-50%);
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada,
-.selector-especial .opcion-pedido-boton.seleccionada {
+.selector-especial .opcion-pedido-boton.seleccionada  {
     border-color: #e3bd78 !important;
     background: linear-gradient(135deg, #f0dfbd, #d8bd8b) !important;
     color: #2b2013 !important;
@@ -8240,14 +8221,12 @@ a:focus-visible {
 .selector-especial .opcion-pedido-boton {
     color: #f5e7d0 !important;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada,
-.selector-especial .opcion-pedido-boton.seleccionada {
+.selector-especial .opcion-pedido-boton.seleccionada  {
     color: #2b2013 !important;
     border-color: #e8b94f !important;
     background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
-.selector-especial .opcion-pedido-boton.seleccionada::after {
+.selector-especial .opcion-pedido-boton.seleccionada::after  {
     background: #49341d !important;
     color: #fff8ee !important;
 }
@@ -8366,13 +8345,9 @@ a:focus-visible {
     .confirmacion-eliminar-fondo, .confirmacion-eliminar { animation: none; }
     .confirmacion-eliminar-acciones button { transition: none; }
 }
-
-/* AH Parrilla — selección de jugos con el degradado naranja y dorado de la carta */
-#jugos .lista-sabores .boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores .boton-sabor-jugo[aria-pressed="true"],
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada,
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionado,
-#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo[aria-pressed="true"] {
+#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo[aria-pressed="true"]  {
     border-color: #f0b44f;
     background: linear-gradient(135deg, #f0a12b 0%, #e87912 52%, #c65b0b 100%);
     color: #fffaf2;
@@ -8416,10 +8391,8 @@ a:focus-visible {
     transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
     -webkit-tap-highlight-color: transparent;
 }
-#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"],
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"] {
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"]  {
     border-color: #ffd078 !important;
     background: linear-gradient(135deg, #f0b64d 0%, #e88720 55%, #c96510 100%) !important;
     color: #241306 !important;
@@ -8466,10 +8439,8 @@ a:focus-visible {
     outline: 2px solid #ead9b8;
     outline-offset: 3px;
 }
-#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"],
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"] {
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"]  {
     border-color: #dfc18d !important;
     color: #332719 !important;
     background: linear-gradient(135deg, #ead9b8, #d4bd91) !important;
@@ -8665,8 +8636,7 @@ a:focus-visible {
     margin: 0 !important;
     text-align: left !important;
 }
-.selector-especial .opcion-pedido-boton.seleccionada,
-.selector-almuerzos .opcion-pedido-boton.seleccionada {
+.selector-especial .opcion-pedido-boton.seleccionada {
     border-color: #dfc18d !important;
     background: linear-gradient(135deg, #ead9b8, #d4bd91) !important;
     color: #332719 !important;
@@ -8708,8 +8678,7 @@ a:focus-visible {
     box-shadow: inset 0 2px 5px rgba(0, 0, 0, .3), 0 1px 1px rgba(0, 0, 0, .2) !important;
     transform: translateY(2px) !important;
 }
-.selector-especial .opcion-pedido-boton.seleccionada,
-.selector-almuerzos .opcion-pedido-boton.seleccionada {
+.selector-especial .opcion-pedido-boton.seleccionada {
     border-color: #dfc18d !important;
     background: linear-gradient(145deg, #f0dfbf 0%, #d4bd91 100%) !important;
     box-shadow: inset 0 2px 0 rgba(255, 255, 255, .58), inset 0 -2px 0 rgba(92, 65, 31, .13), 0 3px 0 #8c754f, 0 7px 13px rgba(0, 0, 0, .34) !important;
@@ -12062,13 +12031,6 @@ img,
         border-color: #ffc66a !important;
         box-shadow: 0 8px 18px rgba(0, 0, 0, .32), inset 0 1px 0 rgba(255, 221, 164, .16) !important;
     }
-
-    #jugos .lista-sabores .boton-sabor-jugo.seleccionado {
-        border-color: #ffd17a !important;
-        background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
-        color: #1b1008 !important;
-        box-shadow: 0 0 0 3px rgba(229, 169, 59, .2), 0 6px 16px rgba(0, 0, 0, .3) !important;
-    }
 }
 
 
@@ -12121,15 +12083,6 @@ img,
         transform: translateY(2px) !important;
         box-shadow: inset 0 1px 2px rgba(0,0,0,.25), 0 1px 0 #8a531d, 0 2px 5px rgba(0,0,0,.25) !important;
     }
-
-    #jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-    #jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
-        border-color: #ffe0a0 !important;
-        background: linear-gradient(160deg, #ffd77d 0%, #e8a63e 52%, #c66b17 100%) !important;
-        color: #241306 !important;
-        text-shadow: 0 1px 0 rgba(255,255,255,.3) !important;
-        box-shadow: inset 0 1px 1px rgba(255,255,255,.45), inset 0 -2px 0 rgba(120,61,8,.18), 0 3px 0 #99500f, 0 6px 11px rgba(0,0,0,.3) !important;
-    }
 }
 
 
@@ -12160,15 +12113,6 @@ img,
                 0 1px 0 #a7895c,
                 0 2px 5px rgba(0,0,0,.2) !important;
 }
-#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
-    border-color: #e8b94f !important;
-    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
-    color: #2b2013 !important;
-    box-shadow: 0 5px 16px rgba(0,0,0,.2),
-                inset 0 1px 0 rgba(255,255,255,.55) !important;
-    transform: translateY(-1px) !important;
-}
 
 
 /* Sabores de jugos: aspecto neutro sin seleccionar; beige únicamente al elegir. */
@@ -12186,15 +12130,6 @@ img,
     background: linear-gradient(160deg, #68431e 0%, #3b260f 48%, #24170c 100%) !important;
     filter: brightness(1.1) !important;
     border-color: #d99a3c !important;
-}
-#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
-    border-color: #e8b94f !important;
-    background: linear-gradient(135deg, #f1c76d, #d8b56f) !important;
-    color: #2b2013 !important;
-    text-shadow: none !important;
-    box-shadow: 0 5px 16px rgba(0,0,0,.2),
-                inset 0 1px 0 rgba(255,255,255,.55) !important;
 }
 
 
@@ -13026,13 +12961,11 @@ img,
     font-weight: 850 !important;
     box-shadow: inset 0 2px 0 rgba(255,248,225,.55), inset 0 -3px 0 rgba(112,68,28,.2), 0 0 0 1px rgba(216,166,95,.12), 0 4px 12px rgba(0,0,0,.24) !important;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
-.selector-especial .opcion-pedido-boton.seleccionada::before {
+.selector-especial .opcion-pedido-boton.seleccionada::before  {
     background: #70441C !important;
     box-shadow: 0 0 0 3px rgba(112,68,28,.14) !important;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
-.selector-especial .opcion-pedido-boton.seleccionada::after {
+.selector-especial .opcion-pedido-boton.seleccionada::after  {
     background: #2A190D !important;
     color: #FFF8ED !important;
 }
