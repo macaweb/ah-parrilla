@@ -13981,3 +13981,14 @@ img,
     background: transparent !important;
     box-shadow: none !important;
 }
+
+
+/* INDICADORES DE OPCIONES — alinear el + al extremo derecho del recuadro.
+   El sello AGREGADO ✓ conserva su ancho y aparece superpuesto durante 5 segundos. */
+.grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
+    inset: 0 0 0 auto !important;
+    left: auto !important;
+    right: 0 !important;
+    transform: none !important;
+}
