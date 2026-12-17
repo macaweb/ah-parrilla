@@ -334,12 +334,16 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = item.querySelector('.icono-mas-almuerzo');
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
+                        icono.classList.remove('icono-seleccion-expirada');
                         icono.textContent = activo ? '✓' : '+';
                         icono.setAttribute('aria-pressed', String(activo));
                         icono.setAttribute('aria-label', (activo ? 'Quitar selección de ' : 'Seleccionar almuerzo: ') + (item.querySelector('h3')?.textContent.trim() || titulo));
                         if (activo) {
                             icono._temporizadorChulo = setTimeout(() => {
-                                if (icono.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                                if (icono.getAttribute('aria-pressed') === 'true') {
+                                    icono.textContent = '+';
+                                    icono.classList.add('icono-seleccion-expirada');
+                                }
                             }, 5000);
                         }
                     }
@@ -415,6 +419,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = boton.querySelector('.icono-opcion-agregado');
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
+                        icono.classList.remove('icono-seleccion-expirada');
                         icono.textContent = activa ? '✓' : '+';
                         if (activa) {
                             icono._temporizadorChulo = setTimeout(() => {
@@ -561,7 +566,10 @@ document.addEventListener('DOMContentLoaded', () => {
                         icono.textContent = activa ? '✓' : '+';
                         if (activa) {
                             icono._temporizadorChulo = setTimeout(() => {
-                                if (b.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                                if (b.getAttribute('aria-pressed') === 'true') {
+                                    icono.textContent = '+';
+                                    icono.classList.add('icono-seleccion-expirada');
+                                }
                             }, 5000);
                         }
                     }
