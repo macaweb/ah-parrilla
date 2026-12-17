@@ -13229,3 +13229,22 @@ img,
 #almuerzos .selector-almuerzos > .aviso-plato-almuerzo[hidden] {
     display: none !important;
 }
+
+/* ALMUERZOS Y SABORES DE JUGOS — dorado miel coordinado con
+   En agua / En leche y los selectores de Sopa o crema / Jugo o bebida.
+   Solo cambia el estado seleccionado; no modifica Agregar ni Especial. */
+#almuerzos .selector-almuerzos .opcion-pedido-boton.seleccionada,
+#almuerzos .selector-almuerzos .opcion-pedido-boton.seleccionado,
+#almuerzos .selector-almuerzos .opcion-pedido-boton[aria-pressed="true"],
+#jugos .sabores-jugos .boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .boton-sabor-jugo[aria-pressed="true"] {
+    border-color: #DDB65D !important;
+    background: linear-gradient(110deg, #F2D17A 0%, #E0B85D 54%, #C99A45 100%) !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    text-shadow: none !important;
+    box-shadow: inset 0 2px 0 rgba(255,248,225,.58), inset 0 -3px 0 rgba(112,68,28,.18), 0 5px 13px rgba(0,0,0,.25) !important;
+    transform: scale(1.035) !important;
+    z-index: 2 !important;
+}
