@@ -13413,3 +13413,41 @@ img,
 #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable:active > .icono-mas-almuerzo {
     transform: translateY(-50%) scale(.92) !important;
 }
+
+
+/* Tamaño final del +: coincide con los botones de agregar existentes.
+   Solo los sabores de Jugos quedan 4px más compactos para respetar sus tarjetas. */
+.icono-mas-seleccion {
+    flex-basis: 42px !important;
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    font-size: 27px !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo {
+    flex-basis: 38px !important;
+    width: 38px !important;
+    min-width: 38px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    font-size: 24px !important;
+}
+@media (max-width: 799px) {
+    .icono-mas-seleccion {
+        flex-basis: 40px !important;
+        width: 40px !important;
+        min-width: 40px !important;
+        height: 40px !important;
+        min-height: 40px !important;
+        font-size: 26px !important;
+    }
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo {
+        flex-basis: 36px !important;
+        width: 36px !important;
+        min-width: 36px !important;
+        height: 36px !important;
+        min-height: 36px !important;
+        font-size: 23px !important;
+    }
+}
