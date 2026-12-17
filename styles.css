@@ -13941,3 +13941,24 @@ img,
     -webkit-text-fill-color: #ffffff !important;
     box-shadow: 0 0 0 2px rgba(69,166,107,.14), 0 3px 9px rgba(0,0,0,.22) !important;
 }
+
+
+/* REFERENCIA DESAYUNOS — el + de Almuerzos y Jugos copia el tono y la respuesta del botón + de Desayunos. */
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .icono-mas-almuerzo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo {
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    border: 1px solid #e5a93b !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+    text-shadow: none !important;
+    transition: transform .2s cubic-bezier(.2,.8,.25,1), filter .2s ease, box-shadow .2s ease !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > .icono-mas-almuerzo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .icono-mas-jugo {
+    background: linear-gradient(135deg, #45a66b, #267548) !important;
+    border-color: #91d6a8 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    box-shadow: 0 0 0 2px rgba(69,166,107,.14), 0 3px 9px rgba(0,0,0,.22) !important;
+}
