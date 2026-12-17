@@ -14381,3 +14381,57 @@ img,
         letter-spacing: 0 !important;
     }
 }
+
+
+/* CONFIRMACION CON BRILLO Y CHISPAS — SOLO ICONOS + NARANJAS.
+   No afecta los indicadores café/dorados de los selectores. */
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+.icono-mas-seleccion.mostrar-agregado-temporal::after {
+    border-color: #F4A340 !important;
+    background: linear-gradient(135deg, #FFE1A0 0%, #F6A33B 48%, #D35400 100%) !important;
+    color: #271307 !important;
+    -webkit-text-fill-color: #271307 !important;
+    box-shadow:
+        0 0 7px rgba(255, 190, 92, .95),
+        0 0 16px rgba(255, 119, 35, .78),
+        0 0 28px rgba(211, 84, 0, .48) !important;
+    animation: mensaje-brasa-resplandor 1.15s ease-out both !important;
+}
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::before,
+.icono-mas-seleccion.mostrar-agregado-temporal::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: -11px !important;
+    z-index: 49 !important;
+    border-radius: 50% !important;
+    pointer-events: none !important;
+    background:
+        radial-gradient(circle, #FFF0B5 0 1.4px, transparent 2px) 8% 20% / 13px 13px no-repeat,
+        radial-gradient(circle, #FFB347 0 1.5px, transparent 2.2px) 90% 16% / 12px 12px no-repeat,
+        radial-gradient(circle, #FFE6A3 0 1.2px, transparent 2px) 18% 88% / 11px 11px no-repeat,
+        radial-gradient(circle, #F47727 0 1.5px, transparent 2.2px) 86% 82% / 13px 13px no-repeat,
+        radial-gradient(circle, #FFD27A 0 1px, transparent 1.8px) 50% 0% / 10px 10px no-repeat;
+    filter: drop-shadow(0 0 4px rgba(255, 143, 48, .95));
+    animation: chispas-brasa 1.05s ease-out both;
+}
+@keyframes mensaje-brasa-resplandor {
+    0% { opacity: 0; transform: translateY(-50%) scale(.82); filter: brightness(1.8); }
+    35% { opacity: 1; transform: translateY(-50%) scale(1.07); filter: brightness(1.35); }
+    100% { opacity: 1; transform: translateY(-50%) scale(1); filter: brightness(1); }
+}
+@keyframes chispas-brasa {
+    0% { opacity: 0; transform: scale(.65) rotate(-8deg); }
+    30% { opacity: 1; transform: scale(1.12) rotate(5deg); }
+    100% { opacity: 0; transform: scale(1.45) rotate(12deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::before,
+    .icono-mas-seleccion.mostrar-agregado-temporal::before {
+        animation: none !important;
+        opacity: 0 !important;
+    }
+    .boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+    .icono-mas-seleccion.mostrar-agregado-temporal::after {
+        animation: none !important;
+    }
+}
