@@ -13857,3 +13857,66 @@ img,
         letter-spacing: .1px !important;
     }
 }
+
+
+/* AJUSTE FINAL — texto fijo a la izquierda e indicador fijo a la derecha.
+   El mensaje AGREGADO ✓ es superpuesto y nunca participa en el flujo del texto. */
+.grupo-opciones-pedido .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    position: relative !important;
+    padding-left: 14px !important;
+    padding-right: 112px !important;
+    text-align: left !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+    display: block !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+}
+.indicador-opcion-pedido {
+    position: absolute !important;
+    top: 50% !important;
+    right: 9px !important;
+    transform: translateY(-50%) !important;
+    width: 94px !important;
+    height: 34px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 94px !important;
+}
+.indicador-opcion-pedido .estado-opcion-agregado {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 34px !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    letter-spacing: .15px !important;
+    white-space: nowrap !important;
+}
+@media (max-width: 420px) {
+    .grupo-opciones-pedido .opcion-pedido-boton,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        padding-left: 10px !important;
+        padding-right: 102px !important;
+    }
+    .indicador-opcion-pedido {
+        right: 6px !important;
+        width: 88px !important;
+        flex-basis: 88px !important;
+    }
+    .indicador-opcion-pedido .estado-opcion-agregado {
+        font-size: 8px !important;
+    }
+}
