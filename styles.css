@@ -13451,3 +13451,46 @@ img,
         font-size: 23px !important;
     }
 }
+
+
+/* SELECCIÓN POR ICONO — Almuerzos y sabores de Jugos.
+   El + cambia a ✓ al elegir; se elimina el fondo dorado anterior de selección.
+   El resto del botón conserva su apariencia normal. */
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido,
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido[aria-pressed="true"],
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    background: inherit !important;
+    background-image: inherit !important;
+    color: inherit !important;
+    -webkit-text-fill-color: inherit !important;
+    border-color: inherit !important;
+    border-left-color: inherit !important;
+    box-shadow: inherit !important;
+    text-shadow: inherit !important;
+    transform: none !important;
+    filter: none !important;
+    z-index: auto !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable {
+    cursor: default !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .icono-mas-almuerzo {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > .icono-mas-almuerzo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .icono-mas-jugo {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border-color: #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    filter: none !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.58), 0 3px 8px rgba(0,0,0,.2) !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido {
+    outline: none !important;
+}
