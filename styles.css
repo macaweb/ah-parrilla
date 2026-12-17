@@ -14493,3 +14493,84 @@ img,
     35% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1.35); }
     100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: brightness(1); }
 }
+
+
+/* AVISO ADAPTATIVO — el mensaje ocupa espacio propio junto al + naranja.
+   La fila reserva ese espacio mientras dura la confirmación, sin cubrir precios
+   ni nombres. Solo actúa sobre los iconos naranjas. */
+.categoria-menu:not(#almuerzos) .lista-platos .plato-listado:has(> .boton-agregar-icono.mostrar-agregado-temporal) {
+    grid-template-columns: minmax(0, 1fr) minmax(76px, 92px) clamp(82px, 23vw, 108px) !important;
+}
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 108px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    justify-self: end !important;
+    border-color: transparent !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable:has(> .icono-mas-almuerzo.mostrar-agregado-temporal) {
+    padding-right: clamp(104px, 29vw, 126px) !important;
+}
+#almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal {
+    width: clamp(94px, 26vw, 112px) !important;
+    min-width: 0 !important;
+    max-width: 112px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    border-color: transparent !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) > .icono-mas-jugo {
+    flex: 0 1 clamp(82px, 24vw, 104px) !important;
+    width: clamp(82px, 24vw, 104px) !important;
+    min-width: 0 !important;
+    max-width: 104px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    border-color: transparent !important;
+}
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+.icono-mas-seleccion.mostrar-agregado-temporal::after {
+    content: "AGREGADO ✓" !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    padding: 0 3px !important;
+    box-sizing: border-box !important;
+    border-radius: 999px !important;
+    font-size: clamp(7px, 2.1vw, 9px) !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    letter-spacing: 0 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    transform: translate(-50%, -50%) !important;
+    animation: mensaje-brasa-compacto 1.15s ease-out both !important;
+}
+@media (max-width: 420px) {
+    .categoria-menu:not(#almuerzos) .lista-platos .plato-listado:has(> .boton-agregar-icono.mostrar-agregado-temporal) {
+        grid-template-columns: minmax(0, 1fr) 76px clamp(78px, 23vw, 94px) !important;
+    }
+    .boton-agregar.boton-agregar-icono.mostrar-agregado-temporal {
+        max-width: 94px !important;
+    }
+    #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable:has(> .icono-mas-almuerzo.mostrar-agregado-temporal) {
+        padding-right: clamp(96px, 28vw, 112px) !important;
+    }
+    #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal {
+        width: clamp(86px, 25vw, 100px) !important;
+        max-width: 100px !important;
+    }
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) > .icono-mas-jugo {
+        flex-basis: clamp(78px, 23vw, 92px) !important;
+        width: clamp(78px, 23vw, 92px) !important;
+        max-width: 92px !important;
+    }
+}
