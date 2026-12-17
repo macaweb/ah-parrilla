@@ -333,9 +333,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     item.classList.toggle('almuerzo-elegido', activo);
                     const icono = item.querySelector('.icono-mas-almuerzo');
                     if (icono) {
+                        clearTimeout(icono._temporizadorChulo);
                         icono.textContent = activo ? '✓' : '+';
                         icono.setAttribute('aria-pressed', String(activo));
                         icono.setAttribute('aria-label', (activo ? 'Quitar selección de ' : 'Seleccionar almuerzo: ') + (item.querySelector('h3')?.textContent.trim() || titulo));
+                        if (activo) {
+                            icono._temporizadorChulo = setTimeout(() => {
+                                if (icono.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                            }, 5000);
+                        }
                     }
                 });
                 const aviso = seccion.querySelector('.aviso-plato-almuerzo');
@@ -407,7 +413,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     boton.classList.toggle('opcion-agregada', activa);
                     boton.setAttribute('aria-pressed', String(activa));
                     const icono = boton.querySelector('.icono-opcion-agregado');
-                    if (icono) icono.textContent = activa ? '✓' : '+';
+                    if (icono) {
+                        clearTimeout(icono._temporizadorChulo);
+                        icono.textContent = activa ? '✓' : '+';
+                        if (activa) {
+                            icono._temporizadorChulo = setTimeout(() => {
+                                if (boton.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                            }, 5000);
+                        }
+                    }
                     const estado = boton.querySelector('.estado-opcion-agregado');
                     if (estado) {
                         clearTimeout(boton._temporizadorEstadoAgregado);
@@ -542,7 +556,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     b.classList.toggle('opcion-agregada', activa);
                     b.setAttribute('aria-pressed', String(activa));
                     const icono = b.querySelector('.icono-opcion-agregado');
-                    if (icono) icono.textContent = activa ? '✓' : '+';
+                    if (icono) {
+                        clearTimeout(icono._temporizadorChulo);
+                        icono.textContent = activa ? '✓' : '+';
+                        if (activa) {
+                            icono._temporizadorChulo = setTimeout(() => {
+                                if (b.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                            }, 5000);
+                        }
+                    }
                     const estado = b.querySelector('.estado-opcion-agregado');
                     if (estado) {
                         clearTimeout(b._temporizadorEstadoAgregado);
@@ -582,7 +604,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     b.classList.toggle('seleccionada', activo);
                     b.setAttribute('aria-pressed', String(activo));
                     const icono = b.querySelector('.icono-mas-jugo');
-                    if (icono) icono.textContent = activo ? '✓' : '+';
+                    if (icono) {
+                        clearTimeout(icono._temporizadorChulo);
+                        icono.textContent = activo ? '✓' : '+';
+                        if (activo) {
+                            icono._temporizadorChulo = setTimeout(() => {
+                                if (b.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                            }, 5000);
+                        }
+                    }
                 });
                 listaSabores.classList.remove('falta-seleccion');
             });
