@@ -319,30 +319,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (seccion.id === 'almuerzos') {
             plato.classList.add('almuerzo-seleccionable');
-            plato.setAttribute('role', 'button');
-            plato.setAttribute('tabindex', '0');
-            plato.setAttribute('aria-label', 'Seleccionar almuerzo: ' + titulo);
-            const iconoSeleccionAlmuerzo = document.createElement('span');
+            const iconoSeleccionAlmuerzo = document.createElement('button');
+            iconoSeleccionAlmuerzo.type = 'button';
             iconoSeleccionAlmuerzo.className = 'icono-mas-seleccion icono-mas-almuerzo';
-            iconoSeleccionAlmuerzo.setAttribute('aria-hidden', 'true');
+            iconoSeleccionAlmuerzo.setAttribute('aria-label', 'Seleccionar almuerzo: ' + titulo);
+            iconoSeleccionAlmuerzo.setAttribute('aria-pressed', 'false');
             iconoSeleccionAlmuerzo.textContent = '+';
-            plato.appendChild(iconoSeleccionAlmuerzo);
             const seleccionarAlmuerzo = () => {
-                almuerzoElegido = { titulo, precio, elemento: plato };
+                const yaElegido = plato.classList.contains('almuerzo-elegido');
+                almuerzoElegido = yaElegido ? null : { titulo, precio, elemento: plato };
                 seccion.querySelectorAll('.plato-listado.almuerzo-seleccionable').forEach(item => {
-                    item.classList.toggle('almuerzo-elegido', item === plato);
-                    item.setAttribute('aria-pressed', item === plato ? 'true' : 'false');
+                    const activo = !yaElegido && item === plato;
+                    item.classList.toggle('almuerzo-elegido', activo);
+                    const icono = item.querySelector('.icono-mas-almuerzo');
+                    if (icono) {
+                        icono.textContent = activo ? '✓' : '+';
+                        icono.setAttribute('aria-pressed', String(activo));
+                        icono.setAttribute('aria-label', (activo ? 'Quitar selección de ' : 'Seleccionar almuerzo: ') + (item.querySelector('h3')?.textContent.trim() || titulo));
+                    }
                 });
                 const aviso = seccion.querySelector('.aviso-plato-almuerzo');
-                if (aviso) aviso.hidden = true;
+                if (aviso && !yaElegido) aviso.hidden = true;
             };
-            plato.addEventListener('click', seleccionarAlmuerzo);
-            plato.addEventListener('keydown', evento => {
-                if (evento.key === 'Enter' || evento.key === ' ') {
-                    evento.preventDefault();
-                    seleccionarAlmuerzo();
-                }
-            });
+            iconoSeleccionAlmuerzo.addEventListener('click', seleccionarAlmuerzo);
+            plato.appendChild(iconoSeleccionAlmuerzo);
             return;
         }
 
@@ -519,12 +519,15 @@ document.addEventListener('DOMContentLoaded', () => {
             botonSabor.append(textoSabor, iconoMasSabor);
             botonSabor.setAttribute('aria-pressed', 'false');
             botonSabor.addEventListener('click', () => {
-                saborElegido = sabor;
+                const yaElegido = botonSabor.getAttribute('aria-pressed') === 'true';
+                saborElegido = yaElegido ? '' : sabor;
                 listaSabores.querySelectorAll('button').forEach(b => {
-                    const activo = b === botonSabor;
+                    const activo = !yaElegido && b === botonSabor;
                     b.classList.toggle('seleccionado', activo);
                     b.classList.toggle('seleccionada', activo);
                     b.setAttribute('aria-pressed', String(activo));
+                    const icono = b.querySelector('.icono-mas-jugo');
+                    if (icono) icono.textContent = activo ? '✓' : '+';
                 });
                 listaSabores.classList.remove('falta-seleccion');
             });
