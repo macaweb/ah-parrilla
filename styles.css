@@ -14706,3 +14706,11 @@ img,
         width: 88px !important;
     }
 }
+
+
+/* Asegurar que el texto interior también herede el tamaño de 16 px del Especial. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+    font-size: 16px !important;
+}
