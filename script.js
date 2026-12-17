@@ -385,6 +385,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const texto = document.createElement('span');
             texto.className = 'texto-opcion-pedido';
             texto.textContent = valor;
+            const indicador = document.createElement('span');
+            indicador.className = 'indicador-opcion-pedido';
             const icono = document.createElement('span');
             icono.className = 'icono-opcion-agregado';
             icono.setAttribute('aria-hidden', 'true');
@@ -393,7 +395,8 @@ document.addEventListener('DOMContentLoaded', () => {
             estado.className = 'estado-opcion-agregado';
             estado.textContent = 'AGREGADO ✓';
             estado.hidden = true;
-            opcion.append(texto, icono, estado);
+            indicador.append(icono, estado);
+            opcion.append(texto, indicador);
             opcion.setAttribute('aria-pressed', 'false');
             if (/fr[ií]joles/i.test(valor)) opcion.classList.add('opcion-frijoles');
             opcion.addEventListener('click', () => {
@@ -509,6 +512,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const textoOpcion = document.createElement('span');
             textoOpcion.className = 'texto-opcion-pedido';
             textoOpcion.textContent = texto;
+            const indicadorOpcion = document.createElement('span');
+            indicadorOpcion.className = 'indicador-opcion-pedido';
             const iconoOpcion = document.createElement('span');
             iconoOpcion.className = 'icono-opcion-agregado';
             iconoOpcion.setAttribute('aria-hidden', 'true');
@@ -517,7 +522,8 @@ document.addEventListener('DOMContentLoaded', () => {
             estadoOpcion.className = 'estado-opcion-agregado';
             estadoOpcion.textContent = 'AGREGADO ✓';
             estadoOpcion.hidden = true;
-            opcion.append(textoOpcion, iconoOpcion, estadoOpcion);
+            indicadorOpcion.append(iconoOpcion, estadoOpcion);
+            opcion.append(textoOpcion, indicadorOpcion);
             opcion.setAttribute('aria-pressed', 'false');
             opcion.addEventListener('click', () => {
                 const yaElegida = opcion.getAttribute('aria-pressed') === 'true';
