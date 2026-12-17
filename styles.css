@@ -13532,3 +13532,172 @@ img,
         animation: none !important;
     }
 }
+
+
+/* SELLO DORADO CHAMPAÑA — estado de selección unificado.
+   Se aplica a Almuerzos, Especial del día, sabores y preparación de Jugos.
+   El estado activo resalta la opción sin convertir toda la tarjeta en dorada. */
+.icono-mas-seleccion,
+.icono-opcion-agregado {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border: 1px solid #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.62), 0 2px 6px rgba(0,0,0,.22) !important;
+}
+.icono-opcion-agregado {
+    display: inline-flex !important;
+    flex: 0 0 27px !important;
+    width: 27px !important;
+    min-width: 27px !important;
+    height: 27px !important;
+    min-height: 27px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+}
+.estado-opcion-agregado,
+.estado-almuerzo-agregado {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: max-content !important;
+    max-width: 100% !important;
+    padding: 5px 10px !important;
+    border: 1px solid #D8A65F !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    letter-spacing: .65px !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+    text-shadow: none !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.62), 0 2px 6px rgba(0,0,0,.2) !important;
+    animation: sello-dorado-aparece .28s ease-out both !important;
+}
+.estado-opcion-agregado[hidden],
+.estado-almuerzo-agregado[hidden] {
+    display: none !important;
+}
+@keyframes sello-dorado-aparece {
+    from { opacity: 0; transform: translateY(3px) scale(.94); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Botones de sopa/crema y jugo/bebida: + inicial y sello al seleccionar. */
+.grupo-opciones-pedido .opcion-pedido-boton {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px 9px !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton .texto-opcion-pedido {
+    flex: 0 1 auto !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.opcion-agregada,
+#jugos .opciones-preparacion-jugo > button.opcion-agregada {
+    border-color: #D8A65F !important;
+    background: linear-gradient(145deg, #39291B 0%, #24180F 58%, #17100B 100%) !important;
+    color: #FFF0D2 !important;
+    -webkit-text-fill-color: #FFF0D2 !important;
+    box-shadow: inset 0 1px 0 rgba(255,235,190,.18), 0 0 0 1px rgba(216,166,95,.22), 0 0 12px rgba(216,166,95,.18) !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .texto-opcion-pedido,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.opcion-agregada .texto-sabor-jugo,
+#jugos .opciones-preparacion-jugo > button.opcion-agregada .texto-opcion-pedido {
+    color: #FFF0D2 !important;
+    -webkit-text-fill-color: #FFF0D2 !important;
+    font-weight: 800 !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .icono-mas-jugo,
+#jugos .opciones-preparacion-jugo > button.opcion-agregada .icono-opcion-agregado {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border-color: #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+}
+.grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .estado-opcion-agregado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.opcion-agregada .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-agregada .estado-opcion-agregado {
+    flex: 0 0 auto !important;
+}
+
+/* Sabores de jugo: mantener el formato rectangular y mostrar el sello debajo. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    row-gap: 6px !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .estado-opcion-agregado {
+    flex-basis: 100% !important;
+    margin: 1px auto 0 !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    border-color: #D8A65F !important;
+    background: linear-gradient(145deg, #39291B 0%, #24180F 58%, #17100B 100%) !important;
+    color: #FFF0D2 !important;
+    -webkit-text-fill-color: #FFF0D2 !important;
+    box-shadow: inset 0 1px 0 rgba(255,235,190,.18), 0 0 0 1px rgba(216,166,95,.22), 0 0 12px rgba(216,166,95,.18) !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .texto-sabor-jugo {
+    color: #FFF0D2 !important;
+    -webkit-text-fill-color: #FFF0D2 !important;
+    font-weight: 800 !important;
+}
+
+/* Preparación de jugos: mismo + y sello AGREGADO ✓ que los demás selectores. */
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px 9px !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .estado-opcion-agregado {
+    flex-basis: 100% !important;
+    margin: 1px auto 0 !important;
+}
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo[aria-pressed="true"] {
+    border-color: #D8A65F !important;
+    background: linear-gradient(145deg, #39291B 0%, #24180F 58%, #17100B 100%) !important;
+    color: #FFF0D2 !important;
+    -webkit-text-fill-color: #FFF0D2 !important;
+    box-shadow: inset 0 1px 0 rgba(255,235,190,.18), 0 0 0 1px rgba(216,166,95,.22), 0 0 12px rgba(216,166,95,.18) !important;
+}
+
+/* Tarjetas de Almuerzos: el + pasa a ✓ y aparece el mismo sello champaña. */
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .estado-almuerzo-agregado {
+    position: absolute !important;
+    top: 50% !important;
+    right: 62px !important;
+    transform: translateY(-50%) !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > .icono-mas-almuerzo {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border-color: #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+}
+@media (max-width: 420px) {
+    #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .estado-almuerzo-agregado {
+        right: 58px !important;
+        padding: 4px 7px !important;
+        font-size: 9px !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .estado-opcion-agregado,
+    .estado-almuerzo-agregado {
+        animation: none !important;
+    }
+}
