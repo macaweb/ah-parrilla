@@ -14574,3 +14574,47 @@ img,
         max-width: 92px !important;
     }
 }
+
+
+/* MÓVIL — sabores de jugo en dos columnas con los + alineados al borde derecho. */
+@media (max-width: 799px) {
+    #jugos .sabores-jugos .lista-sabores {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+        justify-content: stretch !important;
+        gap: 9px !important;
+        width: 100% !important;
+    }
+
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo {
+        box-sizing: border-box !important;
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 34px !important;
+        align-items: center !important;
+        justify-content: stretch !important;
+        justify-items: stretch !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 44px !important;
+        padding: 6px 8px !important;
+        gap: 7px !important;
+    }
+
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .texto-sabor-jugo {
+        display: block !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+        font-size: clamp(11px, 3.3vw, 13px) !important;
+    }
+
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo {
+        justify-self: end !important;
+        flex: none !important;
+        width: 30px !important;
+        min-width: 30px !important;
+        height: 30px !important;
+    }
+}
