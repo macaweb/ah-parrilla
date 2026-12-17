@@ -340,7 +340,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         }
                         clearTimeout(icono._temporizadorChulo);
                         icono.classList.remove('icono-seleccion-expirada');
-                        icono.textContent = activo ? '✓' : '+';
+                        icono.textContent = '+';
+                        icono.classList.toggle('icono-confirmacion-activa', activo);
                         icono.setAttribute('aria-pressed', String(activo));
                         icono.setAttribute('aria-label', (activo ? 'Quitar selección de ' : 'Seleccionar almuerzo: ') + (item.querySelector('h3')?.textContent.trim() || titulo));
                         if (activo) {
@@ -408,7 +409,7 @@ document.addEventListener('DOMContentLoaded', () => {
             icono.textContent = '+';
             const estado = document.createElement('span');
             estado.className = 'estado-opcion-agregado';
-            estado.textContent = mostrarEstadoAgregado ? 'AGREGADO' : 'AGREGADO ✓';
+            estado.textContent = 'AGREGADO ✓';
             estado.hidden = true;
             indicador.append(icono, estado);
             opcion.append(texto, indicador);
@@ -427,12 +428,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         icono.classList.remove('icono-seleccion-expirada');
                         // En los acompañamientos de Almuerzos, el + permanece:
                         // la confirmación se comunica únicamente con el aviso temporal.
-                        icono.textContent = mostrarEstadoAgregado ? '+' : (activa ? '✓' : '+');
-                        if (activa && !mostrarEstadoAgregado) {
-                            icono._temporizadorChulo = setTimeout(() => {
-                                if (boton.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
-                            }, 5000);
-                        }
+                        icono.textContent = '+';
+                        icono.classList.toggle('icono-confirmacion-activa', activa);
                     }
                     const estado = boton.querySelector('.estado-opcion-agregado');
                     if (estado) {
@@ -570,7 +567,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = b.querySelector('.icono-opcion-agregado');
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
-                        icono.textContent = activa ? '✓' : '+';
+                        icono.textContent = '+';
+                        icono.classList.toggle('icono-confirmacion-activa', activa);
                         if (activa) {
                             icono._temporizadorChulo = setTimeout(() => {
                                 if (b.getAttribute('aria-pressed') === 'true') {
