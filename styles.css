@@ -13275,3 +13275,13 @@ img,
     62% { transform: translateY(1px) scale(.97); }
     100% { transform: translateY(0) scale(1); }
 }
+
+
+/* NAVEGACIÓN PRINCIPAL — letras marfil cálido en botones no seleccionados.
+   PC y móvil. El estado seleccionado conserva su texto café oscuro para contraste. */
+.menu > nav.categorias > a:not(.seleccionada):not([aria-current="location"]),
+.menu > nav.categorias > a:not(.seleccionada):not([aria-current="location"]):hover,
+.menu > nav.categorias > a:not(.seleccionada):not([aria-current="location"]):focus {
+    color: #F1E5D2 !important;
+    -webkit-text-fill-color: #F1E5D2 !important;
+}
