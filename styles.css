@@ -14046,3 +14046,14 @@ img,
         width: 88px !important;
     }
 }
+
+
+/* Tras 5 segundos, el + recupera su apariencia original aunque la opción siga seleccionada. */
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > .icono-mas-almuerzo.icono-seleccion-expirada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .icono-mas-jugo.icono-seleccion-expirada {
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    border: 1px solid #e5a93b !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+}
