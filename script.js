@@ -614,10 +614,14 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = b.querySelector('.icono-mas-jugo');
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
+                        icono.classList.remove('icono-seleccion-expirada');
                         icono.textContent = activo ? '✓' : '+';
                         if (activo) {
                             icono._temporizadorChulo = setTimeout(() => {
-                                if (b.getAttribute('aria-pressed') === 'true') icono.textContent = '+';
+                                if (b.getAttribute('aria-pressed') === 'true') {
+                                    icono.textContent = '+';
+                                    icono.classList.add('icono-seleccion-expirada');
+                                }
                             }, 5000);
                         }
                     }
