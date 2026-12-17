@@ -409,7 +409,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = boton.querySelector('.icono-opcion-agregado');
                     if (icono) icono.textContent = activa ? '✓' : '+';
                     const estado = boton.querySelector('.estado-opcion-agregado');
-                    if (estado) estado.hidden = !activa;
+                    if (estado) {
+                        clearTimeout(boton._temporizadorEstadoAgregado);
+                        estado.hidden = !activa;
+                        if (activa) {
+                            boton._temporizadorEstadoAgregado = setTimeout(() => {
+                                estado.hidden = true;
+                            }, 5000);
+                        }
+                    }
                 });
                 botones.classList.remove('falta-seleccion');
             });
@@ -536,7 +544,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     const icono = b.querySelector('.icono-opcion-agregado');
                     if (icono) icono.textContent = activa ? '✓' : '+';
                     const estado = b.querySelector('.estado-opcion-agregado');
-                    if (estado) estado.hidden = !activa;
+                    if (estado) {
+                        clearTimeout(b._temporizadorEstadoAgregado);
+                        estado.hidden = !activa;
+                        if (activa) {
+                            b._temporizadorEstadoAgregado = setTimeout(() => {
+                                estado.hidden = true;
+                            }, 5000);
+                        }
+                    }
                 });
                 opcionesPreparacion.classList.remove('falta-seleccion');
             });
