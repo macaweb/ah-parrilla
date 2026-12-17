@@ -14057,3 +14057,29 @@ img,
     -webkit-text-fill-color: #1b1008 !important;
     box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
 }
+
+
+/* ICONOS + — tamaño compacto y uniforme en toda la página.
+   Naranja: todos los botones de selección quedan iguales entre sí.
+   Dorado: todos los indicadores de opciones comparten un tamaño menor. */
+.boton-agregar.boton-agregar-icono,
+.icono-mas-seleccion,
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .icono-mas-almuerzo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo {
+    box-sizing: border-box !important;
+    flex-basis: 34px !important;
+    width: 34px !important;
+    min-width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    font-size: 22px !important;
+}
+.icono-opcion-agregado {
+    box-sizing: border-box !important;
+    flex: 0 0 24px !important;
+    width: 24px !important;
+    min-width: 24px !important;
+    height: 24px !important;
+    min-height: 24px !important;
+    font-size: 16px !important;
+}
