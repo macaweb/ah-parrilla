@@ -14135,3 +14135,20 @@ img,
     -webkit-text-fill-color: #1b1008 !important;
     box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
 }
+
+
+/* RESTAURAR COLOR ORIGINAL DEL + DESPUÉS DE LA CONFIRMACIÓN.
+   El estado de selección/pedido se conserva; solo vuelve el icono naranja AH Parrilla. */
+#almuerzos .lista-platos .plato-listado.almuerzo-elegido > .icono-mas-almuerzo.icono-seleccion-expirada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] > .icono-mas-jugo.icono-seleccion-expirada,
+.boton-agregar.boton-agregar-icono.icono-seleccion-expirada {
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    background-color: #e5a93b !important;
+    border: 1px solid #e5a93b !important;
+    border-color: #e5a93b !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+    text-shadow: none !important;
+    filter: none !important;
+}
