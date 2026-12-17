@@ -333,6 +333,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     item.classList.toggle('almuerzo-elegido', activo);
                     const icono = item.querySelector('.icono-mas-almuerzo');
                     if (icono) {
+                        if (activo) mostrarAvisoAgregado(icono);
+                        else {
+                            clearTimeout(icono._temporizadorAvisoAgregado);
+                            icono.classList.remove('mostrar-agregado-temporal');
+                        }
                         clearTimeout(icono._temporizadorChulo);
                         icono.classList.remove('icono-seleccion-expirada');
                         icono.textContent = activo ? '✓' : '+';
@@ -613,6 +618,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     b.setAttribute('aria-pressed', String(activo));
                     const icono = b.querySelector('.icono-mas-jugo');
                     if (icono) {
+                        if (activo) mostrarAvisoAgregado(icono);
+                        else {
+                            clearTimeout(icono._temporizadorAvisoAgregado);
+                            icono.classList.remove('mostrar-agregado-temporal');
+                        }
                         clearTimeout(icono._temporizadorChulo);
                         icono.classList.remove('icono-seleccion-expirada');
                         icono.textContent = activo ? '✓' : '+';
@@ -864,8 +874,19 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.selector-especial select, #almuerzos .selector-almuerzos select, .formulario-pedido select[name="metodo_pago"]')
         .forEach(personalizarDesplegable);
 
+    function mostrarAvisoAgregado(elemento) {
+        clearTimeout(elemento._temporizadorAvisoAgregado);
+        elemento.classList.remove('mostrar-agregado-temporal');
+        void elemento.offsetWidth;
+        elemento.classList.add('mostrar-agregado-temporal');
+        elemento._temporizadorAvisoAgregado = setTimeout(() => {
+            elemento.classList.remove('mostrar-agregado-temporal');
+        }, 5000);
+    }
+
     function confirmarAgregado(boton) {
         const textoOriginal = boton.dataset.textoOriginal || boton.textContent;
+        if (boton.classList.contains('boton-agregar-icono')) mostrarAvisoAgregado(boton);
         boton.dataset.textoOriginal = textoOriginal;
         const esBotonIcono = boton.classList.contains('boton-agregar-icono');
         const esBotonEspecialOAlmuerzo = boton.id === 'agregar-menu-especial' || boton.classList.contains('boton-agregar-almuerzo');
