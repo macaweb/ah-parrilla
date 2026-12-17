@@ -14083,3 +14083,55 @@ img,
     min-height: 24px !important;
     font-size: 16px !important;
 }
+
+
+/* AVISO AGREGADO UNIFICADO — naranja AH Parrilla, superpuesto y sin alterar medidas.
+   Se aplica a todos los iconos + de productos, almuerzos y sabores; los selectores
+   reutilizan su etiqueta existente con la misma apariencia. */
+.boton-agregar.boton-agregar-icono,
+.icono-mas-seleccion {
+    position: relative !important;
+    overflow: visible !important;
+}
+.mostrar-agregado-temporal::after {
+    content: "AGREGADO ✓";
+    position: absolute !important;
+    top: 50% !important;
+    right: calc(100% + 8px) !important;
+    z-index: 50 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: max-content !important;
+    min-width: 88px !important;
+    height: 30px !important;
+    box-sizing: border-box !important;
+    padding: 0 9px !important;
+    border: 1px solid #e5a93b !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+    font-family: inherit !important;
+    font-size: 9px !important;
+    font-weight: 900 !important;
+    letter-spacing: .35px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    text-shadow: none !important;
+    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+    pointer-events: none !important;
+    transform: translateY(-50%) !important;
+    animation: sello-dorado-aparece .22s ease-out both !important;
+}
+/* Las opciones de sopa, bebida y preparación conservan su espacio fijo:
+   el sello queda encima del + y no entra al flujo del botón. */
+.estado-opcion-agregado,
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable > .estado-almuerzo-agregado {
+    border: 1px solid #e5a93b !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+}
