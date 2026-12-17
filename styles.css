@@ -13494,3 +13494,34 @@ img,
 #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido {
     outline: none !important;
 }
+
+
+/* Estado seleccionado neutro: solo el icono cambia a ✓.
+   Se restaura el acabado oscuro original de las tarjetas y sabores. */
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido {
+    background: linear-gradient(135deg, #1B120C, #100C09) !important;
+    border: 1px solid #49301F !important;
+    border-left: 3px solid var(--naranja) !important;
+    color: var(--blanco) !important;
+    box-shadow: 0 2px 7px rgba(0,0,0,.2) !important;
+    transform: none !important;
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido h3,
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido p,
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable.almuerzo-elegido > strong {
+    color: var(--blanco) !important;
+    text-shadow: none !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo.seleccionada,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
+    background: linear-gradient(145deg, #382316 0%, #24170f 48%, #100b08 100%) !important;
+    border: 1px solid #725033 !important;
+    border-left: 3px solid #d9822b !important;
+    border-bottom: 3px solid #080503 !important;
+    color: #fff0d2 !important;
+    -webkit-text-fill-color: #fff0d2 !important;
+    box-shadow: inset 0 1px 0 rgba(255,220,170,.13), 0 3px 0 #080503, 0 5px 9px rgba(0,0,0,.38) !important;
+    text-shadow: 0 1px 1px rgba(0,0,0,.65) !important;
+    transform: none !important;
+}
