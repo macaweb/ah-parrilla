@@ -322,6 +322,11 @@ document.addEventListener('DOMContentLoaded', () => {
             plato.setAttribute('role', 'button');
             plato.setAttribute('tabindex', '0');
             plato.setAttribute('aria-label', 'Seleccionar almuerzo: ' + titulo);
+            const iconoSeleccionAlmuerzo = document.createElement('span');
+            iconoSeleccionAlmuerzo.className = 'icono-mas-seleccion icono-mas-almuerzo';
+            iconoSeleccionAlmuerzo.setAttribute('aria-hidden', 'true');
+            iconoSeleccionAlmuerzo.textContent = '+';
+            plato.appendChild(iconoSeleccionAlmuerzo);
             const seleccionarAlmuerzo = () => {
                 almuerzoElegido = { titulo, precio, elemento: plato };
                 seccion.querySelectorAll('.plato-listado.almuerzo-seleccionable').forEach(item => {
@@ -504,7 +509,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const botonSabor = document.createElement('button');
             botonSabor.type = 'button';
             botonSabor.className = 'boton-sabor-jugo opcion-pedido-boton';
-            botonSabor.textContent = sabor;
+            const textoSabor = document.createElement('span');
+            textoSabor.className = 'texto-sabor-jugo';
+            textoSabor.textContent = sabor;
+            const iconoMasSabor = document.createElement('span');
+            iconoMasSabor.className = 'icono-mas-seleccion icono-mas-jugo';
+            iconoMasSabor.setAttribute('aria-hidden', 'true');
+            iconoMasSabor.textContent = '+';
+            botonSabor.append(textoSabor, iconoMasSabor);
             botonSabor.setAttribute('aria-pressed', 'false');
             botonSabor.addEventListener('click', () => {
                 saborElegido = sabor;
