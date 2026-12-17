@@ -13248,3 +13248,30 @@ img,
     transform: scale(1.035) !important;
     z-index: 2 !important;
 }
+
+/* ESPECIAL DEL DÍA — respuesta táctil y rebote del botón Agregar.
+   Conserva intactos sus colores, dimensiones y funcionamiento. */
+.especial-dia .selector-especial #agregar-menu-especial {
+    transition: transform .22s cubic-bezier(.2,.8,.2,1), filter .22s ease, box-shadow .22s ease !important;
+    transform: translateZ(0);
+    -webkit-tap-highlight-color: transparent;
+}
+@media (hover: hover) and (pointer: fine) {
+    .especial-dia .selector-especial #agregar-menu-especial:hover {
+        transform: translateY(-3px) scale(1.035) !important;
+        filter: brightness(1.09) !important;
+    }
+}
+.especial-dia .selector-especial #agregar-menu-especial:active {
+    transform: translateY(1px) scale(.95) !important;
+    filter: brightness(1.12) !important;
+}
+.especial-dia .selector-especial #agregar-menu-especial.confirmacion-agregado {
+    animation: rebote-agregar-especial .55s cubic-bezier(.2,.8,.25,1) !important;
+}
+@keyframes rebote-agregar-especial {
+    0% { transform: scale(1); }
+    32% { transform: translateY(-5px) scale(1.09); }
+    62% { transform: translateY(1px) scale(.97); }
+    100% { transform: translateY(0) scale(1); }
+}
