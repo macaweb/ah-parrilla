@@ -14656,11 +14656,11 @@ img,
     min-height: 24px !important;
     font-size: 16px !important;
     transform: translateY(-50%) !important;
-    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
-    border: 1px solid #e5a93b !important;
-    color: #1b1008 !important;
-    -webkit-text-fill-color: #1b1008 !important;
-    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border: 1px solid #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    box-shadow: 0 3px 9px rgba(216,166,95,.24) !important;
 }
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
 .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
@@ -14675,17 +14675,17 @@ img,
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    border: 1px solid #e5a93b !important;
+    border: 1px solid #D8A65F !important;
     border-radius: 999px !important;
-    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
-    color: #1b1008 !important;
-    -webkit-text-fill-color: #1b1008 !important;
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
     font-size: 9px !important;
     font-weight: 900 !important;
     letter-spacing: .35px !important;
     line-height: 1 !important;
     white-space: nowrap !important;
-    box-shadow: 0 3px 9px rgba(211,84,0,.2) !important;
+    box-shadow: 0 3px 9px rgba(216,166,95,.24) !important;
 }
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden],
 .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden],
