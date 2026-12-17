@@ -13701,3 +13701,36 @@ img,
         animation: none !important;
     }
 }
+
+
+/* Prioridad final del sello champaña sobre los estilos antiguos de Almuerzos. */
+#almuerzos .selector-almuerzos .opcion-pedido-boton.opcion-agregada {
+    border: 1px solid #D8A65F !important;
+    color: #FFF0D2 !important;
+    background: linear-gradient(145deg, #39291B 0%, #24180F 58%, #17100B 100%) !important;
+    box-shadow: inset 0 1px 0 rgba(255,235,190,.18), 0 0 0 1px rgba(216,166,95,.22), 0 0 12px rgba(216,166,95,.18) !important;
+    text-shadow: none !important;
+    transform: none !important;
+}
+#almuerzos .selector-almuerzos .estado-opcion-agregado {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: max-content !important;
+    padding: 5px 10px !important;
+    border: 1px solid #D8A65F !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    letter-spacing: .65px !important;
+    line-height: 1.1 !important;
+    text-shadow: none !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.62), 0 2px 6px rgba(0,0,0,.2) !important;
+    animation: sello-dorado-aparece .28s ease-out both !important;
+}
+#almuerzos .selector-almuerzos .estado-opcion-agregado[hidden] {
+    display: none !important;
+}
