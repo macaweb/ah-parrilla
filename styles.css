@@ -14232,3 +14232,105 @@ img,
         width: 88px !important;
     }
 }
+
+
+/* AJUSTE PRECISO — Almuerzos y preparación de Jugos igualan las medidas
+   actuales del Especial del día. El selector de Especial no se modifica. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 42px !important;
+    max-height: none !important;
+    padding: 9px 112px 9px 14px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+}
+
+/* El indicador + / AGREGADO queda centrado dentro de su espacio fijo. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+    position: absolute !important;
+    top: 50% !important;
+    right: 9px !important;
+    width: 94px !important;
+    height: 34px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transform: translateY(-50%) !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
+    position: absolute !important;
+    top: 50% !important;
+    right: 0 !important;
+    left: auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transform: translateY(-50%) !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    position: absolute !important;
+    inset: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 34px !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
+    font-size: 9px !important;
+    white-space: nowrap !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden],
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
+    display: none !important;
+}
+
+/* En móvil se conserva la misma proporción que el Especial del día. */
+@media (max-width: 420px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada {
+        padding-right: 102px !important;
+        padding-left: 10px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+        right: 6px !important;
+        width: 88px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        font-size: 8px !important;
+        letter-spacing: .1px !important;
+    }
+}
+@media (max-width: 380px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada {
+        min-height: 54px !important;
+    }
+}
