@@ -360,7 +360,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Selectores visuales por botones para almuerzos y especial del día.
-    const crearGrupoOpciones = (contenedor, titulo, valores) => {
+    const crearGrupoOpciones = (contenedor, titulo, valores, mostrarEstadoAgregado = false) => {
         const grupo = document.createElement('div');
         grupo.className = 'grupo-opciones-pedido';
         const encabezado = document.createElement('h4');
@@ -382,15 +382,31 @@ document.addEventListener('DOMContentLoaded', () => {
             const opcion = document.createElement('button');
             opcion.type = 'button';
             opcion.className = 'opcion-pedido-boton';
-            opcion.textContent = valor;
+            if (mostrarEstadoAgregado) {
+                const texto = document.createElement('span');
+                texto.className = 'texto-opcion-pedido';
+                texto.textContent = valor;
+                const estado = document.createElement('span');
+                estado.className = 'estado-opcion-agregado';
+                estado.textContent = '🔥 AGREGADO 🔥';
+                estado.hidden = true;
+                opcion.append(texto, estado);
+            } else {
+                opcion.textContent = valor;
+            }
             opcion.setAttribute('aria-pressed', 'false');
             if (/fr[ií]joles/i.test(valor)) opcion.classList.add('opcion-frijoles');
             opcion.addEventListener('click', () => {
-                elegido = valor;
+                elegido = elegido === valor ? '' : valor;
                 botones.querySelectorAll('.opcion-pedido-boton').forEach(boton => {
-                    const activa = boton === opcion;
+                    const activa = boton.querySelector('.texto-opcion-pedido')
+                        ? boton.querySelector('.texto-opcion-pedido').textContent === elegido && Boolean(elegido)
+                        : boton === opcion && Boolean(elegido);
                     boton.classList.toggle('seleccionada', activa);
+                    boton.classList.toggle('opcion-agregada', mostrarEstadoAgregado && activa);
                     boton.setAttribute('aria-pressed', String(activa));
+                    const estado = boton.querySelector('.estado-opcion-agregado');
+                    if (estado) estado.hidden = !activa;
                 });
                 botones.classList.remove('falta-seleccion');
             });
@@ -439,8 +455,8 @@ document.addEventListener('DOMContentLoaded', () => {
         grupoSopas.className = 'grupo-opciones-contenedor grupo-sopas-acompanamiento';
         const grupoBebidas = document.createElement('div');
         grupoBebidas.className = 'grupo-opciones-contenedor grupo-bebidas-acompanamiento';
-        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasAlmuerzos);
-        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasAlmuerzos);
+        const selectorSopas = crearGrupoOpciones(grupoSopas, 'Sopa o crema', opcionesSopasAlmuerzos, true);
+        const selectorBebidas = crearGrupoOpciones(grupoBebidas, 'Jugo o bebida', opcionesBebidasAlmuerzos, true);
 
         const botonAgregarAlmuerzo = document.createElement('button');
         botonAgregarAlmuerzo.type = 'button';
