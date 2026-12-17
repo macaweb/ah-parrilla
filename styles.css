@@ -13285,3 +13285,22 @@ img,
     color: #F1E5D2 !important;
     -webkit-text-fill-color: #F1E5D2 !important;
 }
+
+
+/* CORRECCIÓN MÓVIL — forzar marfil cálido en las letras de navegación.
+   Se limita a los seis botones de categorías en pantallas pequeñas. */
+@media (max-width: 799px) {
+    .menu > nav.categorias > a,
+    .menu > nav.categorias > a:hover,
+    .menu > nav.categorias > a:active,
+    .menu > nav.categorias > a:focus,
+    .menu > nav.categorias > a:focus-visible {
+        color: #F1E5D2 !important;
+        -webkit-text-fill-color: #F1E5D2 !important;
+    }
+    .menu > nav.categorias > a.seleccionada,
+    .menu > nav.categorias > a[aria-current="location"] {
+        color: #241105 !important;
+        -webkit-text-fill-color: #241105 !important;
+    }
+}
