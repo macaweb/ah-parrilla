@@ -14152,3 +14152,83 @@ img,
     text-shadow: none !important;
     filter: none !important;
 }
+
+
+/* ALMUERZOS — confirmar sin agrandar el recuadro ni mostrar un chulo.
+   El + permanece en su sitio y AGREGADO aparece superpuesto durante 5 segundos. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    box-sizing: border-box !important;
+    height: 58px !important;
+    min-height: 58px !important;
+    max-height: 58px !important;
+    padding: 12px 112px 12px 13px !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+    transform: none !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton::before {
+    flex: 0 0 7px !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido {
+    display: block !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido {
+    position: absolute !important;
+    top: 50% !important;
+    right: 9px !important;
+    width: 94px !important;
+    height: 34px !important;
+    transform: translateY(-50%) !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado {
+    inset: 0 0 0 auto !important;
+    left: auto !important;
+    right: 0 !important;
+    transform: none !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado {
+    position: absolute !important;
+    inset: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 34px !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
+    font-size: 9px !important;
+    white-space: nowrap !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
+    display: none !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado {
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    border-color: #e5a93b !important;
+    color: #1b1008 !important;
+    -webkit-text-fill-color: #1b1008 !important;
+}
+@media (max-width: 420px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada {
+        padding-right: 102px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido {
+        right: 6px !important;
+        width: 88px !important;
+    }
+}
