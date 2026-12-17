@@ -13401,3 +13401,15 @@ img,
 @media (prefers-reduced-motion: reduce) {
     .icono-mas-seleccion { transition: none !important; }
 }
+
+
+/* Corrección de centrado: conserva la posición vertical del + de Almuerzos
+   también durante hover y pulsación. */
+@media (hover: hover) and (pointer: fine) {
+    #almuerzos .lista-platos .plato-listado.almuerzo-seleccionable:hover > .icono-mas-almuerzo {
+        transform: translateY(-50%) scale(1.045) !important;
+    }
+}
+#almuerzos .lista-platos .plato-listado.almuerzo-seleccionable:active > .icono-mas-almuerzo {
+    transform: translateY(-50%) scale(.92) !important;
+}
