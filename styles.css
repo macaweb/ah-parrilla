@@ -7822,12 +7822,10 @@ a:focus-visible {
     box-shadow: 0 5px 16px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.55) !important;
     transform: translateY(-2px);
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada::before,
 .selector-especial .opcion-pedido-boton.seleccionada::before {
     background: #49341d;
     box-shadow: 0 0 0 3px rgba(73,52,29,.12);
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada::after,
 .selector-especial .opcion-pedido-boton.seleccionada::after {
     content: "✓";
     display: flex;
@@ -12803,35 +12801,6 @@ img,
     }
 }
 
-/* JUGOS NATURALES — mismo estado seleccionado naranja dorado de los almuerzos.
-   Conserva tamaño, distribución y estilo oscuro cuando no están seleccionados. */
-#jugos .lista-sabores > button.boton-sabor-jugo {
-    transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease !important;
-}
-#jugos .lista-sabores > button.boton-sabor-jugo.seleccionado,
-#jugos .lista-sabores > button.boton-sabor-jugo[aria-pressed="true"] {
-    background: linear-gradient(135deg, #ffd27a 0%, #f5a638 52%, #e77a1d 100%) !important;
-    border-color: #ffca69 !important;
-    border-left-color: #c85a0b !important;
-    color: #2b1808 !important;
-    text-shadow: 0 1px 0 rgba(255,255,255,.28) !important;
-    box-shadow:
-        inset 0 1px 0 rgba(255,255,255,.58),
-        inset 0 -2px 0 rgba(137,65,9,.18),
-        0 3px 0 #a94b10,
-        0 7px 16px rgba(0,0,0,.32),
-        0 0 0 2px rgba(255,183,75,.2) !important;
-    transform: scale(1.025) !important;
-    transform-origin: center center !important;
-    position: relative !important;
-    z-index: 2 !important;
-}
-@media (prefers-reduced-motion: reduce) {
-    #jugos .lista-sabores > button.boton-sabor-jugo {
-        transition: none !important;
-    }
-}
-
 /* JUGOS NATURALES — acabado normal idéntico a los botones de Almuerzos.
    Aplica solo cuando el sabor no está seleccionado; conserva el degradado naranja dorado al elegir. */
 #jugos .lista-sabores > button.boton-sabor-jugo:not(.seleccionado):not([aria-pressed="true"]) {
@@ -13043,11 +13012,8 @@ img,
 }
 
 
-/* SELECCIÓN DORADO CHAMPAÑA — misma gama de la navegación lateral.
-   Aplica en Almuerzos, Especial del día y preparación En agua / En leche.
-   Se fuerza el color del texto para conservar el contraste al seleccionar,
-   tanto en móvil como en escritorio, sin alterar tamaños ni distribución. */
-.selector-almuerzos .opcion-pedido-boton.seleccionada,
+/* SELECCIÓN DORADO CHAMPAÑA — Especial del día y preparación En agua / En leche.
+   Se conserva el contraste y el estilo de esos selectores. */
 .selector-especial .opcion-pedido-boton.seleccionada,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionado,
@@ -13105,13 +13071,8 @@ img,
     content: none !important;
     display: none !important;
 }
-.selector-almuerzos .opcion-pedido-boton.seleccionada,
 .selector-especial .opcion-pedido-boton.seleccionada,
-.selector-almuerzos .opcion-pedido-boton[aria-pressed="true"],
 .selector-especial .opcion-pedido-boton[aria-pressed="true"],
-#jugos .sabores-jugos .boton-sabor-jugo.seleccionada,
-#jugos .sabores-jugos .boton-sabor-jugo.seleccionado,
-#jugos .sabores-jugos .boton-sabor-jugo[aria-pressed="true"],
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada,
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionado,
 #jugos .opciones-preparacion-jugo .opcion-preparacion-jugo[aria-pressed="true"] {
@@ -13228,25 +13189,6 @@ img,
 }
 #almuerzos .selector-almuerzos > .aviso-plato-almuerzo[hidden] {
     display: none !important;
-}
-
-/* ALMUERZOS Y SABORES DE JUGOS — dorado miel coordinado con
-   En agua / En leche y los selectores de Sopa o crema / Jugo o bebida.
-   Solo cambia el estado seleccionado; no modifica Agregar ni Especial. */
-#almuerzos .selector-almuerzos .opcion-pedido-boton.seleccionada,
-#almuerzos .selector-almuerzos .opcion-pedido-boton.seleccionado,
-#almuerzos .selector-almuerzos .opcion-pedido-boton[aria-pressed="true"],
-#jugos .sabores-jugos .boton-sabor-jugo.seleccionada,
-#jugos .sabores-jugos .boton-sabor-jugo.seleccionado,
-#jugos .sabores-jugos .boton-sabor-jugo[aria-pressed="true"] {
-    border-color: #DDB65D !important;
-    background: linear-gradient(110deg, #F2D17A 0%, #E0B85D 54%, #C99A45 100%) !important;
-    color: #2A190D !important;
-    -webkit-text-fill-color: #2A190D !important;
-    text-shadow: none !important;
-    box-shadow: inset 0 2px 0 rgba(255,248,225,.58), inset 0 -3px 0 rgba(112,68,28,.18), 0 5px 13px rgba(0,0,0,.25) !important;
-    transform: scale(1.035) !important;
-    z-index: 2 !important;
 }
 
 /* ESPECIAL DEL DÍA — respuesta táctil y rebote del botón Agregar.
