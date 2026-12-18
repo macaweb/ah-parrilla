@@ -15119,10 +15119,10 @@ img,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado::before {
     content: "✦" !important;
     position: absolute !important;
-    left: -8px !important;
-    top: -7px !important;
+    left: 2px !important;
+    top: 2px !important;
     color: #F6D99F !important;
-    font-size: 10px !important;
+    font-size: 8px !important;
     line-height: 1 !important;
     text-shadow: 0 0 5px rgba(246,217,159,.95), 0 0 10px rgba(216,166,95,.7) !important;
     pointer-events: none !important;
@@ -15133,10 +15133,10 @@ img,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado::after {
     content: "✧" !important;
     position: absolute !important;
-    right: -8px !important;
-    bottom: -6px !important;
+    right: 2px !important;
+    bottom: 2px !important;
     color: #EBC47F !important;
-    font-size: 11px !important;
+    font-size: 9px !important;
     line-height: 1 !important;
     text-shadow: 0 0 5px rgba(246,217,159,.95), 0 0 10px rgba(216,166,95,.7) !important;
     pointer-events: none !important;
