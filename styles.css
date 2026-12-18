@@ -15160,3 +15160,12 @@ img,
         animation: none !important;
     }
 }
+
+
+/* AGREGADO ✓ — tipografía un poco más gruesa en PC y móvil, sin cambiar tamaño ni posición. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    font-weight: 700 !important;
+    -webkit-text-stroke: .15px currentColor !important;
+}
