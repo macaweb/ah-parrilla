@@ -14792,3 +14792,19 @@ img,
         font-size: 7px !important;
     }
 }
+
+
+/* Sabores de jugos al mismo nivel tipográfico que los nombres principales
+   de bebidas y platos: 15 px en móvil y 18 px en escritorio. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .texto-sabor-jugo {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+    font-weight: 800 !important;
+}
+@media (min-width: 800px) {
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo,
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .texto-sabor-jugo {
+        font-size: 18px !important;
+    }
+}
