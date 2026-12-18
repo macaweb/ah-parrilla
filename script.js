@@ -430,6 +430,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         // la confirmación se comunica únicamente con el aviso temporal.
                         icono.textContent = '+';
                         icono.classList.toggle('icono-confirmacion-activa', activa);
+                        icono.classList.remove('icono-seleccion-expirada');
                     }
                     const estado = boton.querySelector('.estado-opcion-agregado');
                     if (estado) {
@@ -438,7 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (activa) {
                             boton._temporizadorEstadoAgregado = setTimeout(() => {
                                 estado.hidden = true;
-                                icono?.classList.remove('icono-confirmacion-activa');
+                                icono?.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                             }, 5000);
                         }
                     }
@@ -586,7 +587,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (activa) {
                             b._temporizadorEstadoAgregado = setTimeout(() => {
                                 estado.hidden = true;
-                                b.querySelector('.icono-opcion-agregado')?.classList.remove('icono-confirmacion-activa');
+                                b.querySelector('.icono-opcion-agregado')?.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                             }, 5000);
                         }
                     }
