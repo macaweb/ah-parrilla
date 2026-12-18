@@ -439,6 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (activa) {
                             boton._temporizadorEstadoAgregado = setTimeout(() => {
                                 estado.hidden = true;
+                                boton.classList.remove('opcion-agregada');
                                 icono?.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                             }, 5000);
                         }
@@ -579,6 +580,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (activa) {
                             b._temporizadorEstadoAgregado = setTimeout(() => {
                                 estado.hidden = true;
+                                b.classList.remove('opcion-agregada');
                                 b.querySelector('.icono-opcion-agregado')?.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                             }, 5000);
                         }
