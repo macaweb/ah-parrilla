@@ -15169,3 +15169,39 @@ img,
     font-weight: 700 !important;
     -webkit-text-stroke: .15px currentColor !important;
 }
+
+
+/* PRUEBA VISUAL: sello AGREGADO en óvalo fino, sin fondo; conserva destellos y +. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    width: calc(100% - 10px) !important;
+    max-width: calc(100% - 10px) !important;
+    height: 26px !important;
+    min-height: 26px !important;
+    padding: 0 7px !important;
+    border: 1px solid rgba(216, 166, 95, .9) !important;
+    border-radius: 999px !important;
+    background: rgba(216, 166, 95, .045) !important;
+    color: #E7BD7D !important;
+    -webkit-text-fill-color: #E7BD7D !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    letter-spacing: .2px !important;
+    -webkit-text-stroke: .3px currentColor !important;
+    text-shadow: 0 0 5px rgba(216,166,95,.22) !important;
+}
+@media (max-width: 600px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        width: calc(100% - 6px) !important;
+        max-width: calc(100% - 6px) !important;
+        height: 23px !important;
+        min-height: 23px !important;
+        padding: 0 5px !important;
+        font-size: 8px !important;
+        letter-spacing: 0 !important;
+        -webkit-text-stroke: .25px currentColor !important;
+    }
+}
