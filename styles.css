@@ -15240,3 +15240,29 @@ img,
     display: none !important;
     visibility: hidden !important;
 }
+
+
+/* TIPOGRAFIA ESTABLE — las opciones trabajadas no engrosan la letra al seleccionarse.
+   Se conserva el zoom de selección y el cambio visual del indicador. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada {
+    font-weight: inherit !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada > .texto-opcion-pedido,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada > .texto-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.seleccionada > .texto-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada > .texto-opcion-pedido {
+    font-weight: inherit !important;
+}
