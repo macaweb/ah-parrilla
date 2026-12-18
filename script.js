@@ -429,7 +429,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         // En los acompañamientos de Almuerzos, el + permanece:
                         // la confirmación se comunica únicamente con el aviso temporal.
                         icono.textContent = '+';
-                        icono.classList.toggle('icono-confirmacion-activa', activa);
+                        icono.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                         icono.classList.remove('icono-seleccion-expirada');
                     }
                     const estado = boton.querySelector('.estado-opcion-agregado');
@@ -570,15 +570,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (icono) {
                         clearTimeout(icono._temporizadorChulo);
                         icono.textContent = '+';
-                        icono.classList.toggle('icono-confirmacion-activa', activa);
-                        if (activa) {
-                            icono._temporizadorChulo = setTimeout(() => {
-                                if (b.getAttribute('aria-pressed') === 'true') {
-                                    icono.textContent = '+';
-                                    icono.classList.add('icono-seleccion-expirada');
-                                }
-                            }, 5000);
-                        }
+                        icono.classList.remove('icono-confirmacion-activa', 'icono-seleccion-expirada');
                     }
                     const estado = b.querySelector('.estado-opcion-agregado');
                     if (estado) {
