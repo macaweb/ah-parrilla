@@ -14927,3 +14927,20 @@ img,
         padding: 0 3px !important;
     }
 }
+
+
+/* VISTA WEB — opciones de sopa, bebida y preparación de jugos a 16 px.
+   Este ajuste no modifica los tamaños ni las dimensiones en móvil. */
+@media (min-width: 601px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        font-size: 16px !important;
+    }
+
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+    .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+        font-size: 16px !important;
+    }
+}
