@@ -15218,3 +15218,26 @@ img,
     display: none !important;
     animation: none !important;
 }
+
+
+/* FIX DEFINITIVO DEL + EN SELECTORES: el icono permanece visible detrás del aviso.
+   Al ocultarse AGREGADO, el + queda libre nuevamente; no altera otros indicadores. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
+    display: inline-flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 1 !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    z-index: 2 !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden],
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado[hidden],
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
+    display: none !important;
+    visibility: hidden !important;
+}
