@@ -14808,3 +14808,80 @@ img,
         font-size: 18px !important;
     }
 }
+
+
+/* Ajuste de escala para selectores de acompañamientos y preparación.
+   Mantiene los tres grupos uniformes y subordinados al nombre del plato. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    min-height: 32px !important;
+    padding: 5px 62px 5px 10px !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+    right: 6px !important;
+    width: 50px !important;
+    height: 24px !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
+    width: 16px !important;
+    min-width: 16px !important;
+    height: 16px !important;
+    min-height: 16px !important;
+    font-size: 11px !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    height: 24px !important;
+    font-size: 7px !important;
+    padding: 0 2px !important;
+}
+@media (max-width: 600px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        min-height: 28px !important;
+        padding: 4px 56px 4px 9px !important;
+        font-size: 11px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+    .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+        font-size: 11px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+        right: 5px !important;
+        width: 44px !important;
+        height: 22px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
+        width: 15px !important;
+        min-width: 15px !important;
+        height: 15px !important;
+        min-height: 15px !important;
+        font-size: 10px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        height: 22px !important;
+        font-size: 6.5px !important;
+    }
+}
