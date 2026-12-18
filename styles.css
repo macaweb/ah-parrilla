@@ -15038,11 +15038,6 @@ img,
     overflow: hidden !important;
     animation: sello-dorado-aparece .22s ease-out both !important;
 }
-#almuerzos .selector-almuerzos .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado,
-.especial-dia .selector-especial .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado {
-    opacity: 0 !important;
-}
 @media (min-width: 601px) {
     #almuerzos .selector-almuerzos .indicador-opcion-pedido,
     .especial-dia .selector-especial .indicador-opcion-pedido,
@@ -15071,5 +15066,32 @@ img,
         font-size: 7px !important;
         letter-spacing: 0 !important;
         font-weight: 700 !important;
+    }
+}
+
+
+/* Corrección de ancho móvil para mostrar AGREGADO ✓ sin recortes. */
+@media (max-width: 600px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+        padding-right: 86px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+        right: 6px !important;
+        width: 68px !important;
+        min-width: 68px !important;
+        max-width: 68px !important;
+        height: 30px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        width: 100% !important;
+        font-size: 8px !important;
+        letter-spacing: 0 !important;
+        overflow: visible !important;
     }
 }
