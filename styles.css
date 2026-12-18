@@ -15004,3 +15004,72 @@ img,
         letter-spacing: 0 !important;
     }
 }
+
+
+/* ESTADO AGREGADO — solo sopa/bebida de Almuerzos y Especial, y preparación de Jugos.
+   Texto limpio AGREGADO ✓, sin óvalo; conserva intactos los botones + y sus dimensiones. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+.especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    box-sizing: border-box !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 2px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #D8A65F !important;
+    -webkit-text-fill-color: #D8A65F !important;
+    font-family: inherit !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: .15px !important;
+    line-height: 1 !important;
+    text-shadow: none !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    animation: sello-dorado-aparece .22s ease-out both !important;
+}
+#almuerzos .selector-almuerzos .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado,
+.especial-dia .selector-especial .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido:has(> .estado-opcion-agregado:not([hidden])) > .icono-opcion-agregado {
+    opacity: 0 !important;
+}
+@media (min-width: 601px) {
+    #almuerzos .selector-almuerzos .indicador-opcion-pedido,
+    .especial-dia .selector-especial .indicador-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+        width: 100px !important;
+        height: 42px !important;
+    }
+    #almuerzos .selector-almuerzos .indicador-opcion-pedido > .estado-opcion-agregado,
+    .especial-dia .selector-especial .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        font-size: 10px !important;
+        font-weight: 700 !important;
+        letter-spacing: .25px !important;
+    }
+}
+@media (max-width: 600px) {
+    #almuerzos .selector-almuerzos .indicador-opcion-pedido,
+    .especial-dia .selector-especial .indicador-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido {
+        width: 50px !important;
+        height: 30px !important;
+    }
+    #almuerzos .selector-almuerzos .indicador-opcion-pedido > .estado-opcion-agregado,
+    .especial-dia .selector-especial .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        font-size: 7px !important;
+        letter-spacing: 0 !important;
+        font-weight: 700 !important;
+    }
+}
