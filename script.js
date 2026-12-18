@@ -1,7 +1,7 @@
 // Navegación de categorías y pedidos por WhatsApp.
 document.addEventListener('DOMContentLoaded', () => {
     // La regla del sábado se calcula con la fecha del especial publicado.
-    const fechaEspecial = '2026-12-17';
+    const fechaEspecial = '2026-12-18';
     const [anioEspecial, mesEspecial, diaEspecial] = fechaEspecial.split('-').map(Number);
     const esSabado = new Date(anioEspecial, mesEspecial - 1, diaEspecial).getDay() === 6;
     const enlaces = [...document.querySelectorAll('.categorias a')];
@@ -463,13 +463,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // Opciones variables del día. Los sábados se conserva la regla fija de Fríjoles y Sancocho.
     const opcionesSopasAlmuerzos = esSabado
         ? ['Fríjoles', 'Sancocho']
-        : ['Fríjoles', 'Sopa de plátano', 'Crema de papa criolla'];
+        : ['Fríjoles', 'Sopa de guineo', 'Crema marinera'];
     const opcionesSopasEspecial = esSabado
         ? ['Fríjoles', 'Sancocho']
-        : ['Fríjoles', 'Sopa de plátano', 'Crema de papa criolla'];
+        : ['Fríjoles', 'Sopa de guineo', 'Crema marinera'];
     // Claro y Guarapo son permanentes; se agregan los dos jugos variables del día.
-    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de tamarindo', 'Chicha de piña'];
-    const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de tamarindo', 'Chicha de piña'];
+    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de tomate de árbol', 'Jugo de piña'];
+    const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de tomate de árbol', 'Jugo de piña'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
     const seccionAlmuerzos = document.getElementById('almuerzos');
