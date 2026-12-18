@@ -14692,12 +14692,12 @@ img,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
     display: none !important;
 }
-/* El + permanece visible también mientras la opción está seleccionada. */
+/* Mientras aparece AGREGADO ✓, el + queda oculto para no mostrarse junto al aviso. */
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
 .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada .icono-opcion-agregado {
-    opacity: 1 !important;
-    visibility: visible !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
 }
 @media (max-width: 420px) {
     #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
@@ -15098,9 +15098,7 @@ img,
 }
 
 
-/* CORRECCION DEFINITIVA DEL + Y DESTELLOS DEL AVISO AGREGADO.
-   El icono + permanece visible debajo del aviso; no se oculta por la clase
-   opcion-agregada ni por icono-confirmacion-activa. Solo el aviso lo cubre. */
+/* El + se muestra normalmente y se oculta solo durante el aviso temporal. */
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
 .especial-dia .selector-especial .grupo-opciones-pedido .indicador-opcion-pedido > .icono-opcion-agregado,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .icono-opcion-agregado {
