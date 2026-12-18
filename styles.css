@@ -14935,7 +14935,7 @@ img,
     #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
     .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
     #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
-        font-size: 18px !important;
+        font-size: 16px !important;
         min-height: 54px !important;
         padding-right: 120px !important;
     }
@@ -14943,7 +14943,7 @@ img,
     #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
     .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
     #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
-        font-size: 18px !important;
+        font-size: 16px !important;
     }
 
     #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
