@@ -14692,11 +14692,12 @@ img,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado[hidden] {
     display: none !important;
 }
+/* El + permanece visible también mientras la opción está seleccionada. */
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
 .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada .icono-opcion-agregado {
-    opacity: 0 !important;
-    visibility: hidden !important;
+    opacity: 1 !important;
+    visibility: visible !important;
 }
 @media (max-width: 420px) {
     #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido,
