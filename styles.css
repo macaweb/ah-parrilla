@@ -15242,27 +15242,25 @@ img,
 }
 
 
-/* TIPOGRAFIA ESTABLE — las opciones trabajadas no engrosan la letra al seleccionarse.
-   Se conserva el zoom de selección y el cambio visual del indicador. */
+/* TIPOGRAFÍA DE OPCIONES — mismo tipo de letra; solo aumenta un poco el grosor al seleccionar. */
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    font-family: inherit !important;
+    font-weight: 650 !important;
+}
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
-.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton,
 .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
 .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
 #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada {
-    font-weight: inherit !important;
+    font-family: inherit !important;
+    font-weight: 750 !important;
 }
 #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
-#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada > .texto-opcion-pedido,
-#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada > .texto-opcion-pedido,
 .especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
-.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.seleccionada > .texto-opcion-pedido,
-.especial-dia .selector-especial .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada > .texto-opcion-pedido,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada > .texto-opcion-pedido,
-#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada > .texto-opcion-pedido {
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+    font-family: inherit !important;
     font-weight: inherit !important;
 }
