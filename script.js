@@ -1,9 +1,19 @@
 // Navegación de categorías y pedidos por WhatsApp.
 document.addEventListener('DOMContentLoaded', () => {
-    // La regla del sábado se calcula con la fecha del especial publicado.
-    const fechaEspecial = '2026-12-18';
-    const [anioEspecial, mesEspecial, diaEspecial] = fechaEspecial.split('-').map(Number);
-    const esSabado = new Date(anioEspecial, mesEspecial - 1, diaEspecial).getDay() === 6;
+    // La regla del sábado se calcula con la fecha actual de Colombia.
+    // Así se actualiza automáticamente cada semana, sin depender de la fecha del especial.
+    const partesFechaColombia = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/Bogota',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).formatToParts(new Date());
+    const fechaColombia = Object.fromEntries(partesFechaColombia.map(parte => [parte.type, parte.value]));
+    const esSabado = new Date(Date.UTC(
+        Number(fechaColombia.year),
+        Number(fechaColombia.month) - 1,
+        Number(fechaColombia.day)
+    )).getUTCDay() === 6;
     const enlaces = [...document.querySelectorAll('.categorias a')];
 
     // Menú lateral: abre, cierra y navega a cada sección.
