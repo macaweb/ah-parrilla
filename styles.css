@@ -15708,3 +15708,31 @@ button:has(> .icono-opcion-agregado) > .estado-opcion-agregado::after {
     box-shadow: none !important;
     filter: none !important;
 }
+
+
+/* ESPECIAL DEL DÍA — mismo óvalo dorado que los selectores de Almuerzos.
+   Selector específico para vencer cualquier estilo verde heredado. */
+section.especial-dia .selector-almuerzos.selector-especial
+.grupo-opciones-pedido .opciones-botones-pedido
+> button.opcion-pedido-boton > span.estado-opcion-agregado {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    background-color: #D8A65F !important;
+    background-image: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border: 1px solid #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    text-shadow: none !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.62), 0 2px 6px rgba(0,0,0,.20) !important;
+    filter: none !important;
+    opacity: 1 !important;
+}
+section.especial-dia .selector-almuerzos.selector-especial
+.grupo-opciones-pedido .opciones-botones-pedido
+> button.opcion-pedido-boton > span.estado-opcion-agregado::before,
+section.especial-dia .selector-almuerzos.selector-especial
+.grupo-opciones-pedido .opciones-botones-pedido
+> button.opcion-pedido-boton > span.estado-opcion-agregado::after {
+    background: transparent !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
