@@ -15506,3 +15506,89 @@ img,
         padding: 0 3px !important;
     }
 }
+
+
+/* POSICIÓN ROBUSTA DEL AVISO: el sello se ancla DIRECTAMENTE al botón,
+   no al span indicador intermedio. Así no puede quedar por encima del recuadro. */
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    position: relative !important;
+}
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .indicador-opcion-pedido,
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton > .indicador-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .indicador-opcion-pedido {
+    position: static !important;
+    display: contents !important;
+    width: auto !important;
+    height: auto !important;
+    transform: none !important;
+}
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton .icono-opcion-agregado,
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .icono-opcion-agregado {
+    position: absolute !important;
+    top: 50% !important;
+    right: 8px !important;
+    left: auto !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+}
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado,
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .estado-opcion-agregado {
+    position: absolute !important;
+    top: 50% !important;
+    right: 6px !important;
+    left: auto !important;
+    bottom: auto !important;
+    inset-block: auto !important;
+    inset-inline: auto !important;
+    transform: translateY(-50%) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 88px !important;
+    min-width: 88px !important;
+    max-width: 88px !important;
+    height: 23px !important;
+    min-height: 23px !important;
+    margin: 0 !important;
+    padding: 0 3px !important;
+    border: 1px solid #D8B879 !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #496448 0%, #35513B 58%, #293F30 100%) !important;
+    color: #FFF4DC !important;
+    -webkit-text-fill-color: #FFF4DC !important;
+    font-family: inherit !important;
+    font-size: 8px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    box-shadow: 0 2px 7px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.12) !important;
+    animation: none !important;
+}
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado[hidden],
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado[hidden],
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .estado-opcion-agregado[hidden] {
+    display: none !important;
+}
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
+.especial-dia .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada .icono-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada .icono-opcion-agregado {
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
+@media (max-width: 600px) {
+    #almuerzos .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado,
+    .especial-dia .grupo-opciones-pedido .opcion-pedido-boton .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .estado-opcion-agregado {
+        right: 6px !important;
+        width: 88px !important;
+        min-width: 88px !important;
+        max-width: 88px !important;
+        font-size: 8px !important;
+    }
+}
