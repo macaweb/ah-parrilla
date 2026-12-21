@@ -15765,3 +15765,17 @@ section.especial-dia .selector-almuerzos.selector-especial
     filter: none !important;
 }
 
+/* TIPOGRAFÍA DEL AVISO — Almuerzos y sabores de Jugos.
+   Copia la misma familia, peso y tamaño del AGREGADO de Desayunos.
+   Solo afecta el texto temporal; conserva intactas las funciones y selección de cada sección. */
+#almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+    font-family: inherit !important;
+    font-size: clamp(7px, 2.1vw, 9px) !important;
+    font-weight: 900 !important;
+    letter-spacing: 0 !important;
+    line-height: 1 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    text-transform: uppercase !important;
+}
