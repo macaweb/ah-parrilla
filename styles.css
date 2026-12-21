@@ -15905,3 +15905,29 @@ section.especial-dia .selector-almuerzos.selector-especial
         animation: none !important;
     }
 }
+
+
+/* JUGOS: reservar un espacio propio para AGREGADO sin cubrir el sabor.
+   El sabor seleccionado ocupa toda la fila en móvil y se alinea a la izquierda;
+   el aviso queda en una columna independiente a su derecha. */
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) {
+    grid-column: 1 / -1 !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 88px !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) > .texto-sabor-jugo {
+    min-width: 0 !important;
+    width: 100% !important;
+    text-align: left !important;
+    padding-left: 4px !important;
+    white-space: nowrap !important;
+}
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) > .icono-mas-jugo {
+    position: relative !important;
+    justify-self: end !important;
+    width: 88px !important;
+    min-width: 88px !important;
+    height: 30px !important;
+}
