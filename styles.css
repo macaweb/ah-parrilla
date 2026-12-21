@@ -15936,3 +15936,13 @@ section.especial-dia .selector-almuerzos.selector-especial
     border-color: #e5a93b !important;
     color: #1b1008 !important;
 }
+
+
+/* El chulo de confirmación se mantiene separado del texto para garantizar su visibilidad. */
+.boton-agregar.confirmacion-agregado .icono-check-agregado {
+    display: inline-block;
+    flex: 0 0 auto;
+    font-size: 1.15em;
+    font-weight: 900;
+    line-height: 1;
+}
