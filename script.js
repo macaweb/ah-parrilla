@@ -974,8 +974,18 @@ document.addEventListener('DOMContentLoaded', () => {
         botonCarrito.hidden = cantidad === 0 || !fondo.hidden;
         formulario.hidden = cantidad === 0;
     }
-    function cambiar(nombre, delta) {
+    async function cambiar(nombre, delta) {
         const p = carrito.get(nombre); if (!p) return;
+
+        // Si queda una sola unidad, el botón menos pide confirmación antes de eliminarla.
+        if (delta < 0 && p.cantidad === 1) {
+            const confirmarEliminacion = await confirmarEliminarElemento();
+            if (!confirmarEliminacion || !carrito.has(nombre)) return;
+            carrito.delete(nombre);
+            renderizar();
+            return;
+        }
+
         p.cantidad += delta;
         if (p.cantidad <= 0) carrito.delete(nombre);
         renderizar();
