@@ -15845,15 +15845,16 @@ section.especial-dia .selector-almuerzos.selector-especial
 }
 
 
-/* IGUALAR AGREGADO DE ALMUERZOS Y JUGOS AL DE DESAYUNOS.
-   Usa la misma tipografía, el mismo texto y la misma animación real del aviso
-   de Desayunos. Solo conserva el centrado dentro del icono de estas secciones. */
+/* MISMA TIPOGRAFÍA Y MISMO CHULO EN DESAYUNOS, ALMUERZOS Y JUGOS.
+   Se comparte únicamente el estilo del texto de confirmación. */
+.boton-agregar.boton-agregar-icono.mostrar-agregado-temporal::after,
+.icono-mas-seleccion.mostrar-agregado-temporal::after,
 #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+    content: "AGREGADO ✓" !important;
     font-family: Arial, Helvetica, sans-serif !important;
     font-size: clamp(7px, 2.1vw, 9px) !important;
     font-weight: 900 !important;
     letter-spacing: 0 !important;
     line-height: 1 !important;
-    animation: mensaje-brasa-compacto 1.15s ease-out both !important;
 }
