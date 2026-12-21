@@ -15930,36 +15930,3 @@ section.especial-dia .selector-almuerzos.selector-especial
     height: 30px !important;
 }
 
-
-/* CHULOS MÁS RECTOS Y ELEGANTES — trazo geométrico, sin curva redondeada. */
-.selector-almuerzos .selector-personalizado-opcion[aria-selected="true"]::after,
-.selector-especial .selector-personalizado-opcion[aria-selected="true"]::after,
-.formulario-pedido .selector-personalizado-opcion[aria-selected="true"]::after {
-    content: "" !important;
-    display: inline-block !important;
-    flex: 0 0 9px !important;
-    width: 9px !important;
-    height: 5px !important;
-    border-left: 2px solid currentColor !important;
-    border-bottom: 2px solid currentColor !important;
-    border-top: 0 !important;
-    border-right: 0 !important;
-    border-radius: 0 !important;
-    background: transparent !important;
-    transform: rotate(-45deg) !important;
-}
-.selector-especial .opcion-pedido-boton.seleccionada::after,
-#jugos .opciones-preparacion-jugo .opcion-preparacion-jugo.seleccionada::after {
-    content: "" !important;
-    display: block !important;
-    width: 8px !important;
-    height: 5px !important;
-    border-left: 2px solid #fff7e9 !important;
-    border-bottom: 2px solid #fff7e9 !important;
-    border-top: 0 !important;
-    border-right: 0 !important;
-    border-radius: 0 !important;
-    background: transparent !important;
-    font-size: 0 !important;
-    transform: rotate(-45deg) !important;
-}
