@@ -15858,3 +15858,19 @@ section.especial-dia .selector-almuerzos.selector-especial
     letter-spacing: 0 !important;
     line-height: 1 !important;
 }
+
+
+/* UNIFICACIÓN REAL DE TIPOGRAFÍA EN LOS AVISOS DE OPCIONES.
+   Almuerzos y Jugos muestran el texto en un span, no en ::after.
+   Se iguala su fuente, tamaño, peso y chulo con el aviso de Desayunos.
+   No modifica dimensiones, colores ni comportamiento de los botones. */
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > .opcion-preparacion-jugo > .estado-opcion-agregado {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: clamp(7px, 2.1vw, 9px) !important;
+    font-weight: 900 !important;
+    letter-spacing: 0 !important;
+    line-height: 1 !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+}
