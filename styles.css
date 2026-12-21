@@ -15264,3 +15264,76 @@ img,
     font-family: inherit !important;
     font-weight: inherit !important;
 }
+
+
+/* AJUSTE VISUAL — Almuerzos y preparación de Jugos naturales.
+   Tipografía uniforme de 14px y sello AGREGADO centrado verticalmente. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo {
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 650 !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+    font-family: inherit !important;
+    font-size: 14px !important;
+}
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.seleccionada,
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton.opcion-agregada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.seleccionada,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo.opcion-agregada {
+    font-family: inherit !important;
+    font-weight: 750 !important;
+}
+
+/* Sello verde oliva profundo: contraste claro, borde champaña y centrado real. */
+#almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+    box-sizing: border-box !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    inset: auto !important;
+    transform: translate(-50%, -50%) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: calc(100% - 4px) !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 24px !important;
+    min-height: 24px !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    border: 1px solid #D8B879 !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #496448 0%, #35513B 58%, #293F30 100%) !important;
+    color: #FFF4DC !important;
+    -webkit-text-fill-color: #FFF4DC !important;
+    font-family: inherit !important;
+    font-size: 9px !important;
+    font-weight: 900 !important;
+    letter-spacing: .15px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.35) !important;
+    box-shadow: 0 2px 7px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.12) !important;
+}
+@media (max-width: 600px) {
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo,
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .texto-opcion-pedido,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .texto-opcion-pedido {
+        font-size: 14px !important;
+    }
+    #almuerzos .selector-almuerzos .grupo-opciones-pedido .indicador-opcion-pedido > .estado-opcion-agregado,
+    #jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo .indicador-opcion-pedido > .estado-opcion-agregado {
+        height: 23px !important;
+        min-height: 23px !important;
+        font-size: 8px !important;
+        padding: 0 3px !important;
+    }
+}
