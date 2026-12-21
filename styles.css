@@ -15660,3 +15660,17 @@ img,
         max-width: 88px !important;
     }
 }
+
+
+/* RESTAURAR EL SELLO ORIGINAL EN ALMUERZOS Y JUGOS NATURALES.
+   El fondo verde oliva se conserva solo donde ya corresponde; estos dos
+   grupos usan el mismo aviso champaña/dorado del resto del sitio. */
+#almuerzos .grupo-opciones-pedido .opcion-pedido-boton > .estado-opcion-agregado,
+#jugos .opciones-preparacion-jugo > button.opcion-preparacion-jugo > .estado-opcion-agregado {
+    background: linear-gradient(135deg, #F0D19B 0%, #D8A65F 54%, #BD8544 100%) !important;
+    border: 1px solid #D8A65F !important;
+    color: #2A190D !important;
+    -webkit-text-fill-color: #2A190D !important;
+    text-shadow: none !important;
+    box-shadow: inset 0 1px 0 rgba(255,248,225,.62), 0 2px 6px rgba(0,0,0,.2) !important;
+}
