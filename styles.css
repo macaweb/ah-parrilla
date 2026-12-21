@@ -15920,6 +15920,7 @@ section.especial-dia .selector-almuerzos.selector-especial
     width: 100% !important;
     text-align: center !important;
     white-space: nowrap !important;
+    transform: translateX(-6px) !important;
 }
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo:has(> .icono-mas-jugo.mostrar-agregado-temporal) > .icono-mas-jugo {
     position: relative !important;
