@@ -952,10 +952,8 @@ document.addEventListener('DOMContentLoaded', () => {
             mas.addEventListener('click', () => cambiar(p.nombre, 1));
             const quitar = document.createElement('button'); quitar.type = 'button'; quitar.className = 'quitar-item'; quitar.textContent = 'Eliminar';
             quitar.setAttribute('aria-label', 'Eliminar ' + p.nombre + ' del pedido');
-            quitar.addEventListener('click', async evento => {
+            quitar.addEventListener('click', evento => {
                 evento.preventDefault();
-                const confirmarEliminacion = await confirmarEliminarElemento();
-                if (!confirmarEliminacion) return;
                 const contenido = document.querySelector('.contenido-carrito');
                 const posicionPanel = contenido ? contenido.scrollTop : 0;
                 const posicionPagina = window.scrollY;
