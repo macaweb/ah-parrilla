@@ -894,7 +894,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (boton.classList.contains('boton-agregar-icono')) mostrarAvisoAgregado(boton);
         boton.dataset.textoOriginal = textoOriginal;
         const esBotonIcono = boton.classList.contains('boton-agregar-icono');
-        boton.textContent = esBotonIcono ? '+' : '✓ Agregado';
+
+        if (esBotonIcono) {
+            boton.textContent = '+';
+        } else {
+            // El chulo va en un elemento independiente para que siempre se vea
+            // claramente delante de "Agregado", también en Almuerzos y Especial.
+            const icono = document.createElement('span');
+            icono.className = 'icono-check-agregado';
+            icono.setAttribute('aria-hidden', 'true');
+            icono.textContent = '✓';
+            const etiqueta = document.createElement('span');
+            etiqueta.textContent = 'Agregado';
+            boton.replaceChildren(icono, etiqueta);
+        }
+
         boton.classList.remove('confirmacion-agregado');
         void boton.offsetWidth;
         boton.classList.add('confirmacion-agregado');
@@ -905,7 +919,7 @@ document.addEventListener('DOMContentLoaded', () => {
             boton.textContent = esBotonIcono ? '+' : textoOriginal;
             boton.classList.remove('confirmacion-agregado');
             if (esBotonIcono) boton.classList.add('icono-seleccion-expirada');
-        }, esBotonIcono ? 5000 : 1400);
+        }, esBotonIcono ? 5000 : 2500);
     }
 
     function agregar(nombre, precio, recipiente = 0, categoria = 'productos') {
