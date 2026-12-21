@@ -15845,12 +15845,31 @@ section.especial-dia .selector-almuerzos.selector-especial
 }
 
 
-/* CHULO DE AGREGADO — mismo glifo y acabado tipográfico de Desayunos.
-   Solo ajusta el carácter de confirmación en Almuerzos y Jugos. */
+/* ZOOM Y CHULO — misma entrada que el aviso de Desayunos.
+   Se conserva el centrado propio de Almuerzos/Jugos y se replica el pequeño
+   rebote de escala: entra pequeño, crece un instante y se asienta. */
 #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
-    font-family: Arial, Helvetica, sans-serif !important;
+    font-family: inherit !important;
     font-weight: 900 !important;
-    -webkit-text-stroke: .25px currentColor !important;
-    font-variant-emoji: text !important;
+    -webkit-text-stroke: 0 !important;
+    font-variant-emoji: normal !important;
+    animation: aviso-agregado-zoom-desayunos 1.15s ease-out both !important;
+}
+@keyframes aviso-agregado-zoom-desayunos {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.82);
+        filter: brightness(1.8);
+    }
+    35% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.07);
+        filter: brightness(1.35);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+        filter: brightness(1);
+    }
 }
