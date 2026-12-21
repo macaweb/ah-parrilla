@@ -15765,11 +15765,41 @@ section.especial-dia .selector-almuerzos.selector-especial
     filter: none !important;
 }
 
-/* TIPOGRAFÍA DEL AVISO — Almuerzos y sabores de Jugos.
-   Copia la misma familia, peso y tamaño del AGREGADO de Desayunos.
-   Solo afecta el texto temporal; conserva intactas las funciones y selección de cada sección. */
+/* AVISO AGREGADO — MISMO ACABADO VISUAL QUE DESAYUNOS.
+   Se igualan cápsula, degradado, halo cálido y animaciones del aviso.
+   Solo afecta el aspecto temporal de los iconos de Almuerzos y Jugos. */
+#almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal {
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
 #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
 #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+    content: "AGREGADO ✓" !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    z-index: 50 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    box-sizing: border-box !important;
+    padding: 0 3px !important;
+    border: 1px solid #F4A340 !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #FFE1A0 0%, #F6A33B 48%, #D35400 100%) !important;
+    color: #271307 !important;
+    -webkit-text-fill-color: #271307 !important;
     font-family: inherit !important;
     font-size: clamp(7px, 2.1vw, 9px) !important;
     font-weight: 900 !important;
@@ -15778,4 +15808,38 @@ section.especial-dia .selector-almuerzos.selector-especial
     text-align: center !important;
     white-space: nowrap !important;
     text-transform: uppercase !important;
+    text-shadow: none !important;
+    box-shadow: 0 0 7px rgba(255, 190, 92, .95), 0 0 16px rgba(255, 119, 35, .78), 0 0 28px rgba(211, 84, 0, .48) !important;
+    filter: none !important;
+    pointer-events: none !important;
+    transform: translate(-50%, -50%) !important;
+    animation: mensaje-brasa-compacto 1.15s ease-out both !important;
+}
+#almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::before,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: -11px !important;
+    z-index: 49 !important;
+    border-radius: 50% !important;
+    pointer-events: none !important;
+    background:
+        radial-gradient(circle, #FFF0B5 0 1.4px, transparent 2px) 8% 20% / 13px 13px no-repeat,
+        radial-gradient(circle, #FFB347 0 1.5px, transparent 2.2px) 90% 16% / 12px 12px no-repeat,
+        radial-gradient(circle, #FFE6A3 0 1.2px, transparent 2px) 18% 88% / 11px 11px no-repeat,
+        radial-gradient(circle, #F47727 0 1.5px, transparent 2.2px) 86% 82% / 13px 13px no-repeat,
+        radial-gradient(circle, #FFD27A 0 1px, transparent 1.8px) 50% 0% / 10px 10px no-repeat !important;
+    filter: drop-shadow(0 0 4px rgba(255, 143, 48, .95)) !important;
+    animation: chispas-brasa 1.05s ease-out both !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::before,
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::before {
+        animation: none !important;
+        opacity: 0 !important;
+    }
+    #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+        animation: none !important;
+    }
 }
