@@ -421,8 +421,7 @@ document.addEventListener('DOMContentLoaded', () => {
             estado.className = 'estado-opcion-agregado';
             estado.textContent = 'AGREGADO ✓';
             estado.hidden = true;
-            indicador.append(icono, estado);
-            opcion.append(texto, indicador);
+            opcion.append(texto, icono, estado);
             opcion.setAttribute('aria-pressed', 'false');
             if (/fr[ií]joles/i.test(valor)) opcion.classList.add('opcion-frijoles');
             opcion.addEventListener('click', () => {
@@ -566,8 +565,7 @@ document.addEventListener('DOMContentLoaded', () => {
             estadoOpcion.className = 'estado-opcion-agregado';
             estadoOpcion.textContent = 'AGREGADO ✓';
             estadoOpcion.hidden = true;
-            indicadorOpcion.append(iconoOpcion, estadoOpcion);
-            opcion.append(textoOpcion, indicadorOpcion);
+            opcion.append(textoOpcion, iconoOpcion, estadoOpcion);
             opcion.setAttribute('aria-pressed', 'false');
             opcion.addEventListener('click', () => {
                 const yaElegida = opcion.getAttribute('aria-pressed') === 'true';
