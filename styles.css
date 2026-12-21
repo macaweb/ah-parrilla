@@ -15874,3 +15874,34 @@ section.especial-dia .selector-almuerzos.selector-especial
     text-transform: uppercase !important;
     white-space: nowrap !important;
 }
+
+
+/* PEQUEÑO REBOTE AL APARECER AGREGADO EN ALMUERZOS Y JUGOS NATURALES.
+   Solo anima el aviso; no cambia el tamaño ni el comportamiento de los botones. */
+#almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
+#jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+    animation: aviso-agregado-rebote 650ms cubic-bezier(.2,.8,.25,1.2) both !important;
+}
+@keyframes aviso-agregado-rebote {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.55);
+    }
+    55% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.12);
+    }
+    78% {
+        transform: translate(-50%, -50%) scale(.96);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #almuerzos .lista-platos .plato-listado > .icono-mas-almuerzo.mostrar-agregado-temporal::after,
+    #jugos .sabores-jugos .lista-sabores > button.boton-sabor-jugo > .icono-mas-jugo.mostrar-agregado-temporal::after {
+        animation: none !important;
+    }
+}
