@@ -15930,3 +15930,9 @@ section.especial-dia .selector-almuerzos.selector-especial
     height: 30px !important;
 }
 
+/* Confirmación de eliminación: mismo degradado del botón Agregar de Jugos naturales */
+.confirmacion-eliminar-aceptar {
+    background: linear-gradient(135deg, #e5a93b, #c96b12) !important;
+    border-color: #e5a93b !important;
+    color: #1b1008 !important;
+}
