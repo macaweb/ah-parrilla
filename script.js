@@ -477,7 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
         : ['Fríjoles', 'Sopa de verduras', 'Crema de espinacas'];
     const opcionesSopasEspecial = esSabado
         ? ['Fríjoles', 'Sancocho']
-        : ['Fríjoles', 'Sopa de blanquillo', 'Crema de zanahoria'];
+        : ['Fríjoles', 'Sopa de verduras', 'Crema de espinacas'];
     // Claro y Guarapo son permanentes; se agrega el único jugo variable disponible hoy.
     const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de tamarindo', 'Jugo de mango'];
     const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de tamarindo', 'Jugo de mango'];
