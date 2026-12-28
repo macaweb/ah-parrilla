@@ -474,13 +474,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // Opciones variables del día. Los sábados se conserva la regla fija de Fríjoles y Sancocho.
     const opcionesSopasAlmuerzos = esSabado
         ? ['Fríjoles', 'Sancocho']
-        : ['Fríjoles', 'Lentejas', 'Crema campesina'];
+        : ['Fríjoles', 'Sopa de pasta', 'Crema de tomate'];
     const opcionesSopasEspecial = esSabado
         ? ['Fríjoles', 'Sancocho']
-        : ['Fríjoles', 'Lentejas', 'Crema campesina'];
-    // Claro y Guarapo son permanentes; se agrega el único jugo variable disponible hoy.
-    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de mango', 'Jugo de tamarindo', 'Jugo de guayaba'];
-    const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de mango', 'Jugo de tamarindo', 'Jugo de guayaba'];
+        : ['Fríjoles', 'Sopa de pasta', 'Crema de tomate'];
+    // Claro y Guarapo son permanentes; se agregan los dos jugos variables del día.
+    const opcionesBebidasAlmuerzos = ['Guarapo', 'Claro', 'Jugo de maracuyá', 'Jugo de mango'];
+    const opcionesBebidasCompartidas = ['Guarapo', 'Claro', 'Jugo de maracuyá', 'Jugo de mango'];
 
     // ALMUERZOS: primero se elige el plato y luego sus dos acompañamientos.
     const seccionAlmuerzos = document.getElementById('almuerzos');
